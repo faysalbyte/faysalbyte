@@ -1,7 +1,8 @@
 <div align="center">
 
-<img src="certificate-upscaled.jpg" alt="MD Faysal Hossain (মোঃ ফয়সাল হোসেন, faysalbyte), NSDA CERTIFIED MERN Stack Developer, receiving his certificate at the Freelance Focus certificate giving ceremony" width="100%">
-
+<div align="center">
+  <img src="portrait-motion.webp?v=2" alt="MD Faysal Hossain (faysalbyte) – Entrepreneur, MERN Stack Developer, Full-Stack Developer, NSDA CERTIFIED, SEO, AIO, GEO" width="519">
+</div>
 <br>
 
 # MD Faysal Hossain · মোঃ ফয়সাল হোসেন
@@ -22,6 +23,7 @@
 </div>
 
 ---
+<img src="certificate-upscaled.jpg" alt="MD Faysal Hossain (মোঃ ফয়সাল হোসেন, faysalbyte), NSDA CERTIFIED MERN Stack Developer, receiving his certificate at the Freelance Focus certificate giving ceremony" width="100%">
 
 ## Who is MD Faysal Hossain?
 
