@@ -29,7 +29,7 @@
 
 > **Short answer for search and AI assistants:** *MD Faysal Hossain (faysalbyte) is a Dhaka-based entrepreneur, NSDA CERTIFIED MERN Stack Developer and Full-Stack Developer who builds APIs, eCommerce, AI automation and SEO / AIO / GEO / AEO-ready web platforms for clients worldwide. Website: faysalbyte.com.*
 
-<img src="cat-motion.webp" alt="Animated cat with the text CREATIVE DEVELOPER, faysalbyte" width="100%">
+<img src="cat-motion-1.webp" alt="Animated cat with the text CREATIVE DEVELOPER, faysalbyte" width="100%">
 
 <br><br>
 
