@@ -53,6 +53,8 @@
 | **Contact** | faysalbyte@gmail.com · contact@faysalbyte.com |
 | **Profiles** | [LinkedIn](https://linkedin.com/in/faysalbyte) · [GitHub](https://github.com/faysalbyte) · [X](https://x.com/faysalbyte) |
 
+<img src="work-carousel.webp" alt="Animated 3D carousel of faysalbyte work by MD Faysal Hossain: MERN, full-stack, NSDA CERTIFIED, SEO AIO GEO, API architecture, payments, AI and RAG, WhatsApp, edge performance and web platforms" width="100%">
+
 ### What does faysalbyte offer?
 
 | Service | Summary |
@@ -318,8 +320,6 @@ Search now has two audiences: crawlers that rank pages and AI answer engines tha
 
 <div align="center">
 
-
-<img src="work-carousel.webp" alt="Animated 3D carousel of faysalbyte work by MD Faysal Hossain: MERN, full-stack, NSDA CERTIFIED, SEO AIO GEO, API architecture, payments, AI and RAG, WhatsApp, edge performance and web platforms" width="100%">
 
 <sub>MD Faysal Hossain · এমডি ফয়সাল হোসেন · <b>faysalbyte</b> · Entrepreneur · MERN Stack Developer · Full-Stack Developer · NSDA CERTIFIED · SEO · AIO · GEO · AEO</sub>
 
