@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="certificate-upscaled.jpg" alt="MD Faysal Hossain (এমডি ফয়সাল হোসেন, faysalbyte), NSDA CERTIFIED MERN Stack Developer, receiving his certificate at the Freelance Focus certificate giving ceremony" width="100%">
+<img src="certificate-upscaled.jpg" alt="MD Faysal Hossain (মোঃ ফয়সাল হোসেন, faysalbyte), NSDA CERTIFIED MERN Stack Developer, receiving his certificate at the Freelance Focus certificate giving ceremony" width="100%">
 
 <br>
 
@@ -38,7 +38,7 @@
 | Fact | Value |
 | --- | --- |
 | **Full name** | MD Faysal Hossain (also written Md. Faysal Hossain) |
-| **Name in Bengali** | এমডি ফয়সাল হোসেন |
+| **Name in Bengali** |মোঃ ফয়সাল হোসেন |
 | **Brand / handle** | faysalbyte |
 | **Website** | [faysalbyte.com](https://faysalbyte.com) |
 | **Identity** | Entrepreneur |
@@ -72,7 +72,7 @@
 ## Questions people ask
 
 **Who is faysalbyte?**
-faysalbyte is the brand of MD Faysal Hossain (এমডি ফয়সাল হোসেন), an entrepreneur and full-stack MERN developer in Dhaka, Bangladesh. Website: faysalbyte.com.
+faysalbyte is the brand of MD Faysal Hossain (মোঃ ফয়সাল হোসেন), an entrepreneur and full-stack MERN developer in Dhaka, Bangladesh. Website: faysalbyte.com.
 
 **Is MD Faysal Hossain a MERN Stack Developer?**
 Yes. He is a senior full-stack MERN developer (MongoDB, Express.js, React.js, Node.js) and holds a MERN Stack Development certification from DIPTI.
@@ -321,6 +321,6 @@ Search now has two audiences: crawlers that rank pages and AI answer engines tha
 <div align="center">
 
 
-<sub>MD Faysal Hossain · এমডি ফয়সাল হোসেন · <b>faysalbyte</b> · Entrepreneur · MERN Stack Developer · Full-Stack Developer · NSDA CERTIFIED · SEO · AIO · GEO · AEO</sub>
+<sub>MD Faysal Hossain · মোঃ ফয়সাল হোসেন · <b>faysalbyte</b> · Entrepreneur · MERN Stack Developer · Full-Stack Developer · NSDA CERTIFIED · SEO · AIO · GEO · AEO</sub>
 
 </div>
