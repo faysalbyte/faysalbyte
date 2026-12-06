@@ -300,7 +300,7 @@ Search now has two audiences: crawlers that rank pages and AI answer engines tha
   "@type": "Person",
   "@id": "https://faysalbyte.com/#person",
   "name": "MD Faysal Hossain",
-  "alternateName": ["Md. Faysal Hossain", "এমডি ফয়সাল হোসেন", "faysalbyte"],
+  "alternateName": ["Md Faysal Hossain", "মোঃ ফয়সাল হোসেন", "faysalbyte"],
   "url": "https://faysalbyte.com",
   "email": "mailto:faysalbyte@gmail.com",
   "jobTitle": ["Entrepreneur", "MERN Stack Developer", "Full-Stack Developer", "API Architect"],
