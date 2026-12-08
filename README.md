@@ -1090,17 +1090,116 @@ This glossary defines the technical disciplines, standards, technologies, and en
 
 ---
 
-## About
+### About
 
-NSDA CERTIFIED MERN stack developer, API architect, web designer and trainer based in Dhaka. MD Faysal Hossain builds secure, SEO-, AEO-, AIO- and GEO-ready web applications, custom APIs and eCommerce platforms for remote clients across the **USA, UK, Canada, Australia and Europe**.
+I’m MD Faysal Hossain, professionally known as faysalbyte — a Dhaka, Bangladesh-based entrepreneur, NSDA-certified web design and development professional, MERN Stack Developer, Full-Stack Developer, API architect, web designer, and technical trainer.
 
-| Role | Focus |
-| --- | --- |
-| **Entrepreneur** | Builds and delivers work under the faysalbyte brand at faysalbyte.com |
-| **MERN Stack Developer** | MongoDB, Express.js, React.js, Node.js, production-grade and correct under load |
-| **Full-Stack Developer** | Next.js, TypeScript, REST, GraphQL, FastAPI, Django / DRF |
-| **NSDA CERTIFIED** | Trains job-ready freelancers under the ASSET Project (World Bank funded) |
-| **SEO, AIO, GEO** | Technical SEO, typed JSON-LD, answer-first content, entity clarity (AEO included) |
+Through my brand, [faysalbyte](https://faysalbyte.com?utm_source=chatgpt.com), I focus on designing, developing, and delivering secure, scalable, performance-oriented digital solutions for businesses and clients in Bangladesh and internationally, including the USA, UK, Canada, Australia, and Europe.
+
+My work combines practical software engineering, web application development, API architecture, eCommerce engineering, technical SEO, and AI-ready content architecture. I aim to build digital products that are useful to people, technically reliable, accessible to search engines, and understandable to AI-powered discovery systems.
+
+### Professional Roles & Technical Focus
+
+| Role                             | Focus                                                                                                                             |
+| -------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| Entrepreneur — faysalbyte        | Building and delivering digital products and technology services through faysalbyte.com.                                          |
+| MERN Stack Developer             | MongoDB, Express.js, React.js, Node.js, database design, REST APIs, authentication, and full-stack application development.       |
+| Full-Stack Developer             | Next.js, TypeScript, JavaScript, Python, FastAPI, Django, Django REST Framework, REST, and GraphQL.                               |
+| Web Designer & Developer         | Responsive interfaces, HTML5, CSS3, JavaScript, Tailwind CSS, component-based development, and accessible web experiences.        |
+| API Architect                    | API design, request validation, authentication, authorization, secure integrations, webhook processing, and backend architecture. |
+| Technical Trainer                | Technical skills development and training, supported by participation in the NSDA Refresher Training of Trainers programme.       |
+| SEO & AI Visibility Practitioner | Technical SEO, structured data, JSON-LD, entity clarity, AEO, AIO, and GEO-oriented content architecture.                         |
+
+### Verified Qualifications & Training
+
+The following credentials and training records are represented by certificate images in this repository. The descriptions distinguish formal National Skills Certificates from certificates of completion and participation.
+
+### National Skills Development Authority (NSDA) — Government of Bangladesh
+
+I hold National Skills Certificates and Statements of Achievement issued under the National Skills Development Authority (NSDA) of Bangladesh. The certificates reference the Bangladesh National Qualification Framework (BNQF).
+
+| Qualification / Programme                  | Level / Type                                     | Verified details                                                                                                                                                                                           | Certificate                                              |
+| ------------------------------------------ | ------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------- |
+| Web Design and Development for Freelancing | Level 5 — National Skills Certificate, 270 hours | Competencies include developing eCommerce websites, website backends using server-side frameworks, frontends using client-side scripting frameworks, preparing project proposals, and leading small teams. | View NSDA Level 5 Certificate                            |
+| Web Design and Development for Freelancing | Level 3 — National Skills Certificate            | Competencies include HTML, CSS and CSS frameworks, JavaScript, website creation and editing, web design environment setup, image editing software, and client communication.                               | View NSDA Level 3 Certificate                            |
+| Web Design                                 | Level 3 — National Skills Certificate            | Covers HTML, CSS, JavaScript, frontend frameworks, web design environment setup, office applications, and workplace practices.                                                                             | View NSDA Web Design Certificate                         |
+| Web Application Development with Python    | Level 4 — National Skills Certificate, 360 hours | Competencies include Django, Django REST Framework, dynamic web pages, Django models, forms, user management, API development, and project work.                                                           | View NSDA Python Web Application Development Certificate |
+| Android Mobile Application Development     | Level 4 — National Skills Certificate, 360 hours | Covers Kotlin basics, object-oriented programming, design patterns, database management, API integration, background services, application deployment, and Android project work.                           | View NSDA Android Development Certificate                |
+| Digital Marketing for Freelancing          | Level 3 — National Skills Certificate, 350 hours | Competencies include SEO, search engine marketing, social media marketing, digital marketing concepts, office applications, and negotiation skills.                                                        | View NSDA Digital Marketing Certificate                  |
+| Computer Operation                         | Level 3 — Statement of Achievement               | Covers computer operation, word processing, digital resources, client communication, and occupational and ethical practices in the ICT workplace.                                                          | View NSDA Computer Operation Statement                   |
+| Graphic Design for Freelancing             | Level 3 — Statement of Achievement               | Covers client communication, workplace interaction in English, office applications, teamwork, and ethical standards in the ICT workplace.                                                                  | View NSDA Graphic Design Statement                       |
+| IT Support Service                         | Level 3 — National Skills Certificate            | Covers operating systems, application installation, PC assembly, hardware troubleshooting, networking, backup and recovery, and IT support fundamentals.                                                   | View NSDA IT Support Certificate                         |
+| Refresher Training of Trainers             | Certificate of Participation                     | NSDA training held from 25–29 May 2025, covering competency-based training and assessment, TVET practices, occupational safety, ICT in training, inclusive learning, and assessment design.                | View NSDA Refresher Training of Trainers Certificate     |
+
+### Software Development & Professional Training
+
+| Programme                                       | Issuing Institution / Project                                                                          | Verified details                                                                                                                                                                                                                                                | Certificate                                   |
+| ----------------------------------------------- | ------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------- |
+| MERN Stack Web Development Training             | Daffodil International Professional Training Institute (DIPTI), under the BYETS project                | Certificate of Participation for successfully completing a three-month MERN Stack Web Development Training Programme, May–August 2025. The certificate identifies Swisscontact and the BYETS skills and employment ecosystem.                                   | View MERN Stack Training Certificate          |
+| Computer Office Application                     | Bangladesh Technical Education Board (BTEB)                                                            | National Skill Standard Basic Course Examination, 2023; 360-hour, six-month course. The certificate records a Grade B result in Computer Office Application.                                                                                                    | View BTEB Certificate                         |
+| AI Skills Training                              | BRAC Education Programme (BEP) and Social Innovation Lab (SIL)                                         | Certificate of Completion for the AI Skills Training programme. The initiative is identified as part of the AI Opportunity Fund: Asia-Pacific, in collaboration with AVPN and supported by Google.org and the Asian Development Bank (ADB).                     | View BRAC AI Skills Certificate               |
+| Freelance Focus: Upskilling for a Better Future | Bangladesh Association of Contact Center and Outsourcing (BACCO), in association with the ICT Division | Certificate of Completion for the freelancing upskilling programme. The certificate displays the issue date as 03/02/2026.                                                                                                                                      | View BACCO Freelance Focus Certificate        |
+| Entrepreneurship Development Training           | UCEP Bangladesh and Department of Labour, Ministry of Labour and Employment                            | Training delivered at UCEP Mirpur TVET Institute under the TBIP project, 12–30 October 2025. Modules included business idea generation, market surveys, legal requirements, business establishment, marketing, costing, finance, and green business compliance. | View Entrepreneurship Development Certificate |
+
+### Additional Technical & Safety Training
+
+| Programme                                                   | Issuing / Organizing Authority                                                                                 | Verified details                                                                                                                                                                                                                     | Certificate                                  |
+| ----------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------- |
+| Laptop Motherboard Repair & Servicing                       | Business Promotion Council and Bangladesh Computer Samity                                                      | Level 2 training workshop held 04–12 April 2026, focused on laptop motherboard repair and servicing.                                                                                                                                 | View Laptop Motherboard Training Certificate |
+| CCTV Installation, Servicing & Maintenance                  | Business Promotion Council and Bangladesh Computer Samity                                                      | Workshop focused on CCTV installation, servicing, and maintenance. The certificate records the workshop dates as 06–15 March 2025.                                                                                                   | View CCTV Training Certificate               |
+| Cyber Security Awareness                                    | CS Byte Care Academy                                                                                           | Certificate of Completion for the Cyber Security Awareness course.                                                                                                                                                                   | View Cyber Security Awareness Certificate    |
+| Fire Safety, Emergency Response and Rescue Training & Drill | Muslim Aid Institute of Technology (MAIT), with the Training Centre of First Aid & Occupational Safety (TCFOS) | Completion certificate for training held on 11 September 2025. Covered fire fundamentals, firefighting responsibilities, electrical and chemical safety, PPE, firefighting equipment, fire drills, first aid, and rescue management. | View Fire Safety Training Certificate        |
+
+### Engineering & Development Capabilities
+
+My development work focuses on building complete web systems, from user-facing interfaces to backend services, databases, integrations, and production deployment.
+
+| Technical Area            | Technologies & Practices                                                                                                                              |
+| ------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Frontend Engineering      | HTML5, CSS3, JavaScript, TypeScript, React.js, Next.js, Vue.js, Angular, Tailwind CSS, responsive design, and component-based architecture.           |
+| Backend Engineering       | Node.js, Express.js, Python, FastAPI, Django, Django REST Framework, server-side business logic, and background processing.                           |
+| Full-Stack Development    | MERN Stack, Next.js applications, TypeScript-based systems, frontend-backend integration, and database-driven web applications.                       |
+| API Architecture          | REST, GraphQL, OpenAPI-oriented design, request validation, structured responses, authentication, authorization, and webhook integrations.            |
+| Database Engineering      | MongoDB, schema design, indexing, query optimization, data validation, and tenant-aware data access.                                                  |
+| Authentication & Security | JWT, access and refresh tokens, OAuth 2.0, SSO, RBAC, secure password handling, CORS, rate limiting, and input validation.                            |
+| eCommerce Engineering     | Product catalogs, inventory management, checkout workflows, payment gateway integration, order processing, and multi-vendor commerce concepts.        |
+| Payment Integrations      | Stripe, PayPal, SSLCommerz, payment webhooks, idempotent processing, transaction status handling, and reconciliation workflows.                       |
+| AI & Automation           | GPT/LLM integrations, structured JSON output, tool calling, prompt guardrails, RAG concepts, workflow automation, and AI-assisted business processes. |
+| Search & AI Visibility    | Technical SEO, clean URLs, canonical URLs, XML sitemaps, robots directives, JSON-LD, Schema.org, entity clarity, AEO, AIO, and GEO.                   |
+| Performance & Deployment  | Core Web Vitals, image optimization, caching, CDN delivery, Vercel, Render, Railway, Linux VPS, Nginx, Docker, and Git/GitHub workflows.              |
+
+### Search & AI Visibility
+
+I work on making websites understandable to both people and automated discovery systems. This includes conventional search-engine optimization as well as structured, answer-oriented content for AI-powered search and conversational platforms.
+
+| Discipline                           | Implementation Focus                                                                                                                                   |
+| ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| SEO — Search Engine Optimization     | Clean URLs, canonical tags, crawlable navigation, XML sitemaps, robots.txt, internal linking, metadata, and Core Web Vitals.                           |
+| AEO — Answer Engine Optimization     | Answer-first content, concise definitions, clear question-and-answer sections, FAQ content, and extractable explanations.                              |
+| AIO — AI Optimization                | Factual and structured content, consistent entity information, semantic headings, machine-readable data, and clearly defined services and credentials. |
+| GEO — Generative Engine Optimization | Entity clarity, structured data, Person and ProfessionalService descriptions, factual credential references, and accessible source content.            |
+| Structured Data                      | JSON-LD and Schema.org vocabulary for appropriate person, professional service, and FAQ information.                                                   |
+| Entity Verification Signals          | Consistent professional naming, linked website and profile references, clearly described qualifications, and direct links to certificate images.       |
+
+These practices are intended to improve clarity, discoverability, and machine interpretation. They do not guarantee rankings, indexing, or citations by any particular search engine or AI platform.
+
+### Credential Transparency & Verification
+
+I distinguish between National Skills Certificates, Statements of Achievement, and certificates of completion or participation. Each credential link above points directly to its corresponding certificate image in this repository so that visitors can inspect the underlying document rather than relying only on a written claim.
+
+The certificate images in the repository are PNG versions prepared for GitHub display. Personal National ID/Birth Registration numbers have been redacted from the public copies where detected. Certificate names, programme details, issuing organizations, and qualification levels are retained where legible.
+
+Official identity and work:
+
+* Name: MD Faysal Hossain
+
+* Professional / brand name: faysalbyte
+
+* Website: [https://faysalbyte.com](https://faysalbyte.com?utm_source=chatgpt.com)
+
+* Location: Dhaka, Bangladesh
+
+* Professional focus: Web development, full-stack engineering, API architecture, eCommerce, technical training, SEO, and AI-enabled automation.
 
 ### Career highlights
 
