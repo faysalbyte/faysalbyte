@@ -1410,25 +1410,3123 @@ The following credentials and training records document MD Faysal Hossain's prof
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "@id": "https://faysalbyte.com/#person",
-  "name": "MD Faysal Hossain",
-  "alternateName": ["Md Faysal Hossain", "মোঃ ফয়সাল হোসেন", "faysalbyte"],
-  "url": "https://faysalbyte.com",
-  "email": "mailto:faysalbyte@gmail.com",
-  "jobTitle": ["Entrepreneur", "MERN Stack Developer", "Full-Stack Developer", "API Architect"],
-  "description": "MD Faysal Hossain (faysalbyte) is a Dhaka-based entrepreneur, NSDA CERTIFIED MERN Stack Developer and Full-Stack Developer who builds APIs, eCommerce, AI automation and SEO, AIO, GEO and AEO-ready web platforms for clients worldwide.",
-  "address": { "@type": "PostalAddress", "addressLocality": "Dhaka", "addressCountry": "BD" },
-  "knowsLanguage": ["English", "Bengali"],
-  "hasCredential": { "@type": "EducationalOccupationalCredential", "name": "NSDA CERTIFIED" },
-  "knowsAbout": ["MERN Stack", "Full-Stack Development", "API Architecture", "SEO", "AIO", "GEO", "AEO", "JSON-LD", "RAG", "WhatsApp Cloud API", "eCommerce", "Payment Webhooks", "Core Web Vitals"],
-  "brand": { "@type": "Brand", "name": "faysalbyte", "url": "https://faysalbyte.com" },
-  "sameAs": ["https://linkedin.com/in/faysalbyte", "https://github.com/faysalbyte", "https://x.com/faysalbyte"]
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://faysalbyte.com/#person",
+      "name": "MD Faysal Hossain",
+      "givenName": "Faysal",
+      "familyName": "Hossain",
+      "alternateName": [
+        "Md Faysal Hossain",
+        "Md. Faysal Hossain",
+        "MD Faysal Hossain",
+        "মোঃ ফয়সাল হোসেন",
+        "faysalbyte"
+      ],
+      "url": "https://faysalbyte.com",
+      "mainEntityOfPage": [
+        {
+          "@id": "https://faysalbyte.com/#website"
+        },
+        {
+          "@id": "https://faysalbyte.com/#github-profile"
+        }
+      ],
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://github.com/faysalbyte/faysalbyte/blob/main/certificate-upscaled.jpg"
+      },
+      "description": "MD Faysal Hossain (মোঃ ফয়সাল হোসেন), professionally known as faysalbyte, is a Dhaka, Bangladesh-based entrepreneur, NSDA-certified web design and development professional, MERN Stack Developer, Full-Stack Developer, API Architect, web designer and technical trainer. His work spans full-stack software engineering, custom websites and web applications, SaaS-oriented platforms, eCommerce systems, REST and GraphQL APIs, backend architecture, payment integrations, AI and GPT workflows, retrieval-augmented generation, WhatsApp Cloud API and omnichannel automation, technical SEO, Answer Engine Optimization, AI Optimization and Generative Engine Optimization. He builds secure, scalable, performance-oriented and search-ready digital solutions for businesses and remote clients in Bangladesh, the United States, the United Kingdom, Canada, Australia, Europe and international markets. His engineering approach emphasizes contract-first APIs, schema validation, tenant isolation, authentication and authorization, idempotent event processing, payment consistency, reliable background workflows, responsive interfaces, Core Web Vitals and machine-readable entity information.",
+      "disambiguatingDescription": "The individual and professional identity behind the faysalbyte brand, website and GitHub profile. This entity identifies MD Faysal Hossain of Dhaka, Bangladesh, also known as Md. Faysal Hossain and মোঃ ফয়সাল হোসেন.",
+      "jobTitle": [
+        "Entrepreneur",
+        "MERN Stack Developer",
+        "Full-Stack Developer",
+        "Senior Full-Stack MERN Developer",
+        "API Architect",
+        "Web Designer",
+        "Web Development Trainer",
+        "Technical SEO Practitioner",
+        "AI Search Optimization Practitioner"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dhaka",
+        "addressCountry": {
+          "@type": "Country",
+          "name": "Bangladesh"
+        }
+      },
+      "nationality": {
+        "@type": "Country",
+        "name": "Bangladesh"
+      },
+      "knowsLanguage": [
+        {
+          "@type": "Language",
+          "name": "English",
+          "alternateName": "en"
+        },
+        {
+          "@type": "Language",
+          "name": "Bengali",
+          "alternateName": "bn"
+        }
+      ],
+      "email": [
+        "mailto:faysalbyte@gmail.com",
+        "mailto:contact@faysalbyte.com"
+      ],
+      "telephone": "+8801595530901",
+      "contactPoint": [
+        {
+          "@id": "https://faysalbyte.com/#contact-professional"
+        },
+        {
+          "@id": "https://faysalbyte.com/#contact-business"
+        },
+        {
+          "@id": "https://faysalbyte.com/#contact-whatsapp"
+        }
+      ],
+      "sameAs": [
+        "https://faysalbyte.com",
+        "https://github.com/faysalbyte",
+        "https://linkedin.com/in/faysalbyte",
+        "https://x.com/faysalbyte"
+      ],
+      "brand": {
+        "@id": "https://faysalbyte.com/#brand"
+      },
+      "owns": {
+        "@id": "https://faysalbyte.com/#brand"
+      },
+      "worksFor": {
+        "@id": "https://faysalbyte.com/#professional-service"
+      },
+      "hasOccupation": [
+        {
+          "@id": "https://faysalbyte.com/#occupation-entrepreneur"
+        },
+        {
+          "@id": "https://faysalbyte.com/#occupation-mern-developer"
+        },
+        {
+          "@id": "https://faysalbyte.com/#occupation-full-stack-developer"
+        },
+        {
+          "@id": "https://faysalbyte.com/#occupation-api-architect"
+        },
+        {
+          "@id": "https://faysalbyte.com/#occupation-web-designer"
+        },
+        {
+          "@id": "https://faysalbyte.com/#occupation-technical-trainer"
+        }
+      ],
+      "hasCredential": [
+        {
+          "@id": "https://faysalbyte.com/#credential-nsda-web-development-level-5"
+        },
+        {
+          "@id": "https://faysalbyte.com/#credential-nsda-web-development-level-3"
+        },
+        {
+          "@id": "https://faysalbyte.com/#credential-nsda-web-design-level-3"
+        },
+        {
+          "@id": "https://faysalbyte.com/#credential-nsda-python-level-4"
+        },
+        {
+          "@id": "https://faysalbyte.com/#credential-nsda-android-level-4"
+        },
+        {
+          "@id": "https://faysalbyte.com/#credential-nsda-digital-marketing-level-3"
+        },
+        {
+          "@id": "https://faysalbyte.com/#credential-nsda-it-support-level-3"
+        },
+        {
+          "@id": "https://faysalbyte.com/#credential-nsda-computer-operation-level-3"
+        },
+        {
+          "@id": "https://faysalbyte.com/#credential-nsda-graphic-design-level-3"
+        },
+        {
+          "@id": "https://faysalbyte.com/#credential-bteb-office-application"
+        },
+        {
+          "@id": "https://faysalbyte.com/#credential-brac-ai-skills"
+        },
+        {
+          "@id": "https://faysalbyte.com/#credential-dipti-mern-training"
+        },
+        {
+          "@id": "https://faysalbyte.com/#credential-bacco-freelance-focus"
+        },
+        {
+          "@id": "https://faysalbyte.com/#credential-ucep-entrepreneurship"
+        },
+        {
+          "@id": "https://faysalbyte.com/#credential-nsda-tot-participation"
+        },
+        {
+          "@id": "https://faysalbyte.com/#credential-laptop-motherboard-level-2"
+        },
+        {
+          "@id": "https://faysalbyte.com/#credential-cctv-training"
+        },
+        {
+          "@id": "https://faysalbyte.com/#credential-cybersecurity-awareness"
+        },
+        {
+          "@id": "https://faysalbyte.com/#credential-fire-safety-training"
+        }
+      ],
+      "knowsAbout": [
+        {
+          "@id": "https://faysalbyte.com/#domain-software-engineering"
+        },
+        {
+          "@id": "https://faysalbyte.com/#domain-silicon-valley-engineering-practices"
+        },
+        {
+          "@id": "https://faysalbyte.com/#domain-full-stack-development"
+        },
+        {
+          "@id": "https://faysalbyte.com/#domain-mern-stack"
+        },
+        {
+          "@id": "https://faysalbyte.com/#domain-api-architecture"
+        },
+        {
+          "@id": "https://faysalbyte.com/#domain-contract-first-api"
+        },
+        {
+          "@id": "https://faysalbyte.com/#domain-database-engineering"
+        },
+        {
+          "@id": "https://faysalbyte.com/#domain-distributed-systems"
+        },
+        {
+          "@id": "https://faysalbyte.com/#domain-application-security"
+        },
+        {
+          "@id": "https://faysalbyte.com/#domain-ecommerce-engineering"
+        },
+        {
+          "@id": "https://faysalbyte.com/#domain-payment-engineering"
+        },
+        {
+          "@id": "https://faysalbyte.com/#domain-ai-engineering"
+        },
+        {
+          "@id": "https://faysalbyte.com/#domain-rag"
+        },
+        {
+          "@id": "https://faysalbyte.com/#domain-messaging-automation"
+        },
+        {
+          "@id": "https://faysalbyte.com/#domain-cloud-edge"
+        },
+        {
+          "@id": "https://faysalbyte.com/#domain-web-performance"
+        },
+        {
+          "@id": "https://faysalbyte.com/#domain-quality-assurance"
+        },
+        {
+          "@id": "https://faysalbyte.com/#domain-technical-seo"
+        },
+        {
+          "@id": "https://faysalbyte.com/#domain-aeo"
+        },
+        {
+          "@id": "https://faysalbyte.com/#domain-aio"
+        },
+        {
+          "@id": "https://faysalbyte.com/#domain-geo"
+        },
+        {
+          "@id": "https://faysalbyte.com/#domain-llmo"
+        },
+        {
+          "@id": "https://faysalbyte.com/#domain-structured-data"
+        },
+        {
+          "@id": "https://faysalbyte.com/#domain-responsive-design"
+        },
+        {
+          "@id": "https://faysalbyte.com/#domain-technical-training"
+        }
+      ],
+      "skills": [
+        "MongoDB",
+        "Express.js",
+        "React.js",
+        "Node.js",
+        "MERN Stack Development",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "ES6+",
+        "HTML5",
+        "CSS3",
+        "Tailwind CSS",
+        "Vue.js",
+        "Angular",
+        "GSAP",
+        "Python",
+        "FastAPI",
+        "Django",
+        "Django REST Framework",
+        "PHP",
+        "Kotlin",
+        "Android Development",
+        "Firebase Authentication",
+        "REST API Development",
+        "GraphQL",
+        "OpenAPI",
+        "Contract-First API Design",
+        "Schema Validation",
+        "Zod-Style Validation",
+        "MongoDB Schema Design",
+        "Database Indexing",
+        "Query Optimization",
+        "Redis",
+        "Distributed Caching",
+        "BullMQ-Style Message Queues",
+        "Background Workers",
+        "Scheduled Jobs",
+        "Retry Workers",
+        "Dead-Letter Queues",
+        "WebSockets",
+        "Server-Sent Events",
+        "Webhook Engineering",
+        "Idempotency",
+        "Cursor Pagination",
+        "Faceted Search",
+        "JWT Authentication",
+        "JWT Access and Refresh Token Rotation",
+        "OAuth 2.0",
+        "Single Sign-On",
+        "Role-Based Access Control",
+        "Multi-Tenant Architecture",
+        "API Gateway Patterns",
+        "Rate Limiting",
+        "HMAC Webhook Verification",
+        "bcrypt",
+        "Argon2",
+        "OWASP-Guided Security Practices",
+        "CORS",
+        "CSRF Protection",
+        "Input Validation",
+        "Input Sanitization",
+        "Secure HTTP Headers",
+        "Secret Management",
+        "Dependency Hygiene",
+        "Stripe Integration",
+        "PayPal Integration",
+        "SSLCommerz Integration",
+        "Payment Webhooks",
+        "Payment Reconciliation",
+        "Order State Machines",
+        "Atomic Inventory Updates",
+        "Stock Locking",
+        "Vendor Split Ledgers",
+        "Headless Commerce",
+        "Composable Commerce",
+        "Single-Vendor eCommerce",
+        "Multi-Vendor Marketplaces",
+        "B2B eCommerce",
+        "Custom MERN Storefronts",
+        "SaaS Architecture",
+        "Admin Dashboards",
+        "Workflow Dashboards",
+        "Booking and Appointment Systems",
+        "Time-Zone-Safe Scheduling",
+        "EdTech Platforms",
+        "Learning Management Systems",
+        "Social Media Scheduling",
+        "Content Approval Workflows",
+        "CRM Integrations",
+        "ERP Integrations",
+        "Spreadsheet Synchronization",
+        "Courier API Integrations",
+        "Social Media Graph APIs",
+        "WhatsApp Cloud API",
+        "WhatsApp Webhooks",
+        "Email Pipelines",
+        "SMS Pipelines",
+        "OTP Delivery",
+        "Real-Time Notifications",
+        "AI and GPT Integrations",
+        "LLM Tool Calling",
+        "Structured AI Output",
+        "Retrieval-Augmented Generation",
+        "Document Chunking",
+        "Text Embeddings",
+        "Vector Search",
+        "Metadata-Filtered Retrieval",
+        "Tenant-Isolated Retrieval",
+        "AI Lead Triage",
+        "AI Support Triage",
+        "Prompt Injection Filtering",
+        "Token Budgets",
+        "AI Cost Guardrails",
+        "AI Response Caching",
+        "Request Tracing",
+        "Cloudflare Workers",
+        "Cloudflare R2",
+        "CDN Delivery",
+        "Edge Computing",
+        "Edge Caching",
+        "Vercel",
+        "Render",
+        "Railway",
+        "Linux VPS",
+        "Nginx",
+        "Docker",
+        "MongoDB Atlas",
+        "Git",
+        "GitHub",
+        "Cloud Object Storage",
+        "Presigned Upload URLs",
+        "MIME Validation",
+        "WebP",
+        "AVIF",
+        "Responsive Web Design",
+        "Accessibility-Aware Markup",
+        "Low-Bandwidth Web Optimization",
+        "2G-Oriented Performance",
+        "Core Web Vitals",
+        "Largest Contentful Paint",
+        "Interaction to Next Paint",
+        "Cumulative Layout Shift",
+        "Code Splitting",
+        "Lazy Loading",
+        "Image Optimization",
+        "Caching",
+        "Fault Tolerance",
+        "High Availability",
+        "Scalability",
+        "Technical SEO",
+        "Answer Engine Optimization",
+        "AI Optimization",
+        "Generative Engine Optimization",
+        "Large Language Model Optimization",
+        "Entity SEO",
+        "Entity Clarity",
+        "Schema.org",
+        "JSON-LD",
+        "Person Structured Data",
+        "ProfessionalService Structured Data",
+        "FAQPage Structured Data",
+        "Canonical URLs",
+        "XML Sitemaps",
+        "robots.txt",
+        "Robots Meta Directives",
+        "Semantic HTML",
+        "Open Graph Metadata",
+        "Twitter Card Metadata",
+        "Server-Side Rendering",
+        "Pre-Rendering",
+        "Internal Linking",
+        "Topical Authority",
+        "Google Analytics 4",
+        "Google Ads",
+        "Meta Ads",
+        "Digital Marketing",
+        "Web Design Training",
+        "Web Development Training",
+        "Freelancing Training",
+        "Cybersecurity Awareness",
+        "IT Support",
+        "Computer Operation",
+        "Laptop Motherboard Repair",
+        "CCTV Installation and Maintenance",
+        "Fire Safety Awareness",
+        "Emergency Response Training"
+      ],
+      "makesOffer": {
+        "@id": "https://faysalbyte.com/#offer-catalog"
+      },
+      "subjectOf": [
+        {
+          "@id": "https://faysalbyte.com/#github-profile"
+        },
+        {
+          "@id": "https://faysalbyte.com/#faq"
+        }
+      ]
+    },
+    {
+      "@type": "Brand",
+      "@id": "https://faysalbyte.com/#brand",
+      "name": "faysalbyte",
+      "alternateName": [
+        "Faysal Byte",
+        "faysalbyte.com"
+      ],
+      "url": "https://faysalbyte.com",
+      "description": "faysalbyte is the professional and entrepreneurial development brand of MD Faysal Hossain. It represents his software engineering, web development, API architecture, eCommerce, AI automation, messaging integration, technical SEO and AI search optimization work.",
+      "slogan": "Secure, scalable and performance-oriented digital engineering for a connected world.",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://github.com/faysalbyte/faysalbyte/blob/main/md%20faysal%20hossain%20entrepreneur%20%26%20mern%20stack%20developer%20github%20account%20motion%20webp%20photo.webp"
+      },
+      "owner": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "founder": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "sameAs": [
+        "https://faysalbyte.com",
+        "https://github.com/faysalbyte",
+        "https://linkedin.com/in/faysalbyte",
+        "https://x.com/faysalbyte"
+      ]
+    },
+    {
+      "@type": [
+        "ProfessionalService",
+        "Organization"
+      ],
+      "@id": "https://faysalbyte.com/#professional-service",
+      "name": "faysalbyte",
+      "alternateName": "MD Faysal Hossain - Software Development and Digital Engineering",
+      "url": "https://faysalbyte.com",
+      "description": "The independent professional software development and digital engineering practice of MD Faysal Hossain, operating under the faysalbyte brand from Dhaka, Bangladesh. Its documented service capabilities include MERN and full-stack development, custom websites, SaaS-oriented web platforms, eCommerce architecture, REST and GraphQL APIs, backend engineering, payment integrations, AI and RAG automation, WhatsApp and omnichannel messaging, cloud and edge delivery, performance engineering, technical SEO, AEO, AIO and GEO. Available for remote engagements in Bangladesh and internationally.",
+      "founder": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "owner": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "brand": {
+        "@id": "https://faysalbyte.com/#brand"
+      },
+      "employee": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "provider": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Bangladesh"
+        },
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        },
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Europe"
+        },
+        {
+          "@type": "Place",
+          "name": "Worldwide remote markets"
+        }
+      ],
+      "availableLanguage": [
+        "English",
+        "Bengali"
+      ],
+      "email": [
+        "faysalbyte@gmail.com",
+        "contact@faysalbyte.com"
+      ],
+      "telephone": "+8801595530901",
+      "contactPoint": [
+        {
+          "@id": "https://faysalbyte.com/#contact-professional"
+        },
+        {
+          "@id": "https://faysalbyte.com/#contact-business"
+        },
+        {
+          "@id": "https://faysalbyte.com/#contact-whatsapp"
+        }
+      ],
+      "sameAs": [
+        "https://faysalbyte.com",
+        "https://github.com/faysalbyte",
+        "https://linkedin.com/in/faysalbyte",
+        "https://x.com/faysalbyte"
+      ],
+      "hasOfferCatalog": {
+        "@id": "https://faysalbyte.com/#offer-catalog"
+      },
+      "knowsAbout": [
+        "Software Engineering",
+        "MERN Stack Development",
+        "Full-Stack Development",
+        "API Architecture",
+        "SaaS Development",
+        "eCommerce Engineering",
+        "Payment Integrations",
+        "AI Automation",
+        "RAG Systems",
+        "WhatsApp Cloud API",
+        "Omnichannel Automation",
+        "Technical SEO",
+        "AEO",
+        "AIO",
+        "GEO",
+        "LLMO",
+        "Schema.org",
+        "JSON-LD",
+        "Core Web Vitals",
+        "Cloud and Edge Performance"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://faysalbyte.com/#website",
+      "url": "https://faysalbyte.com",
+      "name": "faysalbyte",
+      "alternateName": "MD Faysal Hossain",
+      "description": "The official professional website of MD Faysal Hossain (faysalbyte), presenting his identity, professional roles, software development capabilities, service areas, technical knowledge and credentials.",
+      "inLanguage": [
+        "en",
+        "bn"
+      ],
+      "publisher": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "creator": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "author": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "about": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "mainEntity": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "brand": {
+        "@id": "https://faysalbyte.com/#brand"
+      },
+      "copyrightHolder": {
+        "@id": "https://faysalbyte.com/#person"
+      }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://faysalbyte.com/#github-profile",
+      "url": "https://github.com/faysalbyte",
+      "name": "MD Faysal Hossain - GitHub Developer Profile",
+      "description": "The GitHub profile and professional README of MD Faysal Hossain (faysalbyte), documenting his software engineering skills, technology stack, architecture practices, platform capabilities, professional credentials, training, FAQs and development focus.",
+      "isPartOf": {
+        "@id": "https://faysalbyte.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "about": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "publisher": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "author": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://faysalbyte.com/#webpage",
+      "url": "https://faysalbyte.com",
+      "name": "MD Faysal Hossain | faysalbyte",
+      "description": "Professional profile and software engineering identity of MD Faysal Hossain (faysalbyte), an entrepreneur, MERN Stack Developer, Full-Stack Developer, API Architect and NSDA-certified web design and development professional based in Dhaka, Bangladesh.",
+      "isPartOf": {
+        "@id": "https://faysalbyte.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "about": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "author": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "publisher": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "MD Faysal Hossain",
+        "মোঃ ফয়সাল হোসেন",
+        "faysalbyte",
+        "MERN Stack Developer",
+        "Full-Stack Developer",
+        "API Architect",
+        "Entrepreneur",
+        "NSDA",
+        "Software Engineering",
+        "Web Development",
+        "eCommerce",
+        "AI Automation",
+        "RAG",
+        "SEO",
+        "AEO",
+        "AIO",
+        "GEO",
+        "LLMO",
+        "Dhaka Bangladesh",
+        "Worldwide Remote Development"
+      ]
+    },
+    {
+      "@type": "ContactPoint",
+      "@id": "https://faysalbyte.com/#contact-professional",
+      "contactType": "Professional inquiries",
+      "email": "faysalbyte@gmail.com",
+      "availableLanguage": [
+        "English",
+        "Bengali"
+      ],
+      "areaServed": "Worldwide"
+    },
+    {
+      "@type": "ContactPoint",
+      "@id": "https://faysalbyte.com/#contact-business",
+      "contactType": "Business and project inquiries",
+      "email": "contact@faysalbyte.com",
+      "availableLanguage": [
+        "English",
+        "Bengali"
+      ],
+      "areaServed": "Worldwide"
+    },
+    {
+      "@type": "ContactPoint",
+      "@id": "https://faysalbyte.com/#contact-whatsapp",
+      "contactType": "WhatsApp",
+      "telephone": "+8801595530901",
+      "url": "https://wa.me/8801595530901",
+      "availableLanguage": [
+        "English",
+        "Bengali"
+      ],
+      "areaServed": "Worldwide"
+    },
+    {
+      "@type": "Occupation",
+      "@id": "https://faysalbyte.com/#occupation-entrepreneur",
+      "name": "Entrepreneur",
+      "description": "Builds and delivers digital products, software development work and technology services through the faysalbyte professional brand.",
+      "occupationLocation": {
+        "@type": "Country",
+        "name": "Bangladesh"
+      },
+      "skills": [
+        "Digital Product Development",
+        "Software Services",
+        "Web Technology",
+        "Project Delivery",
+        "Business Development",
+        "Client Communication"
+      ]
+    },
+    {
+      "@type": "Occupation",
+      "@id": "https://faysalbyte.com/#occupation-mern-developer",
+      "name": "MERN Stack Developer",
+      "description": "Develops full-stack applications using MongoDB, Express.js, React.js and Node.js, including frontend interfaces, backend services, data models, authentication, APIs and production-oriented application workflows.",
+      "skills": [
+        "MongoDB",
+        "Express.js",
+        "React.js",
+        "Node.js",
+        "REST APIs",
+        "Authentication",
+        "Database Design",
+        "Schema Validation",
+        "Application Security",
+        "Performance Optimization"
+      ]
+    },
+    {
+      "@type": "Occupation",
+      "@id": "https://faysalbyte.com/#occupation-full-stack-developer",
+      "name": "Full-Stack Developer",
+      "description": "Works across frontend engineering, backend application development, databases, APIs, authentication, integrations, deployment and performance optimization.",
+      "skills": [
+        "React.js",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "HTML5",
+        "CSS3",
+        "Tailwind CSS",
+        "Vue.js",
+        "Angular",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Python",
+        "FastAPI",
+        "Django",
+        "Django REST Framework",
+        "REST",
+        "GraphQL"
+      ]
+    },
+    {
+      "@type": "Occupation",
+      "@id": "https://faysalbyte.com/#occupation-api-architect",
+      "name": "API Architect",
+      "description": "Designs API boundaries, contracts, authentication and authorization systems, validation rules, webhook workflows, distributed processing and third-party integrations.",
+      "skills": [
+        "REST API Architecture",
+        "GraphQL",
+        "OpenAPI",
+        "Contract-First API Design",
+        "JWT",
+        "OAuth 2.0",
+        "SSO",
+        "RBAC",
+        "Multi-Tenancy",
+        "HMAC Webhook Verification",
+        "Idempotency",
+        "Rate Limiting",
+        "Redis",
+        "Message Queues",
+        "Cursor Pagination"
+      ]
+    },
+    {
+      "@type": "Occupation",
+      "@id": "https://faysalbyte.com/#occupation-web-designer",
+      "name": "Web Designer",
+      "description": "Designs and develops responsive web interfaces and website experiences for business websites, portfolios, campaign pages, web applications, dashboards and commerce platforms.",
+      "skills": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Tailwind CSS",
+        "React.js",
+        "Next.js",
+        "Vue.js",
+        "Angular",
+        "GSAP",
+        "Responsive Design",
+        "Accessible Markup",
+        "Performance-Aware Design"
+      ]
+    },
+    {
+      "@type": "Occupation",
+      "@id": "https://faysalbyte.com/#occupation-technical-trainer",
+      "name": "Web Design and Web Development Trainer",
+      "description": "Teaches web design and web development for freelancing and job-ready technical skills. The profile documents two three-month teaching engagements under the World Bank-funded ASSET Project, at US IT Academy and IPTM IT. NSDA refresher Training of Trainers participation is documented separately as participation, not represented as a standalone trainer licence.",
+      "skills": [
+        "Web Design",
+        "Web Development",
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "React.js",
+        "Vue.js",
+        "Angular",
+        "Next.js",
+        "TypeScript",
+        "GSAP",
+        "PHP",
+        "WordPress",
+        "Shopify",
+        "Wix",
+        "Freelancing Skills"
+      ]
+    },
+    {
+      "@type": "OfferCatalog",
+      "@id": "https://faysalbyte.com/#offer-catalog",
+      "name": "faysalbyte Global Software Development and Digital Engineering Services",
+      "description": "A detailed catalog of web development, software engineering, backend architecture, eCommerce, payment integration, AI automation, messaging workflows, performance optimization, search optimization and technical training capabilities documented in the professional profile of MD Faysal Hossain.",
+      "url": "https://faysalbyte.com",
+      "provider": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "itemListElement": [
+        {
+          "@id": "https://faysalbyte.com/#offer-mern-development"
+        },
+        {
+          "@id": "https://faysalbyte.com/#offer-saas-development"
+        },
+        {
+          "@id": "https://faysalbyte.com/#offer-custom-websites"
+        },
+        {
+          "@id": "https://faysalbyte.com/#offer-ecommerce"
+        },
+        {
+          "@id": "https://faysalbyte.com/#offer-api-engineering"
+        },
+        {
+          "@id": "https://faysalbyte.com/#offer-payment-systems"
+        },
+        {
+          "@id": "https://faysalbyte.com/#offer-ai-rag"
+        },
+        {
+          "@id": "https://faysalbyte.com/#offer-whatsapp-omnichannel"
+        },
+        {
+          "@id": "https://faysalbyte.com/#offer-booking-edtech"
+        },
+        {
+          "@id": "https://faysalbyte.com/#offer-social-media-platforms"
+        },
+        {
+          "@id": "https://faysalbyte.com/#offer-enterprise-portals"
+        },
+        {
+          "@id": "https://faysalbyte.com/#offer-cloud-performance"
+        },
+        {
+          "@id": "https://faysalbyte.com/#offer-quality-security"
+        },
+        {
+          "@id": "https://faysalbyte.com/#offer-search-optimization"
+        },
+        {
+          "@id": "https://faysalbyte.com/#offer-training"
+        }
+      ]
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://faysalbyte.com/#offer-mern-development",
+      "name": "MERN Stack and Full-Stack Application Development",
+      "description": "Custom full-stack web applications built with MongoDB, Express.js, React.js, Node.js, Next.js, TypeScript and Python backend frameworks, with database design, API contracts, authentication, authorization, validation and deployment considerations.",
+      "itemOffered": {
+        "@id": "https://faysalbyte.com/#service-mern-development"
+      },
+      "seller": {
+        "@id": "https://faysalbyte.com/#professional-service"
+      },
+      "areaServed": "Worldwide remote engagements"
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://faysalbyte.com/#offer-saas-development",
+      "name": "SaaS and Multi-Tenant Platform Development",
+      "description": "SaaS-oriented application architecture with tenant-scoped data access, role-based permissions, authentication, administrative dashboards, audit logs, Redis caching, rate limiting, queues and integrated services.",
+      "itemOffered": {
+        "@id": "https://faysalbyte.com/#service-saas-development"
+      },
+      "seller": {
+        "@id": "https://faysalbyte.com/#professional-service"
+      },
+      "areaServed": "Worldwide remote engagements"
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://faysalbyte.com/#offer-custom-websites",
+      "name": "Custom Website and Web Platform Development",
+      "description": "Corporate and business websites, portfolio websites, interactive web-CVs, landing pages, micro-websites, campaign funnels, CMS websites, admin dashboards and custom web applications.",
+      "itemOffered": {
+        "@id": "https://faysalbyte.com/#service-custom-websites"
+      },
+      "seller": {
+        "@id": "https://faysalbyte.com/#professional-service"
+      },
+      "areaServed": "Worldwide remote engagements"
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://faysalbyte.com/#offer-ecommerce",
+      "name": "eCommerce and Marketplace Development",
+      "description": "Single-vendor, multi-vendor, B2B, headless and composable commerce architecture, including storefronts, catalogs, inventory, stock locks, order state machines, vendor split ledgers, payment gateways and commerce APIs.",
+      "itemOffered": {
+        "@id": "https://faysalbyte.com/#service-ecommerce"
+      },
+      "seller": {
+        "@id": "https://faysalbyte.com/#professional-service"
+      },
+      "areaServed": "Worldwide remote engagements"
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://faysalbyte.com/#offer-api-engineering",
+      "name": "API Development and Backend Architecture",
+      "description": "REST and GraphQL API engineering, OpenAPI-oriented contracts, schema validation, authentication, authorization, multi-tenant RBAC, rate limiting, pagination, webhooks, background jobs and third-party integrations.",
+      "itemOffered": {
+        "@id": "https://faysalbyte.com/#service-api-engineering"
+      },
+      "seller": {
+        "@id": "https://faysalbyte.com/#professional-service"
+      },
+      "areaServed": "Worldwide remote engagements"
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://faysalbyte.com/#offer-payment-systems",
+      "name": "Payment Gateway and Transaction Workflow Integration",
+      "description": "Stripe, PayPal and SSLCommerz integration, payment intents, webhook verification, idempotent processing, order-state transitions, refunds and reconciliation workflows.",
+      "itemOffered": {
+        "@id": "https://faysalbyte.com/#service-payment-systems"
+      },
+      "seller": {
+        "@id": "https://faysalbyte.com/#professional-service"
+      },
+      "areaServed": "Worldwide remote engagements"
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://faysalbyte.com/#offer-ai-rag",
+      "name": "AI, GPT, LLM and RAG Application Engineering",
+      "description": "LLM tool-calling, structured output, schema validation, retrieval-augmented generation, document chunking, embeddings, vector search, metadata filtering, AI lead and support triage, human approval workflows and token and cost guardrails.",
+      "itemOffered": {
+        "@id": "https://faysalbyte.com/#service-ai-rag"
+      },
+      "seller": {
+        "@id": "https://faysalbyte.com/#professional-service"
+      },
+      "areaServed": "Worldwide remote engagements"
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://faysalbyte.com/#offer-whatsapp-omnichannel",
+      "name": "WhatsApp Cloud API and Omnichannel Automation",
+      "description": "WhatsApp Cloud API webhooks, signature verification, inbound message routing, OTP and order notifications, template messages, email and SMS queues, retries, dead-letter handling and CRM synchronization.",
+      "itemOffered": {
+        "@id": "https://faysalbyte.com/#service-whatsapp-omnichannel"
+      },
+      "seller": {
+        "@id": "https://faysalbyte.com/#professional-service"
+      },
+      "areaServed": "Worldwide remote engagements"
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://faysalbyte.com/#offer-booking-edtech",
+      "name": "Booking, Appointment, EdTech and LMS Platforms",
+      "description": "Booking and appointment systems with slot locking, time-zone-safe scheduling and queued reminders, as well as educational portals and LMS workflows with batch management, competency tracking and learner progress monitoring.",
+      "itemOffered": {
+        "@id": "https://faysalbyte.com/#service-booking-edtech"
+      },
+      "seller": {
+        "@id": "https://faysalbyte.com/#professional-service"
+      },
+      "areaServed": "Worldwide remote engagements"
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://faysalbyte.com/#offer-social-media-platforms",
+      "name": "Social Media Management and Scheduling Platforms",
+      "description": "Social media Graph API integrations, OAuth token lifecycle management, scheduled post queues, media uploads, draft-to-approval workflows, retries and cross-channel metrics.",
+      "itemOffered": {
+        "@id": "https://faysalbyte.com/#service-social-media-platforms"
+      },
+      "seller": {
+        "@id": "https://faysalbyte.com/#professional-service"
+      },
+      "areaServed": "Worldwide remote engagements"
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://faysalbyte.com/#offer-enterprise-portals",
+      "name": "Enterprise, Civic, Healthcare and Real Estate Portals",
+      "description": "Enterprise portals, civic and government-oriented information portals, healthcare service directories and real estate listing platforms, with accessible interfaces, role-based access, tenant-aware data, faceted search and low-bandwidth delivery.",
+      "itemOffered": {
+        "@id": "https://faysalbyte.com/#service-enterprise-portals"
+      },
+      "seller": {
+        "@id": "https://faysalbyte.com/#professional-service"
+      },
+      "areaServed": "Worldwide remote engagements"
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://faysalbyte.com/#offer-cloud-performance",
+      "name": "Cloud, Edge and Web Performance Engineering",
+      "description": "Cloudflare Workers, Cloudflare R2, CDN delivery, edge caching, image optimization, Vercel, Render, Railway, Linux VPS, Nginx, Docker and performance-oriented deployment workflows.",
+      "itemOffered": {
+        "@id": "https://faysalbyte.com/#service-cloud-performance"
+      },
+      "seller": {
+        "@id": "https://faysalbyte.com/#professional-service"
+      },
+      "areaServed": "Worldwide remote engagements"
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://faysalbyte.com/#offer-quality-security",
+      "name": "Application Quality, Reliability and Security Engineering",
+      "description": "Validation at system boundaries, authentication and authorization controls, secure password handling, OWASP-guided hardening, idempotent processing, retries, dead-letter queues, graceful error handling, observability and production-oriented reliability practices.",
+      "itemOffered": {
+        "@id": "https://faysalbyte.com/#service-quality-security"
+      },
+      "seller": {
+        "@id": "https://faysalbyte.com/#professional-service"
+      },
+      "areaServed": "Worldwide remote engagements"
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://faysalbyte.com/#offer-search-optimization",
+      "name": "Technical SEO, AEO, AIO, GEO and LLMO",
+      "description": "Technical SEO, semantic content architecture, answer-first information, entity clarity, typed JSON-LD, Schema.org markup, crawlability, canonical URLs, XML sitemaps, robots directives, internal linking, Core Web Vitals and AI-answer readiness.",
+      "itemOffered": {
+        "@id": "https://faysalbyte.com/#service-search-optimization"
+      },
+      "seller": {
+        "@id": "https://faysalbyte.com/#professional-service"
+      },
+      "areaServed": "Worldwide remote engagements"
+    },
+    {
+      "@type": "Offer",
+      "@id": "https://faysalbyte.com/#offer-training",
+      "name": "Web Design and Web Development Training",
+      "description": "Freelancing-oriented technical training and instruction in web design, frontend development, JavaScript, modern frameworks, CMS platforms and practical website development.",
+      "itemOffered": {
+        "@id": "https://faysalbyte.com/#service-training"
+      },
+      "seller": {
+        "@id": "https://faysalbyte.com/#professional-service"
+      },
+      "areaServed": "Bangladesh"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://faysalbyte.com/#service-mern-development",
+      "name": "MERN Stack and Full-Stack Application Development",
+      "serviceType": [
+        "MERN Stack Development",
+        "Full-Stack Development",
+        "Frontend Engineering",
+        "Backend Engineering",
+        "Custom Web Application Development"
+      ],
+      "description": "Design and development of full-stack applications using MongoDB, Express.js, React.js and Node.js, with Next.js, TypeScript, REST, GraphQL, Python, FastAPI, Django and Django REST Framework where appropriate. Work includes frontend-backend integration, database schema design, indexed queries, authentication, authorization, validation, APIs and deployment considerations.",
+      "provider": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "brand": {
+        "@id": "https://faysalbyte.com/#brand"
+      },
+      "areaServed": "Worldwide",
+      "category": "Software Development"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://faysalbyte.com/#service-saas-development",
+      "name": "SaaS and Multi-Tenant Application Development",
+      "serviceType": [
+        "SaaS Development",
+        "Multi-Tenant Architecture",
+        "Admin SaaS Dashboards",
+        "Workflow Applications"
+      ],
+      "description": "SaaS-oriented platform architecture involving tenant-scoped database access, tenant-aware role-based permissions, authentication, audit logs, administrative dashboards, Redis caching, rate limiting, asynchronous processing and third-party service integrations.",
+      "provider": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "areaServed": "Worldwide",
+      "category": "SaaS Engineering"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://faysalbyte.com/#service-custom-websites",
+      "name": "Custom Website and Web Platform Development",
+      "serviceType": [
+        "Corporate Websites",
+        "Business Websites",
+        "Portfolio Websites",
+        "Interactive Web-CV Websites",
+        "Landing Pages",
+        "Campaign Funnels",
+        "Micro-Websites",
+        "CMS Websites",
+        "Custom Dashboards",
+        "Progressive Web Application Architecture",
+        "Responsive Websites",
+        "Static-First Websites"
+      ],
+      "description": "Website and platform development capabilities covering corporate and business websites, professional portfolios, interactive web-CVs, micro-portfolios, landing pages, campaign funnels, micro-websites, CMS-powered sites, custom dashboards, static-first experiences and responsive web interfaces. The documented approach includes lean forms, spam protection, server-side event tracking, A/B-ready variants, edge caching, optimized WebP and AVIF media, JSON-LD identity markup and low-bandwidth delivery.",
+      "provider": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "areaServed": "Worldwide",
+      "category": "Website Development"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://faysalbyte.com/#service-ecommerce",
+      "name": "eCommerce, Marketplace and Headless Commerce Engineering",
+      "serviceType": [
+        "Single-Vendor eCommerce",
+        "Multi-Vendor Marketplace",
+        "B2B eCommerce",
+        "Headless Commerce",
+        "Composable Commerce",
+        "Custom MERN Storefronts",
+        "Commerce APIs"
+      ],
+      "description": "Commerce system architecture for single-vendor stores, multi-vendor marketplaces, B2B stores and headless or composable commerce. Relevant capabilities include storefronts, product catalogs, variants, inventory management, atomic stock updates, stock locking, checkout workflows, payment intents, webhook-confirmed payment states, order state machines, vendor split ledgers, faceted search and indexed catalog queries.",
+      "provider": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "areaServed": "Worldwide",
+      "category": "eCommerce Engineering"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://faysalbyte.com/#service-api-engineering",
+      "name": "API Engineering and Backend Architecture",
+      "serviceType": [
+        "REST API Development",
+        "GraphQL API Development",
+        "OpenAPI-Oriented Design",
+        "Contract-First APIs",
+        "API Gateway Patterns",
+        "Backend Architecture",
+        "Third-Party API Integration"
+      ],
+      "description": "API architecture and backend engineering covering contract-first API definitions, OpenAPI-oriented design, request and response validation, structured error envelopes, authentication, authorization, JWT access and refresh token rotation, OAuth 2.0, SSO, RBAC, multi-tenancy, API gateway patterns, rate limiting, request-size limits, cursor pagination, webhooks, idempotency and resilient third-party integrations.",
+      "provider": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "areaServed": "Worldwide",
+      "category": "API and Backend Engineering"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://faysalbyte.com/#service-payment-systems",
+      "name": "Payment Gateway Integration and Transaction Engineering",
+      "serviceType": [
+        "Stripe Integration",
+        "PayPal Integration",
+        "SSLCommerz Integration",
+        "Payment Webhooks",
+        "Idempotent Payment Processing",
+        "Order State Management",
+        "Payment Reconciliation"
+      ],
+      "description": "Payment and transaction workflow integration involving Stripe, PayPal and SSLCommerz. Documented engineering patterns include payment intents, idempotency keys, webhook signature verification, provider-confirmed transaction states, order state machines, refund handling, reconciliation workflows and atomic inventory updates.",
+      "provider": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "areaServed": "Worldwide",
+      "category": "Payment Engineering"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://faysalbyte.com/#service-ai-rag",
+      "name": "AI, GPT, LLM and Retrieval-Augmented Generation Engineering",
+      "serviceType": [
+        "GPT Integration",
+        "LLM Tool Calling",
+        "Structured AI Output",
+        "Retrieval-Augmented Generation",
+        "Vector Search",
+        "AI Workflow Automation",
+        "AI Lead Triage",
+        "AI Support Triage"
+      ],
+      "description": "AI application and automation capabilities involving LLM tool-calling workflows, server-sent event streaming, structured JSON output, schema validation before actions execute, provider fallback paths, document chunking, embeddings, vector search, metadata filters, source-grounded retrieval, tenant-isolated knowledge access, lead and support triage, human approval steps, prompt-injection filtering, per-user and per-tenant token budgets, response caching and request tracing.",
+      "provider": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "areaServed": "Worldwide",
+      "category": "AI Engineering and Automation"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://faysalbyte.com/#service-whatsapp-omnichannel",
+      "name": "WhatsApp Cloud API and Omnichannel Messaging Automation",
+      "serviceType": [
+        "WhatsApp Cloud API Integration",
+        "Webhook Receivers",
+        "WhatsApp Template Messages",
+        "OTP Delivery",
+        "Email Automation",
+        "SMS Automation",
+        "CRM Synchronization",
+        "Notification Queues"
+      ],
+      "description": "Messaging and notification integrations involving WhatsApp Cloud API, signature-verified webhook receivers, inbound message routing, template messages for supported order updates and OTP workflows, WhatsApp session-window handling, email and SMS pipelines, CRM synchronization, background queues, exponential retries, idempotent consumers and dead-letter handling.",
+      "provider": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "areaServed": "Worldwide",
+      "category": "Messaging and Workflow Automation"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://faysalbyte.com/#service-booking-edtech",
+      "name": "Booking, Appointment, EdTech and Learning Management Platforms",
+      "serviceType": [
+        "Booking Systems",
+        "Appointment Scheduling",
+        "Time-Zone-Safe Scheduling",
+        "EdTech Portals",
+        "Learning Management Systems",
+        "Batch Management",
+        "Competency Tracking"
+      ],
+      "description": "Booking and appointment application capabilities involving slot locking, time-zone-safe scheduling and queue-based reminders, alongside educational technology and LMS architectures involving batch management, competency tracking and learner progress monitoring.",
+      "provider": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "areaServed": "Worldwide",
+      "category": "Booking and Education Technology"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://faysalbyte.com/#service-social-media-platforms",
+      "name": "Social Media Management and Publishing Automation",
+      "serviceType": [
+        "Social Media Graph API Integration",
+        "OAuth Token Management",
+        "Scheduled Publishing",
+        "Content Approval Workflows",
+        "Media Upload Pipelines",
+        "Cross-Channel Metrics"
+      ],
+      "description": "Social media management and scheduling architecture involving OAuth token lifecycle management, scheduled post queues, draft-to-approval content workflows, media upload pipelines, cross-channel metrics, automatic token refresh and retry mechanisms for failed publishing operations.",
+      "provider": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "areaServed": "Worldwide",
+      "category": "Social Media Automation"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://faysalbyte.com/#service-enterprise-portals",
+      "name": "Enterprise, Civic, Healthcare and Real Estate Web Portals",
+      "serviceType": [
+        "Enterprise Portals",
+        "Civic Portals",
+        "Government-Oriented Service Portals",
+        "Healthcare Portals",
+        "Real Estate Portals",
+        "Service Directories",
+        "Property Listing Platforms"
+      ],
+      "description": "Web platform architecture for enterprise workflows, civic and government-oriented information services, healthcare service directories and real estate listing discovery. Relevant capabilities include tenant-scoped access, role-based dashboards, audit logs, accessible low-bandwidth markup, emergency assistance flows, property listings, faceted search and responsive interfaces.",
+      "provider": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "areaServed": "Worldwide",
+      "category": "Sector-Specific Web Platforms"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://faysalbyte.com/#service-cloud-performance",
+      "name": "Cloud, Edge, Deployment and Web Performance Engineering",
+      "serviceType": [
+        "Cloudflare Workers",
+        "Cloudflare R2",
+        "CDN Delivery",
+        "Edge Computing",
+        "Edge Caching",
+        "Vercel Deployment",
+        "Render Deployment",
+        "Railway Deployment",
+        "Linux VPS",
+        "Nginx",
+        "Docker",
+        "Image Optimization"
+      ],
+      "description": "Cloud and deployment capabilities involving Cloudflare Workers, Cloudflare R2, CDN delivery, edge caching, Vercel, Render, Railway, Linux VPS environments, Nginx and Docker. Performance practices include optimized WebP and AVIF media, lean bundles, code splitting, lazy loading, deferred content, caching, indexed queries and Core Web Vitals-oriented optimization.",
+      "provider": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "areaServed": "Worldwide",
+      "category": "Cloud and Performance Engineering"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://faysalbyte.com/#service-quality-security",
+      "name": "Application Security, Reliability and Quality Engineering",
+      "serviceType": [
+        "Application Security",
+        "Authentication and Authorization",
+        "Input Validation",
+        "Schema Validation",
+        "Webhook Verification",
+        "Rate Limiting",
+        "Fault Tolerance",
+        "Error Handling",
+        "Observability"
+      ],
+      "description": "Security and reliability practices documented in the profile include JWT authentication, OAuth 2.0, SSO, RBAC, tenant-scoped data access, secure password hashing, CORS policy, CSRF protection, input sanitization, request validation, secure headers, secret handling, dependency hygiene, HMAC webhook verification, idempotent operations, retry processing, dead-letter queues, graceful error handling, request tracing and workflow monitoring. These are engineering practices and capabilities, not a claim of a specific external security audit or certification.",
+      "provider": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "areaServed": "Worldwide",
+      "category": "Software Quality and Application Security"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://faysalbyte.com/#service-search-optimization",
+      "name": "Technical SEO, AEO, AIO, GEO and LLMO",
+      "serviceType": [
+        "Technical SEO",
+        "Answer Engine Optimization",
+        "AI Optimization",
+        "Generative Engine Optimization",
+        "Large Language Model Optimization",
+        "Entity SEO",
+        "Structured Data Implementation"
+      ],
+      "description": "Search and AI discovery optimization covering clean URLs, canonical URLs, crawlable navigation, XML sitemaps, robots.txt, robots meta directives, internal linking, metadata, semantic HTML, server-rendered or pre-rendered content, Core Web Vitals, answer-first content, clear question-and-answer sections, entity consistency, typed Schema.org JSON-LD, Person and ProfessionalService structured data, FAQPage information and accessible source content. These practices aim to improve clarity and machine interpretation and do not guarantee search rankings, indexing or AI citations.",
+      "provider": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "areaServed": "Worldwide",
+      "category": "Search and AI Visibility Optimization"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://faysalbyte.com/#service-training",
+      "name": "Web Design and Web Development Training",
+      "serviceType": [
+        "Web Design Training",
+        "Web Development Training",
+        "Frontend Development Training",
+        "Freelancing-Oriented Technical Training"
+      ],
+      "description": "Technical instruction and training in web design and web development for job-ready and freelance-oriented learners. The profile documents two three-month teaching engagements under the World Bank-funded ASSET Project at US IT Academy and IPTM IT. The listed teaching technologies include HTML5, CSS3, JavaScript, React.js, Vue.js, Angular, Next.js, TypeScript, GSAP, PHP, WordPress, Shopify and Wix.",
+      "provider": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "areaServed": "Bangladesh",
+      "category": "Technical Education and Training"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://faysalbyte.com/#domain-software-engineering",
+      "name": "Software Engineering",
+      "description": "The systematic design, implementation, validation, deployment and maintenance of software systems, including architecture, security, reliability, maintainability and performance.",
+      "inDefinedTermSet": "https://schema.org"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://faysalbyte.com/#domain-silicon-valley-engineering-practices",
+      "name": "Silicon Valley-Standard Software Engineering Practices",
+      "alternateName": [
+        "Production-Oriented Software Engineering",
+        "Modern Product Engineering Practices"
+      ],
+      "description": "A positioning phrase used to describe an engineering approach emphasizing clear architecture, contract-first interfaces, maintainable code, validation, security, reliability, data integrity, performance, scalable workflows and operational discipline. It does not imply employment, endorsement, certification or affiliation with any Silicon Valley company or institution.",
+      "inDefinedTermSet": "https://schema.org"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://faysalbyte.com/#domain-full-stack-development",
+      "name": "Full-Stack Development",
+      "description": "Development across frontend interfaces, backend services, databases, APIs, authentication, integrations, deployment and application operations.",
+      "inDefinedTermSet": "https://schema.org"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://faysalbyte.com/#domain-mern-stack",
+      "name": "MERN Stack",
+      "description": "A JavaScript-oriented full-stack technology combination consisting of MongoDB, Express.js, React.js and Node.js.",
+      "inDefinedTermSet": "https://schema.org"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://faysalbyte.com/#domain-api-architecture",
+      "name": "API Architecture",
+      "description": "The design of API boundaries, resources, operations, contracts, data structures, authentication, authorization, error handling and integration behavior.",
+      "inDefinedTermSet": "https://schema.org"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://faysalbyte.com/#domain-contract-first-api",
+      "name": "Contract-First API Development",
+      "description": "An API development approach in which endpoint behavior, request and response schemas, error formats and interface expectations are defined before implementation.",
+      "inDefinedTermSet": "https://schema.org"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://faysalbyte.com/#domain-database-engineering",
+      "name": "Database Engineering",
+      "description": "Database schema design, indexing, query optimization, data validation, tenant-aware access and consistency across application workflows.",
+      "inDefinedTermSet": "https://schema.org"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://faysalbyte.com/#domain-distributed-systems",
+      "name": "Distributed Systems and Asynchronous Processing",
+      "description": "Coordinating services, background workers, queues, caches, scheduled tasks, webhooks and retries across distributed application components.",
+      "inDefinedTermSet": "https://schema.org"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://faysalbyte.com/#domain-application-security",
+      "name": "Application Security",
+      "description": "Protecting applications and data through authentication, authorization, validation, secure password handling, request controls, webhook verification, secret management and secure operational practices.",
+      "inDefinedTermSet": "https://schema.org"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://faysalbyte.com/#domain-ecommerce-engineering",
+      "name": "eCommerce Engineering",
+      "description": "Engineering commerce systems covering catalogs, storefronts, inventory, checkout, payments, orders, vendor workflows and transaction consistency.",
+      "inDefinedTermSet": "https://schema.org"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://faysalbyte.com/#domain-payment-engineering",
+      "name": "Payment and Transaction Engineering",
+      "description": "Payment gateway integrations, payment intents, webhook confirmation, idempotency, order-state transitions, refunds and transaction reconciliation.",
+      "inDefinedTermSet": "https://schema.org"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://faysalbyte.com/#domain-ai-engineering",
+      "name": "AI Application Engineering",
+      "description": "Integration of large language models and AI capabilities into software applications using structured output, tool calling, retrieval, validation, workflow controls and monitoring.",
+      "inDefinedTermSet": "https://schema.org"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://faysalbyte.com/#domain-rag",
+      "name": "Retrieval-Augmented Generation",
+      "alternateName": "RAG",
+      "description": "An AI architecture that retrieves relevant source information before generation, using techniques such as document chunking, embeddings, vector search, metadata filters and source-grounded responses.",
+      "inDefinedTermSet": "https://schema.org"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://faysalbyte.com/#domain-messaging-automation",
+      "name": "Omnichannel Messaging Automation",
+      "description": "Coordinating messaging channels and notification workflows through APIs, webhooks, queues, retries, idempotent consumers and integrations with business systems.",
+      "inDefinedTermSet": "https://schema.org"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://faysalbyte.com/#domain-cloud-edge",
+      "name": "Cloud and Edge Computing",
+      "description": "Using cloud infrastructure, distributed edge execution, object storage, content delivery networks and caching to deliver web applications and media.",
+      "inDefinedTermSet": "https://schema.org"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://faysalbyte.com/#domain-web-performance",
+      "name": "Web Performance Engineering",
+      "description": "Improving page loading, interactivity, visual stability, resource usage and response times through caching, media optimization, code splitting, lazy loading, indexed queries and efficient delivery.",
+      "inDefinedTermSet": "https://schema.org"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://faysalbyte.com/#domain-quality-assurance",
+      "name": "Software Quality and Reliability Practices",
+      "description": "Validation, predictable API contracts, error handling, retry policies, idempotency, auditability, observability, fault tolerance and data integrity. This term describes documented engineering practices and does not assert a particular formal QA certification.",
+      "inDefinedTermSet": "https://schema.org"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://faysalbyte.com/#domain-technical-seo",
+      "name": "Technical SEO",
+      "alternateName": "Search Engine Optimization",
+      "description": "Technical and structural website optimization involving crawlability, indexing directives, canonical URLs, XML sitemaps, metadata, semantic markup, internal links and performance.",
+      "inDefinedTermSet": "https://schema.org"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://faysalbyte.com/#domain-aeo",
+      "name": "Answer Engine Optimization",
+      "alternateName": "AEO",
+      "description": "Structuring useful, direct and clearly phrased information so answer-oriented search experiences can understand and extract relevant answers.",
+      "inDefinedTermSet": "https://schema.org"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://faysalbyte.com/#domain-aio",
+      "name": "AI Optimization",
+      "alternateName": "AIO",
+      "description": "Improving the factual consistency, semantic structure, entity clarity and machine readability of digital content for AI-powered discovery systems.",
+      "inDefinedTermSet": "https://schema.org"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://faysalbyte.com/#domain-geo",
+      "name": "Generative Engine Optimization",
+      "alternateName": "GEO",
+      "description": "Preparing digital content and entity information to be clear, factual, structured and retrievable in generative search and AI-generated answer experiences.",
+      "inDefinedTermSet": "https://schema.org"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://faysalbyte.com/#domain-llmo",
+      "name": "Large Language Model Optimization",
+      "alternateName": "LLMO",
+      "description": "A content and entity optimization discipline focused on making information understandable, well-structured and retrievable by large language model-powered systems.",
+      "inDefinedTermSet": "https://schema.org"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://faysalbyte.com/#domain-structured-data",
+      "name": "Schema.org and JSON-LD Structured Data",
+      "description": "Machine-readable structured information using Schema.org vocabulary and JSON-LD serialization to describe entities, services, credentials, pages and relationships.",
+      "inDefinedTermSet": "https://schema.org"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://faysalbyte.com/#domain-responsive-design",
+      "name": "Responsive and Low-Bandwidth Web Design",
+      "description": "Designing interfaces for varied screen sizes and network conditions, including constrained mobile connections, budget devices and compact displays.",
+      "inDefinedTermSet": "https://schema.org"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://faysalbyte.com/#domain-technical-training",
+      "name": "Technical and Freelancing-Oriented Training",
+      "description": "Teaching practical web design and web development technologies, workflows and skills for learners preparing for technical work and freelancing.",
+      "inDefinedTermSet": "https://schema.org"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://faysalbyte.com/#organization-nsda",
+      "name": "National Skills Development Authority",
+      "alternateName": "NSDA",
+      "url": "https://nsda.gov.bd",
+      "description": "Bangladesh's National Skills Development Authority, identified as the recognizing authority for the NSDA National Skills Certificates and Statements of Achievement listed in this profile.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "Bangladesh"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://faysalbyte.com/#organization-bteb",
+      "name": "Bangladesh Technical Education Board",
+      "alternateName": "BTEB",
+      "description": "Bangladesh Technical Education Board, identified as the issuing or awarding body for the Computer Office Application National Skill Standard Basic Course qualification.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "Bangladesh"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://faysalbyte.com/#organization-brac",
+      "name": "BRAC Education Programme and Social Innovation Lab",
+      "alternateName": [
+        "BRAC Education Programme",
+        "BRAC Social Innovation Lab"
+      ],
+      "description": "Organizations identified in the BRAC AI Skills Training certificate."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://faysalbyte.com/#organization-dipti",
+      "name": "Daffodil Institute of IT",
+      "alternateName": "DIPTI",
+      "description": "Training institution identified in the MERN Stack Web Development Training certificate issued under the BYETS project."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://faysalbyte.com/#organization-bacco",
+      "name": "Bangladesh Association of Call Center and Outsourcing",
+      "alternateName": "BACCO",
+      "description": "Organization identified in the Freelance Focus: Upskilling for a Better Future certificate."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://faysalbyte.com/#organization-ict-division",
+      "name": "ICT Division, Government of Bangladesh",
+      "description": "Government organization identified in the Freelance Focus programme."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://faysalbyte.com/#organization-ucep",
+      "name": "UCEP Bangladesh",
+      "description": "Organization associated with the Entrepreneurship Development Training programme listed in this profile."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://faysalbyte.com/#organization-department-of-labour",
+      "name": "Department of Labour, Ministry of Labour and Employment",
+      "description": "Government department identified in the Entrepreneurship Development Training certificate."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://faysalbyte.com/#organization-business-promotion-council",
+      "name": "Business Promotion Council",
+      "description": "Organization identified in the Laptop Motherboard Repair and Servicing and CCTV Installation, Servicing and Maintenance training records."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://faysalbyte.com/#organization-bangladesh-computer-samity",
+      "name": "Bangladesh Computer Samity",
+      "alternateName": "BCS",
+      "description": "Organization identified in the Laptop Motherboard Repair and Servicing and CCTV Installation, Servicing and Maintenance training records."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://faysalbyte.com/#organization-byte-care",
+      "name": "CS Byte Care Academy",
+      "description": "Training provider identified in the Cyber Security Awareness course certificate."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://faysalbyte.com/#organization-muslim-aid-institute",
+      "name": "Muslim Aid Institute of Technology",
+      "description": "Training institution identified in the Fire Safety, Emergency Response and Rescue Training and Drill certificate."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://faysalbyte.com/#organization-tcfos",
+      "name": "Training Centre of First Aid and Occupational Safety",
+      "alternateName": "TCFOS",
+      "description": "Training organization identified in the Fire Safety, Emergency Response and Rescue Training and Drill certificate."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://faysalbyte.com/#organization-asset",
+      "name": "ASSET Project",
+      "description": "The World Bank-funded ASSET Project under which MD Faysal Hossain documents two three-month teaching engagements in web design and web development for freelancing."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://faysalbyte.com/#organization-world-bank",
+      "name": "World Bank",
+      "url": "https://www.worldbank.org",
+      "description": "The international development institution identified in the README as the funder of the ASSET Project. This relationship describes the project funding context, not an employment or direct affiliation claim."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://faysalbyte.com/#organization-us-it-academy",
+      "name": "US IT Academy",
+      "description": "Training institution at which MD Faysal Hossain documents a three-month ASSET Project teaching engagement."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://faysalbyte.com/#organization-iptm-it",
+      "name": "IPTM IT",
+      "description": "Training institution at which MD Faysal Hossain documents a three-month ASSET Project teaching engagement."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://faysalbyte.com/#organization-avpn",
+      "name": "AVPN",
+      "description": "Organization identified in the AI Opportunity Fund: Asia-Pacific context associated with the BRAC AI Skills Training programme."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://faysalbyte.com/#organization-google-org",
+      "name": "Google.org",
+      "url": "https://www.google.org",
+      "description": "Organization identified as a supporter of the AI Opportunity Fund: Asia-Pacific programme associated with the BRAC AI Skills Training certificate."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://faysalbyte.com/#organization-adb",
+      "name": "Asian Development Bank",
+      "alternateName": "ADB",
+      "url": "https://www.adb.org",
+      "description": "Organization identified in the AI Opportunity Fund: Asia-Pacific programme context associated with the BRAC AI Skills Training certificate."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://faysalbyte.com/#organization-swisscontact",
+      "name": "Swisscontact",
+      "url": "https://www.swisscontact.org",
+      "description": "Organization identified in the BYETS project context associated with the DIPTI MERN Stack training certificate."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://faysalbyte.com/#organization-netherlands",
+      "name": "Kingdom of the Netherlands",
+      "description": "Development partner identified in the BYETS project context associated with the DIPTI MERN Stack training certificate."
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "@id": "https://faysalbyte.com/#credential-nsda-web-development-level-5",
+      "name": "Web Design and Development for Freelancing",
+      "credentialCategory": "National Skills Certificate",
+      "description": "NSDA National Skills Certificate, Level 5, in Web Design and Development for Freelancing. The README identifies eCommerce, frontend and backend frameworks, project proposals and team leadership among the areas of focus.",
+      "educationalLevel": "Level 5",
+      "recognizedBy": {
+        "@id": "https://faysalbyte.com/#organization-nsda"
+      },
+      "about": [
+        "Web Design",
+        "Web Development",
+        "Freelancing",
+        "eCommerce",
+        "Frontend Frameworks",
+        "Backend Frameworks",
+        "Project Proposals",
+        "Team Leadership"
+      ],
+      "url": "https://github.com/faysalbyte/faysalbyte/blob/main/certificates/md-faysal-hossain-nsda-web-design-and-development-for-freelancing-level-5-national-skills-certificate.png"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "@id": "https://faysalbyte.com/#credential-nsda-web-development-level-3",
+      "name": "Web Design and Development for Freelancing",
+      "credentialCategory": "National Skills Certificate",
+      "description": "NSDA National Skills Certificate, Level 3, in Web Design and Development for Freelancing. The README identifies HTML, CSS, JavaScript, CSS frameworks and website development as areas of focus.",
+      "educationalLevel": "Level 3",
+      "recognizedBy": {
+        "@id": "https://faysalbyte.com/#organization-nsda"
+      },
+      "about": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "CSS Frameworks",
+        "Website Development",
+        "Freelancing"
+      ],
+      "url": "https://github.com/faysalbyte/faysalbyte/blob/main/certificates/md-faysal-hossain-nsda-web-design-and-development-for-freelancing-level-3-certificate.png"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "@id": "https://faysalbyte.com/#credential-nsda-web-design-level-3",
+      "name": "Web Design",
+      "credentialCategory": "National Skills Certificate",
+      "description": "NSDA National Skills Certificate, Level 3, in Web Design, with HTML, CSS, JavaScript and frontend web design listed as areas of focus.",
+      "educationalLevel": "Level 3",
+      "recognizedBy": {
+        "@id": "https://faysalbyte.com/#organization-nsda"
+      },
+      "about": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Frontend Web Design"
+      ],
+      "url": "https://github.com/faysalbyte/faysalbyte/blob/main/certificates/md-faysal-hossain-nsda-web-design-level-3-certificate.png"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "@id": "https://faysalbyte.com/#credential-nsda-python-level-4",
+      "name": "Web Application Development with Python",
+      "credentialCategory": "National Skills Certificate",
+      "description": "NSDA National Skills Certificate, Level 4, in Web Application Development with Python. The README identifies Python, Django, Django REST Framework, database models, forms and user management as areas of focus.",
+      "educationalLevel": "Level 4",
+      "recognizedBy": {
+        "@id": "https://faysalbyte.com/#organization-nsda"
+      },
+      "about": [
+        "Python",
+        "Django",
+        "Django REST Framework",
+        "Database Models",
+        "Forms",
+        "User Management",
+        "Web Application Development"
+      ],
+      "url": "https://github.com/faysalbyte/faysalbyte/blob/main/certificates/md-faysal-hossain-nsda-web-application-development-with-python-level-4-certificate.png"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "@id": "https://faysalbyte.com/#credential-nsda-android-level-4",
+      "name": "Android Mobile Application Development",
+      "credentialCategory": "National Skills Certificate",
+      "description": "NSDA National Skills Certificate, Level 4, in Android Mobile Application Development. The README identifies Kotlin, object-oriented programming, databases, API integration and application deployment as areas of focus.",
+      "educationalLevel": "Level 4",
+      "recognizedBy": {
+        "@id": "https://faysalbyte.com/#organization-nsda"
+      },
+      "about": [
+        "Android Development",
+        "Kotlin",
+        "Object-Oriented Programming",
+        "Databases",
+        "API Integration",
+        "Application Deployment"
+      ],
+      "url": "https://github.com/faysalbyte/faysalbyte/blob/main/certificates/md-faysal-hossain-nsda-android-mobile-application-development-level-4-certificate.png"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "@id": "https://faysalbyte.com/#credential-nsda-digital-marketing-level-3",
+      "name": "Digital Marketing for Freelancing",
+      "credentialCategory": "National Skills Certificate",
+      "description": "NSDA National Skills Certificate, Level 3, in Digital Marketing for Freelancing. The README identifies SEO, SEM, social media marketing and digital marketing as areas of focus.",
+      "educationalLevel": "Level 3",
+      "recognizedBy": {
+        "@id": "https://faysalbyte.com/#organization-nsda"
+      },
+      "about": [
+        "Digital Marketing",
+        "SEO",
+        "SEM",
+        "Social Media Marketing",
+        "Freelancing"
+      ],
+      "url": "https://github.com/faysalbyte/faysalbyte/blob/main/certificates/md-faysal-hossain-nsda-digital-marketing-for-freelancing-level-3-certificate.png"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "@id": "https://faysalbyte.com/#credential-nsda-it-support-level-3",
+      "name": "IT Support Service",
+      "credentialCategory": "National Skills Certificate",
+      "description": "NSDA National Skills Certificate, Level 3, in IT Support Service. The README identifies operating systems, software installation, PC assembly, troubleshooting, networking and backup as areas of focus.",
+      "educationalLevel": "Level 3",
+      "recognizedBy": {
+        "@id": "https://faysalbyte.com/#organization-nsda"
+      },
+      "about": [
+        "IT Support",
+        "Operating Systems",
+        "Software Installation",
+        "PC Assembly",
+        "Troubleshooting",
+        "Networking",
+        "Backup"
+      ],
+      "url": "https://github.com/faysalbyte/faysalbyte/blob/main/certificates/md-faysal-hossain-nsda-it-support-service-level-3-certificate.png"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "@id": "https://faysalbyte.com/#credential-nsda-computer-operation-level-3",
+      "name": "Computer Operation",
+      "credentialCategory": "Statement of Achievement",
+      "description": "NSDA Level 3 Statement of Achievement in Computer Operation. The README identifies computer operation, word processing, digital resources and workplace communication as areas of focus. This is represented as a Statement of Achievement, not as a National Skills Certificate.",
+      "educationalLevel": "Level 3",
+      "recognizedBy": {
+        "@id": "https://faysalbyte.com/#organization-nsda"
+      },
+      "about": [
+        "Computer Operation",
+        "Word Processing",
+        "Digital Resources",
+        "Workplace Communication"
+      ],
+      "url": "https://github.com/faysalbyte/faysalbyte/blob/main/certificates/md-faysal-hossain-nsda-computer-operation-level-3-statement-of-achievement.png"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "@id": "https://faysalbyte.com/#credential-nsda-graphic-design-level-3",
+      "name": "Graphic Design for Freelancing",
+      "credentialCategory": "Statement of Achievement",
+      "description": "NSDA Level 3 Statement of Achievement in Graphic Design for Freelancing. The README identifies graphic design, client communication, workplace interaction and ICT ethics as areas of focus. This is represented as a Statement of Achievement, not as a National Skills Certificate.",
+      "educationalLevel": "Level 3",
+      "recognizedBy": {
+        "@id": "https://faysalbyte.com/#organization-nsda"
+      },
+      "about": [
+        "Graphic Design",
+        "Freelancing",
+        "Client Communication",
+        "Workplace Interaction",
+        "ICT Ethics"
+      ],
+      "url": "https://github.com/faysalbyte/faysalbyte/blob/main/certificates/md-faysal-hossain-nsda-graphic-design-for-freelancing-level-3-statement-of-achievement.png"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "@id": "https://faysalbyte.com/#credential-bteb-office-application",
+      "name": "Computer Office Application",
+      "credentialCategory": "National Skill Standard Basic Course Certificate",
+      "description": "Computer Office Application qualification issued under the Bangladesh Technical Education Board National Skill Standard Basic Course Examination. The README records a 360-hour, six-month course.",
+      "recognizedBy": {
+        "@id": "https://faysalbyte.com/#organization-bteb"
+      },
+      "about": [
+        "Computer Office Applications",
+        "Office Productivity",
+        "Computer Operation"
+      ],
+      "url": "https://github.com/faysalbyte/faysalbyte/blob/main/certificates/md-faysal-hossain-bteb-computer-office-application-certificate.png"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "@id": "https://faysalbyte.com/#credential-brac-ai-skills",
+      "name": "AI Skills Training",
+      "credentialCategory": "Certificate of Completion",
+      "description": "Certificate of Completion for AI Skills Training through the BRAC Education Programme and Social Innovation Lab, as part of the AI Opportunity Fund: Asia-Pacific initiative. The README identifies AVPN, Google.org and the Asian Development Bank in the programme context.",
+      "recognizedBy": {
+        "@id": "https://faysalbyte.com/#organization-brac"
+      },
+      "about": [
+        "Artificial Intelligence",
+        "AI Skills",
+        "Digital Skills"
+      ],
+      "url": "https://github.com/faysalbyte/faysalbyte/blob/main/certificates/md-faysal-hossain-brac-ai-skills-training-certificate-of-completion.png"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "@id": "https://faysalbyte.com/#credential-dipti-mern-training",
+      "name": "MERN Stack Web Development Training",
+      "credentialCategory": "Certificate of Participation",
+      "description": "Certificate of Participation for MERN Stack Web Development Training at DIPTI under the BYETS project. The README identifies MongoDB, Express.js, React.js and Node.js as the training focus. This credential represents training participation and is not described as an NSDA National Skills Certificate.",
+      "recognizedBy": {
+        "@id": "https://faysalbyte.com/#organization-dipti"
+      },
+      "about": [
+        "MongoDB",
+        "Express.js",
+        "React.js",
+        "Node.js",
+        "MERN Stack Development"
+      ],
+      "url": "https://github.com/faysalbyte/faysalbyte/blob/main/certificates/md-faysal-hossain-dipti-byets-mern-stack-web-development-training-certificate.png"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "@id": "https://faysalbyte.com/#credential-bacco-freelance-focus",
+      "name": "Freelance Focus: Upskilling for a Better Future",
+      "credentialCategory": "Certificate of Completion",
+      "description": "Certificate of Completion for the Freelance Focus upskilling programme associated with BACCO and the ICT Division. Two scans of the same certificate are available in the repository; they represent one credential.",
+      "recognizedBy": [
+        {
+          "@id": "https://faysalbyte.com/#organization-bacco"
+        },
+        {
+          "@id": "https://faysalbyte.com/#organization-ict-division"
+        }
+      ],
+      "about": [
+        "Freelancing",
+        "Professional Upskilling",
+        "Digital Skills"
+      ],
+      "url": "https://github.com/faysalbyte/faysalbyte/blob/main/certificates/md-faysal-hossain-bacco-ict-division-freelance-focus-certificate-of-completion-scan-1.png"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "@id": "https://faysalbyte.com/#credential-ucep-entrepreneurship",
+      "name": "Entrepreneurship Development Training",
+      "credentialCategory": "Training Certificate",
+      "description": "Entrepreneurship Development Training through UCEP Bangladesh and the Department of Labour, Ministry of Labour and Employment. The README identifies business planning, market research, business operations, costing, financial management and green business practices as areas of focus.",
+      "recognizedBy": [
+        {
+          "@id": "https://faysalbyte.com/#organization-ucep"
+        },
+        {
+          "@id": "https://faysalbyte.com/#organization-department-of-labour"
+        }
+      ],
+      "about": [
+        "Entrepreneurship",
+        "Business Planning",
+        "Market Research",
+        "Business Operations",
+        "Costing",
+        "Financial Management",
+        "Green Business Practices"
+      ],
+      "url": "https://github.com/faysalbyte/faysalbyte/blob/main/certificates/md-faysal-hossain-ucep-entrepreneurship-development-training-certificate.png"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "@id": "https://faysalbyte.com/#credential-nsda-tot-participation",
+      "name": "Refresher Training of Trainers",
+      "credentialCategory": "Certificate of Participation",
+      "description": "Participation in NSDA Refresher Training of Trainers. The README identifies competency-based training and assessment, technical and vocational education and training, occupational safety, inclusive learning and assessment design. This is recorded as participation in refresher training and not as a separate trainer licence or National Skills Certificate.",
+      "recognizedBy": {
+        "@id": "https://faysalbyte.com/#organization-nsda"
+      },
+      "about": [
+        "Training of Trainers",
+        "Competency-Based Training",
+        "Competency-Based Assessment",
+        "TVET",
+        "Occupational Safety",
+        "Inclusive Learning",
+        "Assessment Design"
+      ],
+      "url": "https://github.com/faysalbyte/faysalbyte/blob/main/certificates/md-faysal-hossain-nsda-refresher-training-of-trainers-participation-certificate.png"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "@id": "https://faysalbyte.com/#credential-laptop-motherboard-level-2",
+      "name": "Laptop Motherboard Repair and Servicing",
+      "credentialCategory": "Training Certificate - Level 2",
+      "description": "Level 2 training certificate for Laptop Motherboard Repair and Servicing, associated with the Business Promotion Council and Bangladesh Computer Samity. The README identifies laptop motherboard diagnostics, repair and servicing as the training focus.",
+      "recognizedBy": [
+        {
+          "@id": "https://faysalbyte.com/#organization-business-promotion-council"
+        },
+        {
+          "@id": "https://faysalbyte.com/#organization-bangladesh-computer-samity"
+        }
+      ],
+      "educationalLevel": "Level 2",
+      "about": [
+        "Laptop Hardware",
+        "Motherboard Diagnostics",
+        "Motherboard Repair",
+        "Hardware Servicing"
+      ],
+      "url": "https://github.com/faysalbyte/faysalbyte/blob/main/certificates/md-faysal-hossain-laptop-motherboard-repair-servicing-level-2-certificate.png"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "@id": "https://faysalbyte.com/#credential-cctv-training",
+      "name": "CCTV Installation, Servicing and Maintenance",
+      "credentialCategory": "Training Certificate",
+      "description": "Training certificate for CCTV Installation, Servicing and Maintenance, associated with the Business Promotion Council and Bangladesh Computer Samity.",
+      "recognizedBy": [
+        {
+          "@id": "https://faysalbyte.com/#organization-business-promotion-council"
+        },
+        {
+          "@id": "https://faysalbyte.com/#organization-bangladesh-computer-samity"
+        }
+      ],
+      "about": [
+        "CCTV Installation",
+        "CCTV Servicing",
+        "CCTV Maintenance"
+      ],
+      "url": "https://github.com/faysalbyte/faysalbyte/blob/main/certificates/md-faysal-hossain-cctv-installation-servicing-maintenance-training-certificate.png"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "@id": "https://faysalbyte.com/#credential-cybersecurity-awareness",
+      "name": "Cyber Security Awareness",
+      "credentialCategory": "Certificate of Completion",
+      "description": "Cyber Security Awareness course completion certificate associated with CS Byte Care Academy. The README identifies cybersecurity awareness and safe digital practices as the course focus.",
+      "recognizedBy": {
+        "@id": "https://faysalbyte.com/#organization-byte-care"
+      },
+      "about": [
+        "Cybersecurity Awareness",
+        "Safe Digital Practices",
+        "Digital Safety"
+      ],
+      "url": "https://github.com/faysalbyte/faysalbyte/blob/main/certificates/md-faysal-hossain-cybersecurity-awareness-course-certificate.png"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "@id": "https://faysalbyte.com/#credential-fire-safety-training",
+      "name": "Fire Safety, Emergency Response and Rescue Training and Drill",
+      "credentialCategory": "Training Certificate",
+      "description": "Training certificate for Fire Safety, Emergency Response and Rescue Training and Drill, associated with Muslim Aid Institute of Technology and the Training Centre of First Aid and Occupational Safety. The README identifies fire safety, emergency response, firefighting, first aid and rescue procedures as the training focus.",
+      "recognizedBy": [
+        {
+          "@id": "https://faysalbyte.com/#organization-muslim-aid-institute"
+        },
+        {
+          "@id": "https://faysalbyte.com/#organization-tcfos"
+        }
+      ],
+      "about": [
+        "Fire Safety",
+        "Emergency Response",
+        "Firefighting",
+        "First Aid",
+        "Rescue Procedures",
+        "Occupational Safety"
+      ],
+      "url": "https://github.com/faysalbyte/faysalbyte/blob/main/certificates/md-faysal-hossain-fire-safety-emergency-response-rescue-training-certificate.png"
+    },
+    {
+      "@type": "Role",
+      "@id": "https://faysalbyte.com/#role-instructor-us-it-academy",
+      "roleName": "Web Design and Web Development for Freelancing Instructor",
+      "description": "A three-month teaching engagement at US IT Academy under the World Bank-funded ASSET Project. The README identifies HTML5, CSS3, JavaScript, React.js, Vue.js, Angular, Next.js, TypeScript, GSAP, PHP and CMS technologies among the teaching topics.",
+      "member": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "worksFor": {
+        "@id": "https://faysalbyte.com/#organization-us-it-academy"
+      },
+      "affiliation": {
+        "@id": "https://faysalbyte.com/#organization-asset"
+      }
+    },
+    {
+      "@type": "Role",
+      "@id": "https://faysalbyte.com/#role-instructor-iptm-it",
+      "roleName": "Web Design and Web Development for Freelancing Instructor",
+      "description": "A three-month teaching engagement at IPTM IT under the World Bank-funded ASSET Project. The README identifies HTML5, CSS3, responsive layouts and JavaScript fundamentals among the teaching topics. The profile records 24 learners and 18 reported as competent.",
+      "member": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "worksFor": {
+        "@id": "https://faysalbyte.com/#organization-iptm-it"
+      },
+      "affiliation": {
+        "@id": "https://faysalbyte.com/#organization-asset"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://faysalbyte.com/#work-micro-portfolios",
+      "name": "Micro-Portfolios and Interactive Web-CVs",
+      "description": "A documented platform category and architecture pattern involving static-first pages, edge caching, deferred below-the-fold content, optimized WebP and AVIF media, JSON-LD identity markup and a pending-to-approved review flow. This node describes a documented solution category, not an independently named or publicly released software product.",
+      "creator": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "author": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "about": [
+        "Static-First Websites",
+        "Interactive Web-CV",
+        "Micro-Portfolio",
+        "Edge Caching",
+        "JSON-LD",
+        "Core Web Vitals",
+        "Review Moderation"
+      ],
+      "genre": "Web Platform Architecture"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://faysalbyte.com/#work-campaign-funnels",
+      "name": "Micro-Websites and Campaign Funnels",
+      "description": "A documented website and campaign architecture category involving single-purpose landing pages, lean forms, spam protection, server-side event tracking and A/B-ready page variants, with attention to mobile and low-bandwidth delivery.",
+      "creator": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "author": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "about": [
+        "Landing Pages",
+        "Micro-Websites",
+        "Campaign Funnels",
+        "Spam Protection",
+        "Server-Side Event Tracking",
+        "A/B Testing Readiness"
+      ],
+      "genre": "Web Platform Architecture"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://faysalbyte.com/#work-commerce-platforms",
+      "name": "Full-Scale eCommerce Platform Architecture",
+      "description": "A documented commerce system category covering single-vendor, multi-vendor, B2B and headless commerce, atomic stock locks, order state machines, webhook-confirmed payment intents, vendor split ledgers and storefronts operating over commerce APIs.",
+      "creator": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "author": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "about": [
+        "Single-Vendor eCommerce",
+        "Multi-Vendor Marketplace",
+        "B2B Commerce",
+        "Headless Commerce",
+        "Atomic Stock Updates",
+        "Payment Webhooks",
+        "Order State Machines",
+        "Vendor Split Ledgers"
+      ],
+      "genre": "Commerce System Architecture"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://faysalbyte.com/#work-booking-edtech",
+      "name": "Booking, Appointment and EdTech Platform Architecture",
+      "description": "A documented platform category involving appointment slot locking, time-zone-safe scheduling, queue-based reminders, LMS batch management, competency tracking and learner progress monitoring.",
+      "creator": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "author": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "about": [
+        "Booking Systems",
+        "Appointment Scheduling",
+        "Time-Zone-Safe Scheduling",
+        "Learning Management Systems",
+        "Batch Management",
+        "Competency Tracking"
+      ],
+      "genre": "Web Application Architecture"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://faysalbyte.com/#work-admin-saas-dashboards",
+      "name": "Admin SaaS and Workflow Dashboard Architecture",
+      "description": "A documented dashboard and workflow application category involving role-based dashboards, audit logs, job-sheet trackers, filtered tables and pagination, intended to improve operational visibility and reduce spreadsheet-based complexity.",
+      "creator": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "author": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "about": [
+        "SaaS Dashboards",
+        "Admin Dashboards",
+        "Role-Based Access Control",
+        "Audit Logs",
+        "Job-Sheet Tracking",
+        "Filtered Tables",
+        "Pagination"
+      ],
+      "genre": "Business Application Architecture"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://faysalbyte.com/#work-social-media-automation",
+      "name": "Social Media Scheduling and Content Approval Architecture",
+      "description": "A documented automation system category involving OAuth token lifecycle management, scheduled publishing queues, media uploads, draft-to-approval workflows, cross-channel metrics and retry handling.",
+      "creator": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "author": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "about": [
+        "Social Media APIs",
+        "OAuth",
+        "Scheduled Publishing",
+        "Content Approval",
+        "Media Uploads",
+        "Cross-Channel Metrics"
+      ],
+      "genre": "Workflow Automation Architecture"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://faysalbyte.com/#work-sector-portals",
+      "name": "Civic, Healthcare, Real Estate and Enterprise Portal Architecture",
+      "description": "A documented portal architecture category involving accessible low-bandwidth interfaces, service directories, emergency assistance workflows, real estate listing management, faceted search and tenant-aware enterprise access.",
+      "creator": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "author": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "about": [
+        "Civic Portals",
+        "Healthcare Portals",
+        "Real Estate Portals",
+        "Enterprise Portals",
+        "Accessible Interfaces",
+        "Low-Bandwidth Delivery",
+        "Faceted Search"
+      ],
+      "genre": "Sector-Specific Web Platform Architecture"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://faysalbyte.com/#work-gpt-automation",
+      "name": "GPT and LLM Tool-Calling Workflow Architecture",
+      "description": "A documented AI workflow pattern using tool calling, server-sent event streaming, schema-validated JSON output, provider fallback paths and controlled execution of generated actions.",
+      "creator": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "author": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "about": [
+        "GPT Integration",
+        "LLM Tool Calling",
+        "Server-Sent Events",
+        "Structured JSON Output",
+        "Schema Validation",
+        "Provider Fallback"
+      ],
+      "genre": "AI Application Architecture"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://faysalbyte.com/#work-rag-knowledge-retrieval",
+      "name": "RAG and Private Knowledge Retrieval Architecture",
+      "description": "A documented retrieval-augmented generation pattern involving document chunking, embeddings, vector search, metadata filters, source-grounded answers and tenant-isolated document retrieval.",
+      "creator": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "author": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "about": [
+        "Retrieval-Augmented Generation",
+        "Document Chunking",
+        "Embeddings",
+        "Vector Search",
+        "Metadata Filtering",
+        "Source-Grounded Answers",
+        "Tenant Isolation"
+      ],
+      "genre": "AI Knowledge Retrieval Architecture"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://faysalbyte.com/#work-lead-support-triage",
+      "name": "AI Lead and Customer Support Triage Automation",
+      "description": "A documented workflow pattern for classifying incoming messages, extracting structured information, routing requests to responsible teams, synchronizing CRM records and requiring human approval for higher-risk actions.",
+      "creator": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "author": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "about": [
+        "AI Lead Triage",
+        "Customer Support Automation",
+        "Structured Data Extraction",
+        "CRM Synchronization",
+        "Human Approval Workflows"
+      ],
+      "genre": "AI Workflow Automation"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://faysalbyte.com/#work-whatsapp-automation",
+      "name": "WhatsApp Cloud API and Omnichannel Notification Architecture",
+      "description": "A documented messaging architecture involving signature-verified WhatsApp webhooks, inbound message routing, template messages for order updates and OTP, WhatsApp session-window handling, email and SMS queues, exponential backoff, dead-letter handling and idempotent consumers.",
+      "creator": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "author": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "about": [
+        "WhatsApp Cloud API",
+        "Webhook Verification",
+        "OTP Delivery",
+        "Email Pipelines",
+        "SMS Pipelines",
+        "Message Queues",
+        "Retries",
+        "Dead-Letter Queues"
+      ],
+      "genre": "Messaging Automation Architecture"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://faysalbyte.com/#work-global-problem-solving",
+      "name": "Global Business Problem-Solving Engineering Patterns",
+      "description": "A documented collection of engineering approaches mapped to business problem areas, including high-traffic commerce, payment reliability, SaaS tenant isolation, social media publishing, civic and low-bandwidth access, AI search visibility, AI knowledge workflows and omnichannel notification delivery.",
+      "creator": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "author": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "about": [
+        "High-Traffic eCommerce",
+        "Payment Reliability",
+        "SaaS Data Isolation",
+        "Social Media Automation",
+        "Low-Bandwidth Accessibility",
+        "SEO and AI Search Visibility",
+        "AI Automation",
+        "Omnichannel Messaging"
+      ],
+      "genre": "Software Engineering Knowledge Resource"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://faysalbyte.com/#work-mern-production-practices",
+      "name": "MERN Stack Production Engineering Practices",
+      "description": "A documented engineering reference connecting MERN Stack development with stateless services, indexed MongoDB schemas, JWT sessions, role-based middleware, API validation, consistent error contracts, deployment workflows and operational reliability. The README distinguishes these architecture practices from claims about specific client deployments.",
+      "creator": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "author": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "about": [
+        "MERN Stack",
+        "Stateless Services",
+        "MongoDB Indexing",
+        "JWT Authentication",
+        "RBAC",
+        "API Validation",
+        "Deployment"
+      ],
+      "genre": "Software Engineering Documentation"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://faysalbyte.com/#work-security-practices",
+      "name": "Application Security and Reliability Practices",
+      "description": "A documented security and reliability reference covering password hashing, JWT authentication, CSRF protection, input sanitization, OWASP-guided hardening, secure headers, rate limiting, secret handling, dependency hygiene, validation, retry processing and graceful error handling.",
+      "creator": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "author": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "about": [
+        "Application Security",
+        "Password Hashing",
+        "JWT",
+        "CSRF",
+        "Input Sanitization",
+        "OWASP",
+        "Rate Limiting",
+        "Secret Management",
+        "Fault Tolerance"
+      ],
+      "genre": "Software Security Documentation"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://faysalbyte.com/#work-search-ai-visibility",
+      "name": "SEO, AIO, GEO and AEO Implementation Practices",
+      "description": "A documented search and AI visibility reference covering robots directives, large snippet and image previews, canonical URLs, Open Graph and Twitter metadata, entity-first profile content, FAQ content, structured JSON-LD, answer-first explanations and accessible responsive markup. The README explicitly states that these practices do not guarantee rankings, indexing or citations.",
+      "creator": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "author": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "about": [
+        "Technical SEO",
+        "AEO",
+        "AIO",
+        "GEO",
+        "JSON-LD",
+        "Entity Clarity",
+        "FAQ Content",
+        "Core Web Vitals"
+      ],
+      "genre": "Search Optimization Documentation"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://faysalbyte.com/#work-technical-glossary",
+      "name": "Search, AI Visibility, Frontend, Backend and Full-Stack Engineering Glossary",
+      "description": "A technical glossary documenting the terminology, technologies, engineering patterns, web platform categories, security concepts, integration workflows, search optimization disciplines and performance practices represented in the faysalbyte professional profile.",
+      "creator": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "author": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "about": [
+        "Software Engineering",
+        "Frontend Development",
+        "Backend Development",
+        "Full-Stack Development",
+        "API Architecture",
+        "Database Engineering",
+        "Application Security",
+        "eCommerce",
+        "AI Automation",
+        "SEO",
+        "AEO",
+        "AIO",
+        "GEO",
+        "Web Performance"
+      ],
+      "genre": "Technical Glossary"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://faysalbyte.com/#faq",
+      "url": "https://github.com/faysalbyte/faysalbyte",
+      "name": "Frequently Asked Questions about MD Faysal Hossain and faysalbyte",
+      "description": "Questions and answers about the identity, professional brand, services, technology stack, software engineering capabilities, training and credentials of MD Faysal Hossain (faysalbyte), as documented in the GitHub profile README.",
+      "isPartOf": {
+        "@id": "https://faysalbyte.com/#github-profile"
+      },
+      "about": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "author": {
+        "@id": "https://faysalbyte.com/#person"
+      },
+      "mainEntity": [
+        {
+          "@id": "https://faysalbyte.com/#faq-who-is-faysalbyte"
+        },
+        {
+          "@id": "https://faysalbyte.com/#faq-mern-developer"
+        },
+        {
+          "@id": "https://faysalbyte.com/#faq-full-stack-developer"
+        },
+        {
+          "@id": "https://faysalbyte.com/#faq-credentials"
+        },
+        {
+          "@id": "https://faysalbyte.com/#faq-global-work"
+        },
+        {
+          "@id": "https://faysalbyte.com/#faq-languages"
+        },
+        {
+          "@id": "https://faysalbyte.com/#faq-website"
+        },
+        {
+          "@id": "https://faysalbyte.com/#faq-contact"
+        },
+        {
+          "@id": "https://faysalbyte.com/#faq-mern-application"
+        },
+        {
+          "@id": "https://faysalbyte.com/#faq-saas"
+        },
+        {
+          "@id": "https://faysalbyte.com/#faq-ecommerce"
+        },
+        {
+          "@id": "https://faysalbyte.com/#faq-multivendor"
+        },
+        {
+          "@id": "https://faysalbyte.com/#faq-b2b"
+        },
+        {
+          "@id": "https://faysalbyte.com/#faq-headless-commerce"
+        },
+        {
+          "@id": "https://faysalbyte.com/#faq-corporate-site"
+        },
+        {
+          "@id": "https://faysalbyte.com/#faq-portfolio"
+        },
+        {
+          "@id": "https://faysalbyte.com/#faq-booking"
+        },
+        {
+          "@id": "https://faysalbyte.com/#faq-edtech"
+        },
+        {
+          "@id": "https://faysalbyte.com/#faq-healthcare"
+        },
+        {
+          "@id": "https://faysalbyte.com/#faq-real-estate"
+        },
+        {
+          "@id": "https://faysalbyte.com/#faq-civic"
+        },
+        {
+          "@id": "https://faysalbyte.com/#faq-enterprise"
+        },
+        {
+          "@id": "https://faysalbyte.com/#faq-social-media"
+        },
+        {
+          "@id": "https://faysalbyte.com/#faq-custom-web-app"
+        },
+        {
+          "@id": "https://faysalbyte.com/#faq-responsive"
+        },
+        {
+          "@id": "https://faysalbyte.com/#faq-frontend"
+        },
+        {
+          "@id": "https://faysalbyte.com/#faq-python"
+        },
+        {
+          "@id": "https://faysalbyte.com/#faq-cms"
+        },
+        {
+          "@id": "https://faysalbyte.com/#faq-api"
+        },
+        {
+          "@id": "https://faysalbyte.com/#faq-ai-rag"
+        },
+        {
+          "@id": "https://faysalbyte.com/#faq-seo-ai"
+        },
+        {
+          "@id": "https://faysalbyte.com/#faq-training"
+        }
+      ]
+    },
+    {
+      "@type": "Question",
+      "@id": "https://faysalbyte.com/#faq-who-is-faysalbyte",
+      "name": "Who is MD Faysal Hossain (faysalbyte)?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "MD Faysal Hossain (মোঃ ফয়সাল হোসেন), professionally known as faysalbyte, is an entrepreneur, MERN Stack Developer, Full-Stack Developer and API Architect based in Dhaka, Bangladesh. His documented work includes web applications, custom APIs, eCommerce platforms, AI automation, WhatsApp Cloud API integrations and SEO, AEO, AIO and GEO-oriented digital platforms.",
+        "author": {
+          "@id": "https://faysalbyte.com/#person"
+        }
+      },
+      "about": {
+        "@id": "https://faysalbyte.com/#person"
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://faysalbyte.com/#faq-mern-developer",
+      "name": "Is MD Faysal Hossain a MERN Stack Developer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. MD Faysal Hossain (faysalbyte) works with MongoDB, Express.js, React.js and Node.js. His profile documents MERN Stack Web Development training at DIPTI and production-oriented engineering practices involving authentication, API contracts, database indexing, security and deployment.",
+        "author": {
+          "@id": "https://faysalbyte.com/#person"
+        }
+      },
+      "about": {
+        "@id": "https://faysalbyte.com/#service-mern-development"
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://faysalbyte.com/#faq-full-stack-developer",
+      "name": "Is MD Faysal Hossain a Full-Stack Developer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. MD Faysal Hossain (faysalbyte) works across frontend interfaces, backend services, databases, APIs, authentication, integrations and deployment. His documented technologies include React.js, Next.js, TypeScript, Node.js, Express.js, MongoDB, FastAPI, Django and Django REST Framework.",
+        "author": {
+          "@id": "https://faysalbyte.com/#person"
+        }
+      },
+      "about": {
+        "@id": "https://faysalbyte.com/#occupation-full-stack-developer"
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://faysalbyte.com/#faq-credentials",
+      "name": "Is MD Faysal Hossain NSDA certified?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "MD Faysal Hossain holds NSDA National Skills Certificates in Web Design and Development for Freelancing at Levels 5 and 3, Web Design at Level 3, Web Application Development with Python at Level 4, Android Mobile Application Development at Level 4, Digital Marketing for Freelancing at Level 3 and IT Support Service at Level 3. His Computer Operation and Graphic Design records are Statements of Achievement, and his Refresher Training of Trainers record is a Certificate of Participation. His DIPTI MERN Stack record is also a Certificate of Participation, separate from the NSDA qualifications.",
+        "author": {
+          "@id": "https://faysalbyte.com/#person"
+        }
+      },
+      "about": {
+        "@id": "https://faysalbyte.com/#person"
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://faysalbyte.com/#faq-global-work",
+      "name": "Does MD Faysal Hossain work with international clients?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "MD Faysal Hossain is based in Dhaka, Bangladesh, and is available for remote work worldwide. His profile specifically identifies the United States, United Kingdom, Canada, Australia and Europe as international client regions.",
+        "author": {
+          "@id": "https://faysalbyte.com/#person"
+        }
+      },
+      "about": {
+        "@id": "https://faysalbyte.com/#professional-service"
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://faysalbyte.com/#faq-languages",
+      "name": "What languages does MD Faysal Hossain list?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "MD Faysal Hossain lists English and Bengali in his professional profile.",
+        "author": {
+          "@id": "https://faysalbyte.com/#person"
+        }
+      },
+      "about": {
+        "@id": "https://faysalbyte.com/#person"
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://faysalbyte.com/#faq-website",
+      "name": "What is the official website of MD Faysal Hossain?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The official professional website of MD Faysal Hossain (faysalbyte) is https://faysalbyte.com.",
+        "author": {
+          "@id": "https://faysalbyte.com/#person"
+        }
+      },
+      "about": {
+        "@id": "https://faysalbyte.com/#website"
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://faysalbyte.com/#faq-contact",
+      "name": "How can businesses contact MD Faysal Hossain?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Professional and business inquiries can be sent to faysalbyte@gmail.com or contact@faysalbyte.com. The profile also lists LinkedIn at https://linkedin.com/in/faysalbyte, GitHub at https://github.com/faysalbyte, X at https://x.com/faysalbyte and WhatsApp at +880 1595 530901.",
+        "author": {
+          "@id": "https://faysalbyte.com/#person"
+        }
+      },
+      "about": {
+        "@id": "https://faysalbyte.com/#person"
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://faysalbyte.com/#faq-mern-application",
+      "name": "Who can build a custom MERN Stack web application?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "MD Faysal Hossain (faysalbyte) develops custom MERN Stack application architectures using MongoDB, Express.js, React.js and Node.js. His documented practices include REST APIs, schema validation, JWT authentication, role-based access control, indexed database queries and scalable backend patterns.",
+        "author": {
+          "@id": "https://faysalbyte.com/#person"
+        }
+      },
+      "about": {
+        "@id": "https://faysalbyte.com/#service-mern-development"
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://faysalbyte.com/#faq-saas",
+      "name": "Can MD Faysal Hossain develop a scalable SaaS platform?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "His documented SaaS-oriented capabilities include multi-tenant architecture, role-based permissions, secure authentication, API integrations, administrative dashboards, tenant-scoped database queries, Redis caching, rate limiting, queues and audit logs.",
+        "author": {
+          "@id": "https://faysalbyte.com/#person"
+        }
+      },
+      "about": {
+        "@id": "https://faysalbyte.com/#service-saas-development"
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://faysalbyte.com/#faq-ecommerce",
+      "name": "Can MD Faysal Hossain build an eCommerce website?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "His documented eCommerce capabilities cover custom storefronts, product catalogs, inventory management, checkout workflows, payment gateway integration, payment webhooks and order state machines.",
+        "author": {
+          "@id": "https://faysalbyte.com/#person"
+        }
+      },
+      "about": {
+        "@id": "https://faysalbyte.com/#service-ecommerce"
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://faysalbyte.com/#faq-multivendor",
+      "name": "Can MD Faysal Hossain develop a multi-vendor marketplace?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "His documented multi-vendor marketplace architecture includes vendor-specific access control, product catalogs, inventory management, order processing and vendor split ledgers, with attention to financial and inventory consistency.",
+        "author": {
+          "@id": "https://faysalbyte.com/#person"
+        }
+      },
+      "about": {
+        "@id": "https://faysalbyte.com/#service-ecommerce"
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://faysalbyte.com/#faq-b2b",
+      "name": "Can MD Faysal Hossain build a B2B eCommerce platform?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "His documented capabilities include B2B-oriented eCommerce systems using custom storefronts, headless or composable commerce architecture, structured APIs, multi-role access, inventory controls, payment workflows and catalog filtering.",
+        "author": {
+          "@id": "https://faysalbyte.com/#person"
+        }
+      },
+      "about": {
+        "@id": "https://faysalbyte.com/#service-ecommerce"
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://faysalbyte.com/#faq-headless-commerce",
+      "name": "Can MD Faysal Hossain develop a headless eCommerce application?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "His documented headless and composable commerce capabilities separate customer-facing storefronts from commerce backend services through APIs, allowing storefront and back-office systems to evolve independently while maintaining inventory, payment and order-state consistency.",
+        "author": {
+          "@id": "https://faysalbyte.com/#person"
+        }
+      },
+      "about": {
+        "@id": "https://faysalbyte.com/#service-ecommerce"
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://faysalbyte.com/#faq-corporate-site",
+      "name": "Can MD Faysal Hossain build a corporate or business website?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "His documented web development capabilities include corporate and business websites using technologies such as React.js, Next.js, HTML5, CSS3, Tailwind CSS, TypeScript and CMS platforms including WordPress, Webflow, Wix and Squarespace.",
+        "author": {
+          "@id": "https://faysalbyte.com/#person"
+        }
+      },
+      "about": {
+        "@id": "https://faysalbyte.com/#service-custom-websites"
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://faysalbyte.com/#faq-portfolio",
+      "name": "Can MD Faysal Hossain develop a professional portfolio or interactive web-CV?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "His documented portfolio and web-CV architecture includes static-first delivery, edge caching, optimized WebP and AVIF media, JSON-LD identity markup, deferred below-the-fold content and review moderation workflows.",
+        "author": {
+          "@id": "https://faysalbyte.com/#person"
+        }
+      },
+      "about": {
+        "@id": "https://faysalbyte.com/#work-micro-portfolios"
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://faysalbyte.com/#faq-booking",
+      "name": "Can MD Faysal Hossain develop an appointment booking system?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "His documented booking architecture includes appointment slot locking, time-zone-safe scheduling and queue-based automated reminders to help prevent double bookings and support customer communication.",
+        "author": {
+          "@id": "https://faysalbyte.com/#person"
+        }
+      },
+      "about": {
+        "@id": "https://faysalbyte.com/#service-booking-edtech"
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://faysalbyte.com/#faq-edtech",
+      "name": "Can MD Faysal Hossain develop an educational website or LMS?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "His documented EdTech and Learning Management System capabilities include batch management, competency tracking and learner progress monitoring. His professional profile also documents teaching web design and development under the ASSET Project.",
+        "author": {
+          "@id": "https://faysalbyte.com/#person"
+        }
+      },
+      "about": {
+        "@id": "https://faysalbyte.com/#service-booking-edtech"
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://faysalbyte.com/#faq-healthcare",
+      "name": "Can MD Faysal Hossain build a healthcare portal?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Healthcare portals are listed among his web platform development capabilities. The described architecture includes accessible service directories, low-bandwidth interfaces and information-access workflows. This describes development capability, not medical service provision.",
+        "author": {
+          "@id": "https://faysalbyte.com/#person"
+        }
+      },
+      "about": {
+        "@id": "https://faysalbyte.com/#service-enterprise-portals"
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://faysalbyte.com/#faq-real-estate",
+      "name": "Can MD Faysal Hossain develop a real estate website?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Real estate portals are included in his documented platform capabilities, with property listing management, indexed catalog queries, faceted filtering, responsive interfaces and accessible low-bandwidth pages.",
+        "author": {
+          "@id": "https://faysalbyte.com/#person"
+        }
+      },
+      "about": {
+        "@id": "https://faysalbyte.com/#service-enterprise-portals"
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://faysalbyte.com/#faq-civic",
+      "name": "Can MD Faysal Hossain build civic or government-oriented service portals?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "His documented civic portal architecture includes public-facing service directories, emergency assistance workflows and accessible information interfaces, with attention to lightweight delivery and constrained network conditions.",
+        "author": {
+          "@id": "https://faysalbyte.com/#person"
+        }
+      },
+      "about": {
+        "@id": "https://faysalbyte.com/#service-enterprise-portals"
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://faysalbyte.com/#faq-enterprise",
+      "name": "Can MD Faysal Hossain build enterprise web applications?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "His documented enterprise-oriented architecture includes APIs, authentication, multi-tenant role-based access control, audit logs, queues and integrated services, with emphasis on data isolation and operational reliability.",
+        "author": {
+          "@id": "https://faysalbyte.com/#person"
+        }
+      },
+      "about": {
+        "@id": "https://faysalbyte.com/#service-enterprise-portals"
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://faysalbyte.com/#faq-social-media",
+      "name": "Can MD Faysal Hossain build a social media management platform?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "His documented social media management architecture includes OAuth token lifecycle management, scheduled publishing queues, media uploads, content approval workflows, cross-channel metrics and retry handling.",
+        "author": {
+          "@id": "https://faysalbyte.com/#person"
+        }
+      },
+      "about": {
+        "@id": "https://faysalbyte.com/#service-social-media-platforms"
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://faysalbyte.com/#faq-custom-web-app",
+      "name": "Can MD Faysal Hossain develop a custom web application instead of using a template?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "His documented capabilities include custom application development using MERN Stack technologies, Next.js, TypeScript, Python backend frameworks and API-first architecture, supporting tailored business workflows, authentication, integrations, dashboards, payments and automation.",
+        "author": {
+          "@id": "https://faysalbyte.com/#person"
+        }
+      },
+      "about": {
+        "@id": "https://faysalbyte.com/#service-mern-development"
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://faysalbyte.com/#faq-responsive",
+      "name": "Can MD Faysal Hossain develop responsive websites for mobile devices and low-bandwidth networks?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "His profile documents responsive interface design for different screen sizes and network conditions, including 2G connections, budget smartphones and smartwatch-sized screens. The README describes a responsive range from 180px to 4K displays.",
+        "author": {
+          "@id": "https://faysalbyte.com/#person"
+        }
+      },
+      "about": {
+        "@id": "https://faysalbyte.com/#domain-responsive-design"
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://faysalbyte.com/#faq-frontend",
+      "name": "What technologies does MD Faysal Hossain use for frontend development?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "His documented frontend technologies include HTML5, CSS3, ES6+ JavaScript, React.js, Next.js, TypeScript, Tailwind CSS, Vue.js and Angular. Additional capabilities include GSAP, responsive layouts and performance optimization.",
+        "author": {
+          "@id": "https://faysalbyte.com/#person"
+        }
+      },
+      "about": {
+        "@id": "https://faysalbyte.com/#occupation-full-stack-developer"
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://faysalbyte.com/#faq-python",
+      "name": "Does MD Faysal Hossain work with Python backend development?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "His documented Python backend technologies include FastAPI, Django and Django REST Framework. His profile also lists an NSDA Level 4 National Skills Certificate in Web Application Development with Python.",
+        "author": {
+          "@id": "https://faysalbyte.com/#credential-nsda-python-level-4"
+        }
+      },
+      "about": {
+        "@id": "https://faysalbyte.com/#service-api-engineering"
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://faysalbyte.com/#faq-cms",
+      "name": "Does MD Faysal Hossain work with WordPress and other CMS platforms?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "His README identifies WordPress, Shopify, WooCommerce, Webflow, Wix and Squarespace among his CMS and commerce platform capabilities. WordPress, Shopify and Wix are also listed among the technologies covered in his teaching activities.",
+        "author": {
+          "@id": "https://faysalbyte.com/#person"
+        }
+      },
+      "about": {
+        "@id": "https://faysalbyte.com/#service-custom-websites"
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://faysalbyte.com/#faq-api",
+      "name": "Can MD Faysal Hossain develop secure APIs and backend systems?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "His documented API and backend capabilities include REST, GraphQL, OpenAPI-oriented contracts, request validation, structured responses, JWT, OAuth 2.0, SSO, RBAC, multi-tenancy, rate limiting, idempotent webhooks, Redis, background queues and cursor pagination.",
+        "author": {
+          "@id": "https://faysalbyte.com/#person"
+        }
+      },
+      "about": {
+        "@id": "https://faysalbyte.com/#service-api-engineering"
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://faysalbyte.com/#faq-ai-rag",
+      "name": "Can MD Faysal Hossain build AI automation and RAG systems?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "His documented AI capabilities include GPT and LLM tool calling, structured JSON output, schema validation, RAG with document chunking, embeddings and vector search, metadata filters, lead and support triage, human approval steps, token budgets, prompt-injection filtering and request tracing.",
+        "author": {
+          "@id": "https://faysalbyte.com/#person"
+        }
+      },
+      "about": {
+        "@id": "https://faysalbyte.com/#service-ai-rag"
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://faysalbyte.com/#faq-seo-ai",
+      "name": "Does MD Faysal Hossain work on SEO, AEO, AIO and GEO?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. His documented search and AI visibility work includes technical SEO, answer-first content, clear question-and-answer sections, semantic headings, entity consistency, typed JSON-LD, Schema.org structured data, canonical URLs, XML sitemaps, robots directives, internal linking and Core Web Vitals. These practices are intended to improve clarity and machine interpretation, not to guarantee rankings or AI citations.",
+        "author": {
+          "@id": "https://faysalbyte.com/#person"
+        }
+      },
+      "about": {
+        "@id": "https://faysalbyte.com/#service-search-optimization"
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://faysalbyte.com/#faq-training",
+      "name": "Does MD Faysal Hossain have web development teaching experience?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "His profile documents two three-month teaching engagements under the World Bank-funded ASSET Project, at US IT Academy and IPTM IT. He also lists NSDA Refresher Training of Trainers participation, recorded as a Certificate of Participation rather than a separate trainer licence.",
+        "author": {
+          "@id": "https://faysalbyte.com/#person"
+        }
+      },
+      "about": {
+        "@id": "https://faysalbyte.com/#occupation-technical-trainer"
+      }
+    }
+  ]
 }
 ```
 
 </details>
-
 ---
 
 <div align="center">
