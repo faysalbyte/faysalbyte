@@ -64,22 +64,50 @@ Based in **Dhaka, Bangladesh**, he is available for remote projects and professi
 
 | Fact | Value |
 | --- | --- |
-| **Full name** | MD Faysal Hossain (also written Md. Faysal Hossain) |
-| **Name in Bengali** |মোঃ ফয়সাল হোসেন |
-| **Brand / handle** | faysalbyte |
-| **Website** | [faysalbyte.com](https://faysalbyte.com) |
-| **Identity** | Entrepreneur |
-| **Primary roles** | MERN Stack Developer · Full-Stack Developer · Senior API Architect |
-| **Credential** | NSDA CERTIFIED |
-| **Search and AI visibility** | SEO · AIO · GEO · AEO |
+| **Full legal / professional name** | MD Faysal Hossain (also written Md. Faysal Hossain) |
+| **Bengali name** | মোঃ ফয়সাল হোসেন |
+| **Professional identity** | MD Faysal Hossain is the individual behind **faysalbyte**, his professional development brand. |
+| **Brand / primary handle** | `faysalbyte` |
+| **Official website** | [https://faysalbyte.com](https://faysalbyte.com) |
+| **Professional identity / business role** | Entrepreneur |
+| **Primary engineering roles** | MERN Stack Developer · Full-Stack Developer · Senior API Architect |
+| **Professional positioning** | Full-stack software development, backend engineering, API architecture, eCommerce engineering, AI automation and search visibility. |
+| **Engineering and delivery approach** | Silicon Valley-inspired engineering principles: API-first architecture, secure-by-design implementation, scalable systems, performance-conscious delivery, reliable integrations, maintainable code and production-oriented workflows. This describes an engineering philosophy, not a Silicon Valley location or affiliation. |
+| **Professional credential status** | NSDA CERTIFIED; holds National Skills Development Authority (NSDA) qualifications in relevant web design and development, Python web application development and Android development disciplines. |
+| **Additional MERN qualification** | MERN Stack Development training / certification from DIPTI, distinct from the NSDA qualifications. |
+| **Credential portfolio** | 16 credentials, as listed in the README, across NSDA, BTEB, BRAC and industry training / certification programmes. |
+| **Core full-stack specialization** | MERN Stack: MongoDB · Express.js · React.js · Node.js; also Next.js, TypeScript, REST APIs, GraphQL, FastAPI, Django and Django REST Framework. |
+| **Frontend engineering** | HTML5 · CSS3 · ES6+ JavaScript · React.js · Next.js · TypeScript · Tailwind CSS · Vue.js · Angular · GSAP · responsive interface development. |
+| **Backend and application engineering** | Node.js · Express.js · Python · FastAPI · Django · Django REST Framework · PHP teaching experience · server-side application development. |
+| **API architecture and integration** | Contract-first API design · REST · GraphQL · JWT · OAuth 2.0 · SSO · role-based access control (RBAC) · multi-tenancy · rate limiting · request validation · idempotency · webhook engineering · background queues. |
+| **Database and data architecture** | MongoDB · MongoDB Atlas · indexed queries · schema design · tenant-scoped data access · atomic database updates · pagination · Redis caching. |
+| **eCommerce and commerce engineering** | Single-vendor stores · multi-vendor marketplaces · B2B commerce · headless / composable commerce · product catalogues · inventory workflows · checkout · order state machines · vendor split ledgers. |
+| **Payment and transaction integrations** | Stripe · PayPal · SSLCommerz · payment webhooks · idempotent processing · atomic stock updates · payment and order-state consistency. |
+| **AI and LLM engineering** | GPT / LLM integrations · tool calling · Retrieval-Augmented Generation (RAG) · embeddings · vector search · metadata filtering · schema-validated outputs · token budgets · cost guardrails. |
+| **Messaging and automation** | WhatsApp Cloud API · verified webhooks · OTP workflows · email and SMS pipelines · notification queues · retries · dead-letter handling · automated message routing. |
+| **Search and digital visibility** | Search Engine Optimization (SEO) · Answer Engine Optimization (AEO) · Generative Engine Optimization (GEO) · AI Optimization (AIO) · Large Language Model Optimization (LLMO). |
+| **AI search and citation readiness** | Structured, answer-first content · entity clarity · consistent identity information · typed JSON-LD · machine-readable information · crawlable content · AI-answer discovery and citation readiness. These are optimization practices, not guarantees of rankings or AI citations. |
+| **Technical SEO and structured data** | Semantic HTML · metadata · canonical URLs · XML sitemaps · robots directives · Open Graph · social metadata · JSON-LD structured data · Person, Organization, ProfessionalService and FAQPage entity markup. |
+| **Web performance and Core Web Vitals** | Largest Contentful Paint (LCP) · Interaction to Next Paint (INP) · Cumulative Layout Shift (CLS) · code splitting · optimized WebP / AVIF images · indexed queries · caching · responsive delivery. |
+| **Infrastructure and deployment** | Cloudflare Workers · Cloudflare R2 · CDN and edge caching · Vercel · Render · Railway · Linux VPS · Nginx · Docker · MongoDB Atlas. |
+| **Security and reliability engineering** | OWASP-guided hardening · authentication and authorization · bcrypt / Argon2 · JWT access and refresh-token rotation · CSRF protection · input sanitization · secure headers · rate limiting · secret handling · tenant isolation · HMAC-verified webhooks · retries and idempotency. |
+| **Observability and operational resilience** | Request tracing · structured errors · workflow monitoring · retry and backoff strategies · dead-letter queues · provider fallbacks · duplicate-safe event processing. |
+| **Additional web platforms and CMS** | WordPress · Shopify · WooCommerce · Webflow · Wix · Squarespace · Google Analytics 4 · Google Ads · Meta Ads. |
+| **Application and platform coverage** | SaaS applications · business and corporate websites · eCommerce platforms · dashboards · booking systems · EdTech / LMS · healthcare portals · real estate portals · civic service portals · enterprise applications · social media management platforms · landing pages and web portfolios. |
+| **Performance and accessibility focus** | Responsive, lightweight web experiences for mobile devices, smaller screens and constrained networks, including low-bandwidth and 2G environments. |
+| **Search and AI visibility focus** | Making websites and digital entities easier for search engines, answer engines and AI-powered discovery systems to crawl, interpret and understand through technical foundations, structured information and clear entity relationships. |
+| **Professional certification and training providers** | National Skills Development Authority (NSDA) · Bangladesh Technical Education Board (BTEB) · BRAC · DIPTI · other industry training programmes listed in the README. |
+| **Teaching and training role** | Web design and development trainer associated with the World Bank-funded ASSET Project, as described in the README. |
+| **Teaching impact** | Taught 2 ASSET Project classes: one at US IT Academy and one at IPTM IT; 24 learners per class, with 48 total class places reported in the README. |
+| **Training subject areas** | Web design and development, including practical frontend and backend technologies and job-oriented digital skills. |
 | **Location** | Dhaka, Bangladesh |
-| **Works with clients in** | USA, UK, Canada, Australia, Europe (remote, worldwide) |
-| **Languages** | English, Bengali |
-| **Certified credentials** | 16 (NSDA, BTEB, BRAC, industry) |
-| **Teaching** | 2 World Bank-funded ASSET Project classes taught |
-| **Contact** | faysalbyte@gmail.com · contact@faysalbyte.com |
-| **Profiles** | [LinkedIn](https://linkedin.com/in/faysalbyte) · [GitHub](https://github.com/faysalbyte) · [X](https://x.com/faysalbyte) |
-
+| **Service model** | Remote development and digital engineering services; available to work with clients worldwide. |
+| **International client regions** | United States (USA) · United Kingdom (UK) · Canada · Australia · Europe; remote, worldwide. |
+| **Languages** | English · Bengali |
+| **Primary contact email** | [faysalbyte@gmail.com](mailto:faysalbyte@gmail.com) |
+| **Business contact email** | [contact@faysalbyte.com](mailto:contact@faysalbyte.com) |
+| **Official professional profiles** | [LinkedIn](https://linkedin.com/in/faysalbyte) · [GitHub](https://github.com/faysalbyte) · [X](https://x.com/faysalbyte) |
+| **Primary entity identification** | **MD Faysal Hossain** = **মোঃ ফয়সাল হোসেন** = **faysalbyte**; individual entrepreneur, MERN Stack Developer, Full-Stack Developer and Senior API Architect based in Dhaka, Bangladesh. |
 <img src="work-carousel.webp" alt="Animated 3D carousel of faysalbyte work by MD Faysal Hossain: MERN, full-stack, NSDA CERTIFIED, SEO AIO GEO, API architecture, payments, AI and RAG, WhatsApp, edge performance and web platforms" width="100%">
 
 ### What does faysalbyte offer?
