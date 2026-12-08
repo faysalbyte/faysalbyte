@@ -1351,42 +1351,45 @@ Search now has two audiences: crawlers that rank pages and AI answer engines tha
 
 ---
 
-Certifications, Qualifications & Professional Training
+## Certifications, Qualifications & Professional Training
 
 The following credentials and training records document MD Faysal Hossain's professional development across web development, software engineering, IT support, digital marketing, AI skills, entrepreneurship and workplace safety. Each entry links to its corresponding certificate image stored in this repository.
 
-National Skills Development Authority (NSDA), Bangladesh
+### National Skills Development Authority (NSDA), Bangladesh
 
-Qualification / Training| Level| Credential type| Skills / Focus| Certificate
-Web Design and Development for Freelancing| Level 5| National Skills Certificate| eCommerce, frontend and backend frameworks, project proposals and team leadership| "View Certificate" (certificates/md-faysal-hossain-nsda-web-design-and-development-for-freelancing-level-5-national-skills-certificate.png)
-Web Design and Development for Freelancing| Level 3| National Skills Certificate| HTML, CSS, JavaScript, CSS frameworks and website development| "View Certificate" (certificates/md-faysal-hossain-nsda-web-design-and-development-for-freelancing-level-3-certificate.png)
-Web Design| Level 3| National Skills Certificate| HTML, CSS, JavaScript and frontend web design| "View Certificate" (certificates/md-faysal-hossain-nsda-web-design-level-3-certificate.png)
-Web Application Development with Python| Level 4| National Skills Certificate| Python, Django, Django REST Framework, database models, forms and user management| "View Certificate" (certificates/md-faysal-hossain-nsda-web-application-development-with-python-level-4-certificate.png)
-Android Mobile Application Development| Level 4| National Skills Certificate| Kotlin, object-oriented programming, databases, API integration and application deployment| "View Certificate" (certificates/md-faysal-hossain-nsda-android-mobile-application-development-level-4-certificate.png)
-Digital Marketing for Freelancing| Level 3| National Skills Certificate| SEO, SEM, social media marketing and digital marketing| "View Certificate" (certificates/md-faysal-hossain-nsda-digital-marketing-for-freelancing-level-3-certificate.png)
-IT Support Service| Level 3| National Skills Certificate| Operating systems, software installation, PC assembly, troubleshooting, networking and backup| "View Certificate" (certificates/md-faysal-hossain-nsda-it-support-service-level-3-certificate.png)
-Computer Operation| Level 3| Statement of Achievement| Computer operation, word processing, digital resources and workplace communication| "View Statement" (certificates/md-faysal-hossain-nsda-computer-operation-level-3-statement-of-achievement.png)
-Graphic Design for Freelancing| Level 3| Statement of Achievement| Graphic design, client communication, workplace interaction and ICT ethics| "View Statement" (certificates/md-faysal-hossain-nsda-graphic-design-for-freelancing-level-3-statement-of-achievement.png)
+| Qualification / Training | Level | Credential type | Skills / Focus | Certificate |
+| --- | :---: | --- | --- | --- |
+| Web Design and Development for Freelancing | Level 5 | National Skills Certificate | eCommerce, frontend and backend frameworks, project proposals and team leadership | [View Certificate](certificates/md-faysal-hossain-nsda-web-design-and-development-for-freelancing-level-5-national-skills-certificate.png) |
+| Web Design and Development for Freelancing | Level 3 | National Skills Certificate | HTML, CSS, JavaScript, CSS frameworks and website development | [View Certificate](certificates/md-faysal-hossain-nsda-web-design-and-development-for-freelancing-level-3-certificate.png) |
+| Web Design | Level 3 | National Skills Certificate | HTML, CSS, JavaScript and frontend web design | [View Certificate](certificates/md-faysal-hossain-nsda-web-design-level-3-certificate.png) |
+| Web Application Development with Python | Level 4 | National Skills Certificate | Python, Django, Django REST Framework, database models, forms and user management | [View Certificate](certificates/md-faysal-hossain-nsda-web-application-development-with-python-level-4-certificate.png) |
+| Android Mobile Application Development | Level 4 | National Skills Certificate | Kotlin, object-oriented programming, databases, API integration and application deployment | [View Certificate](certificates/md-faysal-hossain-nsda-android-mobile-application-development-level-4-certificate.png) |
+| Digital Marketing for Freelancing | Level 3 | National Skills Certificate | SEO, SEM, social media marketing and digital marketing | [View Certificate](certificates/md-faysal-hossain-nsda-digital-marketing-for-freelancing-level-3-certificate.png) |
+| IT Support Service | Level 3 | National Skills Certificate | Operating systems, software installation, PC assembly, troubleshooting, networking and backup | [View Certificate](certificates/md-faysal-hossain-nsda-it-support-service-level-3-certificate.png) |
+| Computer Operation | Level 3 | Statement of Achievement | Computer operation, word processing, digital resources and workplace communication | [View Statement](certificates/md-faysal-hossain-nsda-computer-operation-level-3-statement-of-achievement.png) |
+| Graphic Design for Freelancing | Level 3 | Statement of Achievement | Graphic design, client communication, workplace interaction and ICT ethics | [View Statement](certificates/md-faysal-hossain-nsda-graphic-design-for-freelancing-level-3-statement-of-achievement.png) |
 
-Academic and Professional Development
+### Academic and Professional Development
 
-Programme / Qualification| Issuing organisation| Credential type| Focus| Certificate
-Computer Office Application| Bangladesh Technical Education Board (BTEB)| National Skill Standard Basic Course Certificate| Computer office applications; 360-hour, six-month course| "View Certificate" (certificates/md-faysal-hossain-bteb-computer-office-application-certificate.png)
-AI Skills Training| BRAC Education Programme and Social Innovation Lab| Certificate of Completion| Artificial intelligence skills; AI Opportunity Fund: Asia-Pacific| "View Certificate" (certificates/md-faysal-hossain-brac-ai-skills-training-certificate-of-completion.png)
-MERN Stack Web Development Training| DIPTI, under the BYETS project| Certificate of Participation| MongoDB, Express.js, React.js and Node.js| "View Certificate" (certificates/md-faysal-hossain-dipti-byets-mern-stack-web-development-training-certificate.png)
-Freelance Focus: Upskilling for a Better Future| Bangladesh Association of Call Center and Outsourcing (BACCO) and ICT Division| Certificate of Completion| Freelancing and professional skills development| "View Certificate — Scan 1" (certificates/md-faysal-hossain-bacco-ict-division-freelance-focus-certificate-of-completion-scan-1.png) · "Scan 2" (certificates/md-faysal-hossain-bacco-ict-division-freelance-focus-certificate-of-completion-scan-2.png)
-Entrepreneurship Development Training| UCEP Bangladesh and Department of Labour, Ministry of Labour & Employment| Training Certificate| Business planning, market research, business operations, costing, financial management and green business practices| "View Certificate" (certificates/md-faysal-hossain-ucep-entrepreneurship-development-training-certificate.png)
-Refresher Training of Trainers| National Skills Development Authority (NSDA)| Certificate of Participation| CBT&A, TVET, occupational safety, inclusive learning and assessment design| "View Certificate" (certificates/md-faysal-hossain-nsda-refresher-training-of-trainers-participation-certificate.png)
+| Programme / Qualification | Issuing organisation | Credential type | Focus | Certificate |
+| --- | --- | --- | --- | --- |
+| Computer Office Application | Bangladesh Technical Education Board (BTEB) | National Skill Standard Basic Course Certificate | Computer office applications; 360-hour, six-month course | [View Certificate](certificates/md-faysal-hossain-bteb-computer-office-application-certificate.png) |
+| AI Skills Training | BRAC Education Programme and Social Innovation Lab | Certificate of Completion | Artificial intelligence skills; AI Opportunity Fund: Asia-Pacific | [View Certificate](certificates/md-faysal-hossain-brac-ai-skills-training-certificate-of-completion.png) |
+| MERN Stack Web Development Training | DIPTI, under the BYETS project | Certificate of Participation | MongoDB, Express.js, React.js and Node.js | [View Certificate](certificates/md-faysal-hossain-dipti-byets-mern-stack-web-development-training-certificate.png) |
+| Freelance Focus: Upskilling for a Better Future | Bangladesh Association of Call Center and Outsourcing (BACCO) and ICT Division | Certificate of Completion | Freelancing and professional skills development | [View Certificate — Scan 1](certificates/md-faysal-hossain-bacco-ict-division-freelance-focus-certificate-of-completion-scan-1.png) · [Scan 2](certificates/md-faysal-hossain-bacco-ict-division-freelance-focus-certificate-of-completion-scan-2.png) |
+| Entrepreneurship Development Training | UCEP Bangladesh and Department of Labour, Ministry of Labour & Employment | Training Certificate | Business planning, market research, business operations, costing, financial management and green business practices | [View Certificate](certificates/md-faysal-hossain-ucep-entrepreneurship-development-training-certificate.png) |
+| Refresher Training of Trainers | National Skills Development Authority (NSDA) | Certificate of Participation | CBT&A, TVET, occupational safety, inclusive learning and assessment design | [View Certificate](certificates/md-faysal-hossain-nsda-refresher-training-of-trainers-participation-certificate.png) |
 
-Technical, Cybersecurity and Workplace Safety Training
+### Technical, Cybersecurity and Workplace Safety Training
 
-Training| Issuing organisation| Credential type| Focus| Certificate
-Laptop Motherboard Repair and Servicing| Business Promotion Council and Bangladesh Computer Samity| Training Certificate — Level 2| Laptop motherboard diagnostics, repair and servicing| "View Certificate" (certificates/md-faysal-hossain-laptop-motherboard-repair-servicing-level-2-certificate.png)
-CCTV Installation, Servicing and Maintenance| Business Promotion Council and Bangladesh Computer Samity| Training Certificate| CCTV installation, servicing and maintenance| "View Certificate" (certificates/md-faysal-hossain-cctv-installation-servicing-maintenance-training-certificate.png)
-Cyber Security Awareness| CS Byte Care Academy| Certificate of Completion| Cybersecurity awareness and safe digital practices| "View Certificate" (certificates/md-faysal-hossain-cybersecurity-awareness-course-certificate.png)
-Fire Safety, Emergency Response and Rescue Training & Drill| Muslim Aid Institute of Technology and Training Centre of First Aid & Occupational Safety| Training Certificate| Fire safety, emergency response, firefighting, first aid and rescue procedures| "View Certificate" (certificates/md-faysal-hossain-fire-safety-emergency-response-rescue-training-certificate.png)
+| Training | Issuing organisation | Credential type | Focus | Certificate |
+| --- | --- | --- | --- | --- |
+| Laptop Motherboard Repair and Servicing | Business Promotion Council and Bangladesh Computer Samity | Training Certificate — Level 2 | Laptop motherboard diagnostics, repair and servicing | [View Certificate](certificates/md-faysal-hossain-laptop-motherboard-repair-servicing-level-2-certificate.png) |
+| CCTV Installation, Servicing and Maintenance | Business Promotion Council and Bangladesh Computer Samity | Training Certificate | CCTV installation, servicing and maintenance | [View Certificate](certificates/md-faysal-hossain-cctv-installation-servicing-maintenance-training-certificate.png) |
+| Cyber Security Awareness | CS Byte Care Academy | Certificate of Completion | Cybersecurity awareness and safe digital practices | [View Certificate](certificates/md-faysal-hossain-cybersecurity-awareness-course-certificate.png) |
+| Fire Safety, Emergency Response and Rescue Training & Drill | Muslim Aid Institute of Technology and Training Centre of First Aid & Occupational Safety | Training Certificate | Fire safety, emergency response, firefighting, first aid and rescue procedures | [View Certificate](certificates/md-faysal-hossain-fire-safety-emergency-response-rescue-training-certificate.png) |
 
-Credential transparency: National Skills Certificates, Statements of Achievement, and certificates of completion or participation are identified according to the wording on the respective documents. The MERN Stack entry represents training participation at DIPTI; it is separate from the NSDA qualifications listed above.
+**Credential transparency:** National Skills Certificates, Statements of Achievement, and certificates of completion or participation are identified according to the wording on the respective documents. The MERN Stack entry represents training participation at DIPTI; it is separate from the NSDA qualifications listed above.
 ---
 
 ## Connect
