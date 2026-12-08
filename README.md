@@ -5,13 +5,23 @@
 </div>
 <br>
 
-# MD Faysal Hossain · মোঃ ফয়সাল হোসেন
+# MD Faysal Hossain (মোঃ ফয়সাল হোসেন) — faysalbyte
 
-### `faysalbyte` · [faysalbyte.com](https://faysalbyte.com)
+**Senior Full-Stack MERN Developer · API Architect · Entrepreneur · NSDA-Certified Web Design & Development Professional**
 
-**Entrepreneur** · **MERN Stack Developer** · **Full-Stack Developer** · **NSDA CERTIFIED** · **SEO, AIO, GEO**
+I design and build secure, scalable, performance-driven web applications, SaaS platforms, eCommerce systems, and production-oriented APIs for businesses worldwide. My engineering approach applies **Silicon Valley–inspired standards** for maintainable architecture, security, reliability, and user-focused product delivery.
 
-<sub>Senior Full-Stack MERN Developer & API Architect · Dhaka, Bangladesh · available for remote work worldwide</sub>
+**Full-Stack & Backend Engineering:** MongoDB · Express.js · React.js · Node.js · Next.js · TypeScript · REST · GraphQL · FastAPI · Django / DRF · API Architecture · Authentication · Multi-Tenant RBAC · Payment Integrations · Webhooks
+
+**AI & Intelligent Automation:** AI / GPT Integrations · Retrieval-Augmented Generation (RAG) · WhatsApp Cloud API · Workflow Automation · Structured AI Outputs
+
+**Search & AI Visibility Engineering:** Technical SEO · AEO · GEO · AIO · LLMO · Semantic HTML · Schema.org JSON-LD · Entity Optimization · Answer-First Content · Core Web Vitals · Machine-Readable Content Architecture
+
+**Based in Dhaka, Bangladesh 🇧🇩 · Available for Remote Worldwide Engagements** — supporting businesses and clients across the USA, UK, Canada, Australia, Europe, and beyond.
+
+🌐 **Website:** [faysalbyte.com](https://faysalbyte.com)  
+💻 **GitHub:** [github.com/faysalbyte](https://github.com/faysalbyte) · **LinkedIn:** [linkedin.com/in/faysalbyte](https://linkedin.com/in/faysalbyte) · **X:** [@faysalbyte](https://x.com/faysalbyte)  
+✉️ **Business & Project Inquiries:** [faysalbyte@gmail.com](mailto:faysalbyte@gmail.com) · [contact@faysalbyte.com](mailto:contact@faysalbyte.com)
 
 <br>
 
