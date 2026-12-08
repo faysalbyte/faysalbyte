@@ -173,30 +173,1095 @@ Services are available for remote projects worldwide, including businesses and c
 | **51. World Bank-Funded ASSET Project Training Experience** | Two documented three-month Web Design and Web Development for Freelancing classes: one at US IT Academy and one at IPTM IT. Each class involved 24 students, representing 48 student places across the two teaching engagements. The README records 18 competent learners for the IPTM IT class. | Teaching experience includes practical web design and development topics, frontend technologies, CMS platforms and eCommerce website development. These figures describe the documented classes and should not be interpreted as a claim that all 48 learners achieved the same competency outcome. |
 | **52. Professional Skills and Technical Qualification Development** | Professional qualifications and training listed across NSDA, BTEB, BRAC, DIPTI and industry programmes. Documented subject areas include web design and development, Python web application development, Android development with Kotlin, digital marketing, IT support, computer operation, graphic design, AI skills, cybersecurity awareness and entrepreneurship. | The credentials represent different qualification types, including National Skills Certificates, Statements of Achievement, certificates of completion and participation certificates. The DIPTI MERN Stack entry is a training certificate distinct from the NSDA qualifications. |
 
-#### Website and web application types
+## Website and web application types
 
-The following application categories are included in faysalbyte's documented web-platform development coverage:
+faysalbyte's documented web-platform development coverage includes business websites, professional portfolio websites, campaign landing pages, custom web applications, SaaS platforms, eCommerce systems, administrative dashboards, booking platforms, educational portals, healthcare portals, real estate platforms, civic and government service portals, enterprise applications, social media management systems, micro-websites, interactive web-CVs and workflow-oriented management interfaces.
 
-| Platform or website type | Typical scope and functionality |
-| --- | --- |
-| **SaaS platforms** | Multi-tenant application architecture, authentication, RBAC, tenant-scoped data, administrative dashboards, APIs and workflow automation. |
-| **Corporate and business websites** | Company information, service pages, content structures, responsive layouts, CMS integration and technical SEO foundations. |
-| **Professional portfolio websites** | Personal branding, project presentation, structured identity information, optimized media and interactive web-CVs. |
-| **Landing pages and campaign websites** | Focused conversion pages, lead forms, spam protection, event tracking and A/B-ready variants. |
-| **Single-vendor eCommerce** | Product catalogues, inventory, checkout, payments, order management and administration. |
-| **Multi-vendor marketplaces** | Vendor roles, vendor-specific catalogues, inventory, order workflows and split-ledger patterns. |
-| **B2B eCommerce platforms** | Business-oriented catalogues, multi-role access, commerce APIs and structured order workflows. |
-| **Headless commerce platforms** | Independent storefronts connected to backend commerce services through APIs. |
-| **Admin and management dashboards** | Role-specific interfaces, filtered tables, pagination, audit logs and operational workflows. |
-| **Booking and appointment platforms** | Slot locking, time-zone-safe scheduling, reservation workflows and reminders. |
-| **EdTech and LMS platforms** | Course and batch management, learner records, competency tracking and progress monitoring. |
-| **Healthcare portals** | Healthcare-oriented service directories, information portals, responsive interfaces and accessible low-bandwidth delivery. |
-| **Real estate portals** | Property catalogues, listing interfaces, indexed search and faceted filtering. |
-| **Civic and government service portals** | Service directories, public information, emergency assistance workflows and accessible interfaces. |
-| **Enterprise web applications** | APIs, authentication, multi-role permissions, audit logs, integrated services and controlled workflows. |
-| **Social media management platforms** | OAuth connections, scheduled publishing, media uploads, content approval and cross-channel metrics. |
+The architecture described below establishes the engineering scope, functional boundaries, security considerations, data workflows, performance priorities and search-discovery requirements associated with these platform categories. It is intended for businesses, founders, organizations, institutions and international clients evaluating web-platform development for different markets and operational environments.
 
-**Progressive Web App (PWA) scope:** The current README documents responsive web applications, mobile-first layouts, static-first delivery and progressive enhancement, but does not explicitly establish a dedicated PWA implementation service. Specific PWA requirements should therefore be confirmed before representing PWA development as a documented offering.
+**Architecture principle:** A production-oriented platform should be designed around its actual users, business rules, data sensitivity, integration requirements, traffic patterns and operational risks. The appropriate implementation may use a modular monolith, API-first architecture, server-rendered application, static-first website or independently deployed services where justified. The objective is not to introduce unnecessary architectural complexity; it is to establish a maintainable, secure, observable and extensible system that can evolve with the product.
+
+**Technology foundation documented in the faysalbyte profile:** MongoDB, Express.js, React.js, Node.js, Next.js, TypeScript, REST APIs, GraphQL, OpenAPI-oriented contract-first development, FastAPI, Django, Django REST Framework, Redis, queue-based background processing, JWT authentication, OAuth 2.0, SSO, role-based access control, payment integrations, WhatsApp Cloud API, optimized WebP/AVIF media, CDN and edge-delivery patterns, and technical SEO implementation. The specific stack and architecture are selected according to project requirements rather than imposed on every platform.
+
+### 1. SaaS platforms and multi-tenant applications
+
+**Platform definition:** Software as a Service (SaaS) is an application delivered through an online platform in which customers, teams or organizations access shared product capabilities through controlled accounts, subscriptions or organizational workspaces.
+
+**Application architecture and tenant boundaries**
+- Design a clear separation between platform-level administration, organization-level administration and individual user functionality.
+- Model organizations, tenants, users, memberships, roles, permissions, subscriptions and application resources as distinct domain concepts.
+- Establish tenant-aware data access so that every organization can access only its own authorized records.
+- Apply tenant context consistently across API handlers, database queries, background jobs, file access, exports, analytics and AI retrieval workflows.
+- Use a modular backend structure that separates identity, organization management, billing-related workflows, business modules, notifications and integrations.
+- Keep frontend responsibilities separate from authorization decisions; hiding a button or menu item must never replace server-side permission enforcement.
+- Use stateless API instances where appropriate, with shared authentication, caching and rate-limit infrastructure supporting multiple application instances.
+
+**Authentication, authorization and security**
+- Support secure account registration, login, logout, session renewal and account recovery.
+- Apply JWT access and refresh-token lifecycle controls, including appropriate expiration and refresh rotation.
+- Use OAuth 2.0 or SSO integration when required by an organization's identity environment.
+- Implement tenant-aware RBAC with explicit permission checks for organization owners, administrators, managers, staff and standard users.
+- Validate tenant membership and resource ownership on every protected operation.
+- Prevent insecure direct object references and cross-tenant data exposure by deriving authorization context from trusted server-side identity and membership records.
+- Apply input validation, secure password hashing, CSRF protections where relevant, controlled CORS policies, secure HTTP headers, rate limiting and secret management.
+- Maintain audit records for sensitive administrative actions, permission changes and important business events.
+- Define data-retention, deletion, export and account-deactivation workflows according to the product's contractual and regulatory requirements.
+
+**API, database and workflow design**
+- Define resource-oriented REST endpoints or GraphQL operations according to the product's access patterns.
+- Use contract-first API definitions, request and response validation, predictable error structures and consistent pagination.
+- Design tenant-aware MongoDB schemas and indexes for frequently accessed organizational records.
+- Use cursor pagination for large record collections and filtered dashboard tables.
+- Apply Redis caching to suitable high-read operations, with explicit cache invalidation and tenant-aware cache keys.
+- Move time-consuming tasks such as email, SMS, WhatsApp notifications, scheduled processing and third-party synchronization into background queues.
+- Use idempotent job processing, bounded retries, exponential backoff and dead-letter handling for recoverable integration failures.
+- Maintain traceable workflow states instead of relying on loosely connected boolean flags or unverified client-side state.
+
+**Performance, reliability and scalability**
+- Optimize server-rendered or pre-rendered public pages independently from authenticated application screens.
+- Split frontend code by route and feature, defer non-critical modules and avoid loading large dependencies before they are needed.
+- Use indexed queries, cursor pagination, bounded response sizes and selective field retrieval.
+- Apply caching only where the underlying data's freshness and authorization rules permit it.
+- Monitor API latency, database performance, failed jobs, queue depth, authentication failures and integration errors.
+- Establish explicit expectations for backup, recovery, availability, concurrency and traffic capacity before production deployment.
+- Measure public-facing Core Web Vitals using real-user data where available: LCP, INP and CLS.
+
+**SEO, AEO, GEO, AIO and LLMO considerations**
+- Make public marketing pages, product descriptions, documentation and help content crawlable and understandable without requiring an authenticated session.
+- Use descriptive page titles, unique metadata, canonical URLs, meaningful internal links and stable URL structures.
+- Keep private dashboards, customer records, tenant data and authenticated application routes out of public indexing through appropriate access controls and indexing directives.
+- Publish clear product descriptions, feature explanations, implementation documentation and factual FAQs where these serve genuine user needs.
+- Use accurate structured data only when it describes visible, eligible content; do not expose private SaaS information through JSON-LD.
+- Maintain consistent product, organization and brand terminology across public pages.
+- Organize documentation around specific user questions, explicit definitions, feature requirements and verifiable technical explanations.
+- Treat AI-answer visibility as a discoverability objective, not a guaranteed result. No schema format, prompt, crawler directive or content structure guarantees ranking or citation by an AI system.
+
+### 2. Corporate and business websites
+
+**Platform definition:** Corporate and business websites communicate an organization's identity, services, expertise, products, operating information and contact pathways to customers, partners, candidates and other stakeholders.
+
+**Information architecture and website structure**
+- Establish a coherent hierarchy for the homepage, company profile, service categories, individual service pages, industry pages, case studies, resources, FAQs and contact information.
+- Organize content around real user intent rather than creating large collections of repetitive keyword-targeted pages.
+- Create clear navigation, descriptive page headings, contextual calls to action and consistent page templates.
+- Separate editorial content from reusable interface components so that updates remain manageable.
+- Support CMS-managed content where the organization needs to publish or maintain pages without changing application code.
+- Use WordPress, Webflow, Wix, Squarespace or custom React/Next.js implementations according to content ownership, design flexibility, integration requirements and long-term maintenance needs.
+
+**Frontend and backend architecture**
+- Use responsive layouts and reusable components for navigation, service cards, content sections, forms, testimonials and other approved business content.
+- Apply semantic HTML, accessible form labels, meaningful link text and keyboard-operable navigation.
+- Use static-first or pre-rendered delivery for content that does not require per-request personalization.
+- Integrate backend services only where they provide a clear function, such as contact submissions, lead routing, content management or third-party APIs.
+- Validate submitted data on the server and protect public forms against spam and abusive traffic.
+- Keep administrative content-editing capabilities separate from public visitor functionality.
+
+**Security and operational controls**
+- Restrict CMS administration to authorized accounts and roles.
+- Use secure authentication, strong password storage, controlled administrative permissions and appropriate session management.
+- Validate and sanitize submitted content before storing or displaying it.
+- Protect forms and API endpoints with rate limiting, spam controls and safe error handling.
+- Maintain backups, dependency updates and controlled publishing permissions.
+- Avoid exposing API keys, internal configuration or private business information in frontend code.
+
+**Performance and accessibility**
+- Optimize images, fonts, CSS and JavaScript to reduce unnecessary page weight.
+- Deliver appropriately sized WebP/AVIF images and reserve image dimensions to minimize layout shifts.
+- Use caching and CDN delivery for suitable static assets.
+- Defer non-essential scripts and third-party integrations.
+- Build responsive layouts for mobile phones, tablets, desktops and high-resolution displays.
+- Use WCAG 2.2 as an accessibility design and evaluation reference where required by the engagement.
+- Measure LCP, INP and CLS rather than relying exclusively on subjective impressions of speed.
+
+**SEO and AI-answer readiness**
+- Give each important page a descriptive title, clear purpose, unique primary heading and useful meta description.
+- Use crawlable internal links, canonical URLs, XML sitemaps and appropriate robots directives.
+- Make essential business information available as text rather than embedding it exclusively in images.
+- Maintain consistent organization name, brand name, service terminology, contact information and location references.
+- Apply relevant Organization, WebSite, WebPage, Service or other appropriate Schema.org types only when the visible page supports them.
+- Structure service explanations with direct definitions, scope, intended users, practical details and meaningful answers to common questions.
+- Use descriptive image alt text and relevant media captions.
+- Keep published information accurate and updated; do not manufacture awards, client relationships, certifications, locations or business claims for search visibility.
+
+### 3. Professional portfolio websites, micro-portfolios and interactive web-CVs
+
+**Platform definition:** A professional portfolio or interactive web-CV presents an individual's professional identity, experience, skills, qualifications, work samples and contact information in a structured, accessible and searchable format.
+
+**Identity and content architecture**
+- Establish one unambiguous primary identity using the person's correct name, professional brand or handle, role descriptions and verified profile links.
+- Organize the content into a concise professional introduction, skills, services, selected projects, work history, qualifications, credentials, achievements and contact information.
+- Distinguish verified credentials from training participation, informal experience, self-described expertise and project examples.
+- Give each project or case study its own meaningful description, explaining the problem, scope, technologies and verifiable contribution.
+- Use stable project URLs and consistent naming so that professional work can be referenced independently.
+- Build reusable components for profile summaries, project cards, technology lists, credential records and contact pathways.
+
+**Static-first and frontend architecture**
+- Prefer static generation or pre-rendered content for public profile pages when dynamic server functionality is unnecessary.
+- Use React.js or Next.js where interactive components, structured content and application-style functionality justify them.
+- Defer below-the-fold sections and non-critical animation.
+- Use optimized WebP/AVIF images with explicit dimensions and responsive image delivery.
+- Apply edge caching to suitable public content so repeat visits do not require unnecessary application processing.
+- Keep essential identity and professional information available in readable HTML rather than requiring JavaScript interaction to reveal it.
+- Make interactive web-CV components usable with keyboard navigation and assistive technologies.
+
+**Security and content integrity**
+- Protect administrative editing functions and private contact-management workflows.
+- Validate public contact forms and apply spam protection.
+- Use controlled review or approval workflows for user-submitted testimonials and other potentially untrusted content.
+- Do not publish private personal information or confidential project material without authorization.
+- Ensure that project descriptions, qualifications and professional claims match the underlying evidence.
+
+**Performance and international accessibility**
+- Prioritize fast initial rendering, optimized media and low JavaScript overhead.
+- Ensure readable typography, strong contrast, responsive layouts and stable visual presentation.
+- Support international visitors with clear language choices and consistent date, location and contact formatting where needed.
+- Use descriptive URLs and accessible navigation across devices and network conditions.
+
+**SEO, entity precision and AI discoverability**
+- Use consistent identity information across the website and linked professional profiles.
+- Apply appropriate Person, ProfilePage, WebSite, CreativeWork or other relevant structured data only when supported by visible content and the applicable schema definitions.
+- Connect a person's verified public profiles through appropriate sameAs references where accurate.
+- Distinguish the individual from the professional brand when they are separate entities.
+- Use descriptive project headings, factual summaries, technology references and contextual internal links.
+- Keep qualifications, dates, roles and achievements explicit rather than relying on ambiguous wording.
+- Make the most important professional facts independently understandable from the page itself.
+- Avoid keyword stuffing, fabricated expertise, exaggerated experience and unsupported claims of search-engine or AI-platform recognition.
+
+### 4. Landing pages, campaign websites and conversion funnels
+
+**Platform definition:** Landing pages and campaign websites are focused digital experiences designed around a specific campaign, product, service, event, registration or lead-generation objective.
+
+**Conversion-oriented information architecture**
+- Define one primary conversion objective for each landing page, such as an inquiry, registration, booking, purchase or qualified lead submission.
+- Align the page headline, supporting explanation, evidence, offer details and call to action with the campaign's actual purpose.
+- Use campaign-specific content rather than copying generic business pages into multiple near-identical URLs.
+- Design clear form steps and explain what information is required and why.
+- Separate optional fields from essential fields to reduce unnecessary user effort.
+- Support campaign variants where an A/B-ready structure is required.
+- Keep campaign landing pages connected to the wider website through relevant navigation and internal links without distracting from the primary action.
+
+**Frontend, forms and backend processing**
+- Use lightweight, responsive components and static-first delivery where possible.
+- Build lead forms with client-side usability checks and authoritative server-side validation.
+- Apply spam protection, rate limiting, safe input handling and clear success or failure states.
+- Route submissions to the appropriate business workflow, notification channel or CRM integration where configured.
+- Use server-side event tracking for important conversion events where appropriate.
+- Avoid collecting sensitive or unnecessary personal information.
+- Make form submission idempotent where duplicate requests could create repeated leads, bookings or transactions.
+
+**Security, analytics and reliability**
+- Protect form endpoints against automated abuse and excessive submissions.
+- Keep analytics credentials and private integration secrets on the server.
+- Use explicit consent and privacy notices where applicable.
+- Validate campaign identifiers and event payloads before recording them.
+- Avoid counting repeated page refreshes or duplicate submissions as independent conversions.
+- Provide reliable fallback behavior when analytics or third-party services are unavailable.
+
+**Performance and search readiness**
+- Keep the initial page lightweight and prioritize the main heading, primary content and conversion action.
+- Optimize hero images, fonts and third-party scripts to protect LCP, INP and CLS.
+- Avoid unnecessary animation and large client-side dependencies.
+- Use descriptive titles, canonical URLs and accurate metadata.
+- Keep campaign content accessible to crawlers when public discovery is intended.
+- Use appropriate Event, Product, Service or other structured data only where the page's actual content and eligibility support it.
+- Keep tracking parameters from creating uncontrolled duplicate indexable pages.
+- Write clear, factual campaign explanations that can be understood without relying on surrounding advertising context.
+
+### 5. Single-vendor eCommerce platforms
+
+**Platform definition:** A single-vendor eCommerce platform enables one merchant or business to manage product catalogues, inventory, customer accounts, checkout, payment collection, orders and store administration.
+
+**Storefront and commerce architecture**
+- Separate customer-facing storefront functionality from administrative and operational workflows.
+- Organize products, categories, variants, attributes, images, prices, availability and stock records into a consistent catalogue model.
+- Support product discovery through category navigation, search, filters and relevant sorting.
+- Design cart and checkout workflows around explicit business rules, validated prices and current inventory.
+- Support customer accounts, order history, delivery information and appropriate order-status visibility.
+- Build administrative interfaces for product management, inventory updates, order processing, refunds and store configuration.
+- Use a custom MERN storefront or an appropriate CMS/eCommerce foundation such as Shopify or WooCommerce according to the required flexibility and operating model.
+
+**Inventory, checkout and payment integrity**
+- Treat the server-side catalogue and inventory records as authoritative.
+- Recalculate prices, discounts, delivery charges and order totals on the server rather than trusting browser-submitted values.
+- Use atomic stock updates or appropriate reservation and locking patterns to reduce overselling during concurrent checkout.
+- Model order status as an explicit state machine, with controlled transitions such as pending, paid, processing, shipped, delivered, cancelled and refunded.
+- Integrate payment providers such as Stripe, PayPal or SSLCommerz according to the merchant's market and eligibility.
+- Verify payment callbacks and webhook signatures before trusting provider events.
+- Use idempotency keys and duplicate-event protection for payment and order operations.
+- Reconcile gateway transaction records, refunds and order states so the store has a traceable financial history.
+- Keep payment credentials and webhook secrets outside public frontend code.
+
+**Security and administrative permissions**
+- Apply secure customer authentication and server-side authorization for protected account functions.
+- Separate customer, staff, administrator and super-administrator permissions.
+- Restrict sensitive operations such as refunds, price changes, stock adjustments and account administration.
+- Validate uploaded media and submitted product content.
+- Apply rate limiting and abuse controls to login, checkout, coupon and payment endpoints.
+- Maintain audit records for important order, payment and inventory changes.
+
+**Performance and catalogue scalability**
+- Use indexed product and category queries, selective field retrieval and cursor pagination for large catalogues.
+- Optimize product images using responsive WebP/AVIF delivery.
+- Cache public catalogue content carefully while ensuring stock and price information remain appropriately fresh.
+- Keep checkout and payment confirmation workflows independent from non-essential page-rendering tasks.
+- Use queues for notifications and suitable post-purchase integrations.
+- Design for traffic spikes and concurrent purchases without assuming that caching alone solves inventory consistency.
+
+**SEO, product discovery and AI readiness**
+- Give products stable, descriptive URLs and unique, factual titles and descriptions.
+- Use accurate product names, variants, prices, availability and image information.
+- Implement canonical URLs and manage filter, sort and parameterized catalogue pages to limit duplication.
+- Use appropriate Product, Offer, BreadcrumbList and other eligible structured data that matches visible product information.
+- Keep product information available in crawlable HTML.
+- Create useful category descriptions and buying information rather than thin, repetitive text.
+- Maintain consistency between visible product data, structured data and any connected merchant feeds.
+- Do not use structured data to advertise unavailable stock, false reviews, inaccurate prices or unsupported product claims.
+- Keep customer account pages, checkout details and private order information out of public indexing.
+
+### 6. Multi-vendor marketplaces and multi-vendor eCommerce
+
+**Platform definition:** A multi-vendor marketplace allows multiple independent sellers to list products or services and transact through a shared platform with centralized marketplace rules and controlled vendor access.
+
+**Marketplace domain architecture**
+- Separate marketplace administration, vendor workspaces, customer experiences and platform-level configuration.
+- Model vendors, vendor users, listings, products, variants, inventory, orders, order items, commissions, settlements and payout records as distinct domain entities.
+- Apply vendor-specific ownership and authorization boundaries to listings, stock, order information and operational actions.
+- Support vendor onboarding, account verification workflows where required, listing approval and controlled publication.
+- Keep platform-level product and order policies separate from vendor-managed catalogue content.
+- Design multi-vendor order processing so that one customer checkout can be represented accurately across vendor-specific fulfilment responsibilities.
+
+**Vendor access, RBAC and data isolation**
+- Define explicit roles for platform super-administrators, marketplace administrators, vendors, vendor staff, customers and support personnel.
+- Verify vendor ownership before allowing access to a listing, inventory record, order item or vendor-specific report.
+- Enforce authorization in backend services and database queries, not only in frontend navigation.
+- Scope dashboard results, exports, files, notifications and background jobs to the correct vendor or organization.
+- Prevent one vendor from accessing another vendor's private customer, inventory or financial information.
+- Maintain audit trails for vendor approval, listing changes, commission adjustments, refunds and payout-related actions.
+
+**Order, inventory and financial workflows**
+- Use atomic inventory updates and explicit stock-reservation rules where simultaneous purchases are possible.
+- Model marketplace orders and vendor-specific fulfilment records with clear relationships and state transitions.
+- Maintain vendor split-ledger patterns to track gross amounts, commissions, fees, refunds, adjustments and payable balances.
+- Keep ledger entries traceable and avoid treating a calculated dashboard total as a substitute for an auditable transaction record.
+- Use payment-provider callbacks and signature-verified webhooks to confirm external transaction events.
+- Process webhook events idempotently and protect against duplicated or out-of-order notifications.
+- Define payout eligibility and settlement rules explicitly; actual fund movement depends on the selected payment provider and its marketplace capabilities.
+- Use queues for notifications, synchronization and other tasks that should not block checkout or order confirmation.
+
+**Performance and reliability**
+- Use indexed vendor, category, product, order and status queries.
+- Apply cursor pagination to large marketplace catalogues and administrative tables.
+- Separate frequently accessed public listing data from private vendor operational data.
+- Cache public catalogue information only when invalidation and freshness rules are understood.
+- Monitor order-processing failures, webhook retries, queue backlogs and settlement discrepancies.
+- Establish recovery procedures for failed payment events and partially completed vendor workflows.
+
+**SEO and AI discovery**
+- Make approved public listings crawlable and provide stable, descriptive product URLs.
+- Use accurate product, offer, breadcrumb and organization data where supported.
+- Ensure public vendor profiles identify the correct seller and do not expose private vendor records.
+- Prevent duplicate listing URLs, uncontrolled filter combinations and low-value indexable pages.
+- Use original product descriptions and useful marketplace information instead of mass-produced duplicate catalogue text.
+- Make pricing, availability, seller identity and delivery information consistent across visible content and structured data.
+- Keep vendor dashboards, customer information, private communications and settlement records inaccessible to public crawlers.
+
+### 7. B2B eCommerce platforms and business commerce portals
+
+**Platform definition:** B2B eCommerce supports commercial transactions between businesses, including organizational accounts, business-oriented catalogues, negotiated pricing, multi-role purchasing and structured order workflows.
+
+**Organization and account architecture**
+- Represent each business customer as an organization with its own users, memberships, permissions and purchasing relationships.
+- Support role-based access for organization owners, purchasing managers, buyers, finance personnel and other authorized staff.
+- Keep organization-specific catalogues, pricing rules and order records scoped to the correct business account.
+- Model business account status, approval requirements and purchasing permissions explicitly.
+- Support multiple delivery addresses and authorized purchasing locations where required.
+- Keep platform administration separate from buyer and supplier responsibilities.
+
+**Catalogue, pricing and order workflows**
+- Support business-oriented product catalogues, product variants, quantity rules and structured product information.
+- Design account-specific or contract-specific pricing only where the business rules require it.
+- Validate quantity thresholds, minimum order values, availability and pricing on the server.
+- Support quotation requests, purchase-order references and approval steps where included in the agreed scope.
+- Define order lifecycle transitions and preserve a traceable history of important purchasing actions.
+- Use APIs to connect the storefront with inventory, payment, fulfilment or external business systems where integrations are required.
+- Apply cursor pagination and indexed filtering for large product catalogues and order histories.
+
+**Security and data integrity**
+- Apply organization-scoped RBAC and verify the user's purchasing authority before accepting sensitive actions.
+- Prevent cross-organization access to pricing, orders, quotations and account information.
+- Validate product prices and quantities on the backend.
+- Use idempotent order creation and payment processing.
+- Maintain audit records for approvals, pricing changes and important order actions.
+- Protect APIs with authentication, authorization, request validation, rate limiting and safe error handling.
+
+**Performance and search**
+- Optimize catalogue search, category navigation and filtered product queries.
+- Use responsive interfaces suitable for procurement teams working across desktop and mobile devices.
+- Apply caching to public or stable catalogue data while respecting account-specific pricing and permissions.
+- Keep public product and company information separate from private business transactions.
+- Use accurate Product, Offer, Organization and BreadcrumbList structured data where appropriate.
+- Make public catalogue content independently understandable and crawlable when the business intends it to be discovered.
+- Do not expose contract pricing, private quotations or customer-specific commercial terms through public pages or structured data.
+
+### 8. Headless commerce and composable commerce platforms
+
+**Platform definition:** Headless commerce separates the customer-facing storefront from backend commerce capabilities through APIs. Composable commerce extends this model by allowing selected capabilities to be organized as independently managed components or services.
+
+**Frontend and commerce-service boundaries**
+- Treat the storefront as a presentation layer that consumes commerce APIs for products, categories, carts, checkout and orders.
+- Keep core business rules, inventory authority, payment state and order transitions on the backend.
+- Use React.js or Next.js for storefront experiences where appropriate.
+- Support independent evolution of the storefront and commerce backend without allowing conflicting definitions of product, price or order state.
+- Define clear API contracts and stable resource identifiers.
+- Use REST or GraphQL according to integration needs and the shape of client data requirements.
+- Keep integrations with payment providers, inventory services and other external systems behind controlled backend interfaces.
+
+**Data consistency and transactional workflows**
+- Establish authoritative sources for product data, pricing, inventory and order state.
+- Prevent the storefront from assuming that a cart price or stock value remains valid until checkout.
+- Revalidate stock and totals during critical checkout operations.
+- Use idempotency keys for order creation and payment requests.
+- Verify payment webhooks and process provider events safely.
+- Maintain explicit state transitions and reconciliation procedures for orders and payments.
+- Use retryable background workflows for non-critical synchronization and notifications.
+
+**Security and API governance**
+- Apply authentication and authorization to protected commerce operations.
+- Restrict administrative APIs and service credentials.
+- Validate request and response schemas at API boundaries.
+- Apply per-client or per-user rate limits, request-size limits and predictable error handling.
+- Keep secrets and payment credentials on the server.
+- Apply signature verification to trusted webhook integrations.
+- Maintain audit trails for privileged commerce operations.
+
+**Performance and discovery**
+- Pre-render or server-render public product and category pages where suitable.
+- Optimize storefront JavaScript, media delivery, caching and API request patterns.
+- Avoid excessive client-side requests and repeated fetching of unchanged catalogue data.
+- Keep crawlable product content available in HTML.
+- Maintain stable canonical URLs and consistent product identifiers.
+- Use eligible Product, Offer and BreadcrumbList structured data based on visible content.
+- Ensure that storefront metadata and backend catalogue records remain consistent.
+- Keep private checkout, cart and account operations out of public indexing.
+
+### 9. Admin and management dashboards
+
+**Platform definition:** Administrative dashboards provide authorized users with interfaces for managing records, monitoring operations, reviewing activity and executing business workflows. The documented scope includes role-based dashboards, CRUD operations, filtered tables, pagination, audit logs and job-sheet tracking.
+
+**Dashboard architecture and interface organization**
+- Separate dashboard modules by operational responsibility, such as user administration, records, products, orders, job sheets, reports and settings.
+- Use reusable components for tables, filters, forms, detail views, confirmation dialogs and status indicators.
+- Support server-driven pagination, sorting and filtering for large datasets.
+- Design clear loading, empty, validation, success and error states.
+- Use explicit workflow statuses rather than ambiguous interface-only labels.
+- Keep navigation and visible actions aligned with the authenticated user's actual permissions.
+
+**RBAC, authentication and auditability**
+- Define roles such as SuperAdmin, Admin, Manager, Staff, Vendor and Customer only where the application's domain requires them.
+- Enforce every sensitive permission on the server.
+- Validate record ownership, organization membership and tenant boundaries before reading or modifying data.
+- Record important administrative events with the actor, action, affected resource and timestamp.
+- Restrict sensitive operations such as deletion, account suspension, financial changes and permission assignment.
+- Use secure authentication, appropriate session controls, input validation and rate limiting.
+- Avoid placing sensitive information in browser logs, URLs or unprotected exports.
+
+**API, database and workflow processing**
+- Use consistent API contracts for dashboard modules.
+- Apply server-side filtering and cursor pagination rather than loading entire datasets into the browser.
+- Use indexed queries for frequently filtered columns and common administrative views.
+- Validate changes against business rules before writing to the database.
+- Use atomic updates for operations that must not partially complete.
+- Use background queues for long-running exports, notifications and external synchronization where appropriate.
+- Provide traceable error handling and safe retry behavior.
+
+**Performance and usability**
+- Load dashboard modules and large tables on demand.
+- Avoid unnecessary rerendering and oversized frontend bundles.
+- Use debounced search where it improves usability without compromising data consistency.
+- Optimize API payload size and query execution.
+- Support keyboard navigation, accessible labels and responsive layouts.
+- Monitor API latency and expensive administrative queries.
+
+**Search and AI visibility**
+- Administrative dashboards are normally private applications, not public search destinations.
+- Apply authentication and authorization before any sensitive dashboard content can be retrieved.
+- Use appropriate noindex directives as an additional indexing safeguard, never as a replacement for access control.
+- Publish separate public documentation or service pages when an organization wants its platform capabilities to be discoverable.
+- Keep internal records, customer details, audit logs and private operational data out of public metadata, structured data and AI-accessible pages.
+
+### 10. Booking and appointment platforms
+
+**Platform definition:** Booking and appointment systems allow users to discover availability, reserve time slots or resources, manage reservations and receive relevant confirmations or reminders.
+
+**Scheduling and availability architecture**
+- Model services, providers, resources, locations, availability rules, reservations and booking statuses as separate domain concepts.
+- Support configurable service durations, working hours, unavailable periods and booking constraints.
+- Use time-zone-safe scheduling so that stored timestamps, displayed local times and reminder schedules remain consistent.
+- Represent recurring availability and exceptions explicitly.
+- Recheck availability on the server at the moment a reservation is created.
+- Use atomic slot locking or an equivalent concurrency-control strategy to prevent two users from successfully reserving the same exclusive slot.
+- Define reservation expiration and release behavior for incomplete checkout or abandoned booking workflows.
+- Maintain clear states such as requested, confirmed, rescheduled, cancelled and completed.
+
+**Authentication, permissions and data protection**
+- Separate customer, provider, staff and administrator permissions.
+- Restrict provider access to authorized schedules and customer records.
+- Apply server-side authorization to booking changes, cancellations and administrative overrides.
+- Validate user-submitted dates, service identifiers, time zones and reservation details.
+- Protect contact information and other personal records through appropriate access controls.
+- Use audit logs for important schedule and reservation changes.
+
+**API and notification workflows**
+- Expose booking availability and reservation operations through validated APIs.
+- Use idempotency controls where duplicate requests could create repeated reservations.
+- Send confirmations and reminders through queue-based notification workflows.
+- Integrate email, SMS or WhatsApp notifications where configured.
+- Use retries and dead-letter handling for failed notification delivery.
+- Avoid making successful booking creation dependent on an external notification provider being available.
+- Keep the reservation record authoritative even if a reminder is delayed or fails.
+
+**Performance and user experience**
+- Optimize availability queries using appropriate indexes.
+- Avoid loading excessive calendar data when a limited date range is sufficient.
+- Support responsive booking flows on mobile and desktop.
+- Provide clear time-zone labels, confirmation details and cancellation policies.
+- Prevent layout shifts in calendars, forms and confirmation interfaces.
+- Monitor booking failures, duplicate reservation attempts and notification delivery.
+
+**SEO and AI-answer readiness**
+- Make public service descriptions, provider profiles and location information crawlable when intended for public discovery.
+- Use accurate Service, LocalBusiness, Organization or Event structured data only when the content genuinely represents those entities and meets the applicable requirements.
+- Do not expose customer reservations, private calendars or personal contact details.
+- Keep service names, availability policies, location information and booking instructions consistent.
+- Write clear FAQs about booking conditions, cancellation rules and service scope.
+- Avoid presenting temporary availability as a permanent or guaranteed fact.
+
+### 11. EdTech platforms and Learning Management Systems (LMS)
+
+**Platform definition:** Educational technology platforms and Learning Management Systems support the organization, delivery and administration of learning programmes, courses, batches, learner records, assessments and progress information.
+
+**Learning-domain architecture**
+- Separate institutions, programmes, courses, batches, instructors, learners, enrolments, learning materials and assessment records.
+- Model learner participation and progress as traceable records rather than relying only on manually edited dashboard totals.
+- Support course and batch management, competency tracking and progress monitoring.
+- Define instructor, learner, administrator and other relevant roles.
+- Keep institutional administration separate from learner-facing learning experiences.
+- Support structured content organization so that courses and learning resources can be maintained consistently.
+- Define the relationships between learners, batches, competencies and progress records explicitly.
+
+**Authentication and educational data security**
+- Apply role-based access for instructors, learners, academic administrators and authorized institutional staff.
+- Restrict access to learner records according to institutional responsibility.
+- Validate permissions before displaying assessments, progress reports or personal learner information.
+- Protect authentication credentials and session workflows.
+- Apply input validation and safe handling to submitted assignments, forms and assessment records.
+- Maintain audit records for important academic or administrative changes.
+- Establish appropriate data-retention and privacy practices according to the institution's requirements.
+
+**API and progress workflows**
+- Use structured APIs for course, batch, learner and progress operations.
+- Validate enrolment and assessment data before saving it.
+- Use consistent state models for enrolment, attendance, completion and competency status where required.
+- Apply pagination and indexed queries to learner lists and reporting interfaces.
+- Use background jobs for suitable notifications and reporting tasks.
+- Keep progress calculations traceable to their underlying records.
+- Support export and reporting workflows with access controls.
+
+**Performance, accessibility and usability**
+- Optimize course pages and learning interfaces for mobile devices and lower-bandwidth connections.
+- Avoid unnecessary JavaScript and large media downloads.
+- Use accessible headings, labels, controls and readable learning content.
+- Provide clear feedback for form submission, progress updates and assessment workflows.
+- Use optimized media and defer non-essential content.
+- Ensure that essential learning information remains available in a readable format.
+
+**SEO and AI discovery**
+- Make public course descriptions, programme information, institutional details and learning resources crawlable where appropriate.
+- Keep authenticated learner records, assessment results and private course materials protected.
+- Use relevant Course, EducationalOrganization, Organization or other appropriate structured data only when supported by visible content.
+- Organize public educational content around clear subjects, learning outcomes, prerequisites and audience requirements.
+- Provide factual explanations and useful answers rather than repetitive keyword-focused descriptions.
+- Keep institution names, course names, dates and programme details consistent across pages.
+
+### 12. Healthcare portals and healthcare-oriented information platforms
+
+**Platform definition:** Healthcare portals provide structured access to healthcare-related information, service directories and other approved digital experiences. The documented platform coverage includes healthcare-oriented service directories, information portals, accessible interfaces, faceted search and low-bandwidth delivery.
+
+**Information architecture and service discovery**
+- Organize public information around services, departments, providers, locations, contact pathways and relevant patient-facing guidance.
+- Use clear navigation and descriptive service categories.
+- Support faceted search where users need to filter healthcare service listings by relevant public attributes.
+- Keep provider and service information structured and consistently maintained.
+- Make emergency assistance information easy to locate when included in the platform's approved scope.
+- Present healthcare information in clear language and distinguish general information from individualized medical advice.
+- Keep content ownership and editorial review responsibilities explicit.
+
+**Security and sensitive-data boundaries**
+- Treat health-related personal information as highly sensitive.
+- Do not assume that a general information portal is authorized or technically suitable to store medical records.
+- If authenticated patient accounts or sensitive records are required, define the privacy, security, access-control, retention and regulatory requirements before implementation.
+- Enforce server-side authentication and authorization for protected information.
+- Apply strict access boundaries to patient, staff, provider and administrative roles.
+- Protect data in transit and at rest using controls appropriate to the selected infrastructure and applicable requirements.
+- Use secure session management, input validation, audit logging and controlled administrative access.
+- Avoid including personal health information in public URLs, analytics events, logs, page metadata or structured data.
+- Do not claim compliance with HIPAA, GDPR or any other regulatory framework without a documented assessment and the controls required for the actual deployment.
+
+**API and data workflows**
+- Keep public service-directory information separate from private or sensitive records.
+- Use validated APIs and role-based access for any protected workflows included in the agreed scope.
+- Apply indexed queries and pagination to large provider or service directories.
+- Validate data changes and maintain a traceable update history.
+- Use queues for non-urgent notifications or integrations where appropriate.
+- Define safe failure behavior for external integrations.
+
+**Performance and accessibility**
+- Prioritize lightweight markup, responsive layouts and readable content.
+- Optimize service-directory queries and filtering.
+- Use WebP/AVIF media and avoid unnecessary frontend dependencies.
+- Make important service information available as text.
+- Design accessible navigation, forms and content presentation with reference to WCAG 2.2 where required.
+- Support users on lower-bandwidth networks and smaller devices.
+- Ensure that essential information remains available even when non-critical external resources fail.
+
+**SEO, AEO, GEO, AIO and LLMO**
+- Make approved public service information crawlable and independently understandable.
+- Use accurate organization, medical organization, physician, service or other relevant structured data only where the entity and visible content support it.
+- Keep public provider information distinct from private patient data.
+- Use clear page titles, descriptive service headings and factual summaries.
+- Ensure that important public health information is reviewed and maintained by appropriate content owners.
+- Avoid unsupported clinical claims, misleading medical descriptions or fabricated provider credentials.
+- Do not expose private health information to search crawlers or AI retrieval systems.
+
+### 13. Real estate portals and property-listing platforms
+
+**Platform definition:** Real estate portals organize property information and provide searchable interfaces for discovering, comparing and reviewing property listings.
+
+**Property catalogue and domain architecture**
+- Model properties, listings, property types, locations, features, images, agents or listing owners and listing statuses as distinct records.
+- Separate a property record from its individual listing or marketing presentation where the business model requires it.
+- Support structured property attributes such as location, price, size, property type and availability.
+- Design category and location hierarchies that support meaningful browsing.
+- Use indexed search and faceted filtering for property discovery.
+- Support listing creation, editing, approval and publication workflows where required.
+- Keep listing ownership and administrative permissions explicit.
+
+**Security and listing integrity**
+- Define roles for administrators, agents, listing owners and visitors.
+- Restrict listing-management actions to authorized users.
+- Validate property details and uploaded media before publication.
+- Protect private account information and unpublished listings.
+- Maintain an audit trail for significant listing changes.
+- Apply rate limiting and input validation to public search and submission endpoints.
+- Avoid exposing private seller or customer information through public APIs.
+
+**API, search and database performance**
+- Use indexed database queries for location, price range, property type and other frequently used filters.
+- Apply cursor pagination to large listing collections.
+- Use efficient image delivery and avoid returning unnecessary listing fields in search results.
+- Separate public listing queries from administrative and account-management operations.
+- Cache suitable public listing information while defining how listing updates invalidate cached results.
+- Use structured API responses and predictable error handling.
+
+**Performance and user experience**
+- Provide responsive property cards, listing details, image galleries and search filters.
+- Optimize large property images and use appropriate responsive sizes.
+- Reserve image dimensions to reduce layout shifts.
+- Avoid loading all search results at once.
+- Keep location and property details readable on smaller screens.
+- Design accessible filters, forms and navigation.
+
+**SEO and AI discovery**
+- Give each legitimate public property listing a stable, descriptive URL.
+- Use accurate titles, location details, property descriptions and image alternatives.
+- Apply appropriate RealEstateListing, Offer, Residence, Place or other Schema.org types only when the actual entity and schema vocabulary support the intended representation.
+- Keep availability, price and listing status consistent between visible content and structured data.
+- Use canonicalization and controlled filtering URLs to avoid creating excessive duplicate pages.
+- Prevent expired, withdrawn or misleading listings from remaining represented as current.
+- Make important property details available as readable text rather than image-only content.
+- Keep private owner information, inquiries and account records out of public indexing.
+
+### 14. Civic and government service portals
+
+**Platform definition:** Civic and government-oriented portals organize public information, service directories, citizen-facing resources and approved assistance workflows. The documented coverage includes public service directories, emergency assistance workflows and accessible information interfaces.
+
+**Public-service information architecture**
+- Organize services by citizen need, department, service category and relevant eligibility or procedural information.
+- Provide clear descriptions of service requirements, responsible organizations, available contact channels and next steps.
+- Separate informational pages from interactive service-request workflows.
+- Make emergency assistance information prominent when included in the approved scope.
+- Use stable URLs and descriptive headings so that public information can be found and referenced independently.
+- Define content ownership and update responsibilities to reduce outdated or contradictory public guidance.
+- Use consistent terminology across service pages, forms and supporting documentation.
+
+**Security, identity and workflow controls**
+- Separate public information access from authenticated citizen or staff functions.
+- Apply role-based permissions for administrators, department staff and other authorized users.
+- Protect personal information submitted through forms.
+- Validate submissions and enforce server-side workflow rules.
+- Maintain audit trails for administrative changes and sensitive service-request actions.
+- Apply rate limiting, spam protection, safe input handling and secure session controls.
+- Define data retention, access and disclosure requirements before implementing personal-data workflows.
+- Do not imply integration with official national identity, payment or government systems unless the specific integration is confirmed and authorized.
+
+**API and data architecture**
+- Structure public service information separately from private case or request records.
+- Use validated APIs for service requests and administrative processing where required.
+- Apply pagination and indexed queries to large service directories.
+- Model request statuses and transitions explicitly.
+- Use queue-based notifications for suitable asynchronous communication.
+- Keep external service failures from silently corrupting or duplicating submitted requests.
+- Provide clear error messages and traceable processing states.
+
+**Performance, accessibility and resilience**
+- Prioritize fast, lightweight delivery and progressive content presentation.
+- Support smaller screens, lower-bandwidth networks and older devices.
+- Make important public information available as readable HTML.
+- Use accessible headings, form labels, keyboard-operable controls and clear error messages.
+- Optimize media and defer non-essential scripts.
+- Plan for temporary traffic surges around public announcements, emergencies or important deadlines.
+- Provide useful fallback behavior if non-essential third-party services become unavailable.
+
+**SEO and public-information discoverability**
+- Make public service pages crawlable unless a legitimate restriction applies.
+- Use accurate titles, canonical URLs, descriptive internal links and appropriate sitemap organization.
+- Keep organization, department, service and location names consistent.
+- Use suitable GovernmentOrganization, GovernmentService, Organization or other structured data only when supported by the actual entity and visible page.
+- Write clear, factual explanations of service requirements and procedures.
+- Keep time-sensitive public information current and clearly dated where appropriate.
+- Avoid publishing confidential case information or personal citizen records in search-visible content.
+- Do not suggest that a privately developed portal is an official government service unless the relevant authorization and relationship are real.
+
+### 15. Enterprise web applications and integrated business platforms
+
+**Platform definition:** Enterprise web applications support complex organizational processes through controlled access, structured APIs, integrated services, operational dashboards and traceable workflows.
+
+**Application architecture**
+- Begin with domain boundaries, user responsibilities, business processes and data ownership.
+- Organize application functionality into maintainable modules rather than allowing unrelated business rules to become tightly coupled.
+- Use a modular monolith where it offers the simplest reliable architecture; consider independently deployed services only when operational or organizational requirements justify them.
+- Separate public interfaces, internal administrative modules, API boundaries and background processing.
+- Define stable identifiers and explicit relationships between core business records.
+- Keep application configuration and environment-specific secrets outside source code.
+- Document integration responsibilities and failure behavior.
+
+**Identity, RBAC and organizational isolation**
+- Support role-based permissions and organization-scoped access where required.
+- Use JWT authentication, OAuth 2.0 or SSO according to the organization's identity requirements.
+- Enforce least-privilege access and validate permissions on the server.
+- Keep tenant or department data isolated where the organization has separate ownership boundaries.
+- Apply appropriate controls to administrative operations and privileged accounts.
+- Maintain audit records for access-sensitive and business-critical actions.
+- Use secure password hashing, token lifecycle controls, CSRF protection where relevant, safe CORS policies and secure HTTP headers.
+
+**API architecture and integration**
+- Use contract-first REST APIs or GraphQL where appropriate.
+- Define request and response schemas, predictable errors, validation rules and pagination.
+- Use OpenAPI-oriented documentation for API contracts where applicable.
+- Integrate external services through controlled adapters rather than scattering provider-specific logic throughout the application.
+- Use signature-verified webhooks for trusted event notifications.
+- Apply idempotency to operations that may be retried.
+- Use queues, exponential backoff and dead-letter handling for asynchronous integrations.
+- Maintain request tracing and structured error information to support troubleshooting.
+- Use explicit workflow states and reconciliation for important cross-system operations.
+
+**Data integrity, performance and operations**
+- Design database indexes around real query patterns.
+- Use atomic updates for operations requiring consistency.
+- Apply cursor pagination and selective field retrieval to large datasets.
+- Use Redis for suitable caching, counters and shared application state.
+- Keep expensive tasks out of synchronous request paths.
+- Monitor API response times, queue failures, database performance and external-provider errors.
+- Define backup, recovery and operational ownership requirements before deployment.
+- Use controlled release and configuration practices appropriate to the project's scale.
+
+**Search and AI visibility**
+- Keep public enterprise product, service and documentation pages distinct from private internal systems.
+- Protect internal dashboards, customer records, financial data and employee information from public indexing.
+- Publish accurate public-facing descriptions of products, services and integrations where discovery is intended.
+- Use appropriate Organization, SoftwareApplication, Service or other structured data only when the visible content supports it.
+- Maintain consistent organization and product naming across the website and public documentation.
+- Structure technical documentation around explicit API behavior, integration requirements and verifiable examples.
+- Never expose internal architecture diagrams, credentials, private endpoints or confidential operational data merely to make a page appear more technically detailed.
+
+### 16. Social media management and content scheduling platforms
+
+**Platform definition:** Social media management systems coordinate connected accounts, media assets, content creation, review, scheduled publishing and performance information across supported social platforms.
+
+**Integration and account architecture**
+- Separate connected social accounts, platform identities, access tokens, content drafts, media assets, publishing schedules and publishing results.
+- Use OAuth-based authorization where supported by the external platform.
+- Store access and refresh tokens securely and restrict access to authorized backend services.
+- Manage token expiration, refresh and revocation as explicit lifecycle states.
+- Keep each connected account associated with the correct user, organization or workspace.
+- Model content approval separately from publishing status.
+- Define the supported social networks and API permissions according to the actual provider capabilities and current platform policies.
+
+**Publishing and approval workflows**
+- Support draft creation, content review, approval, scheduling and publishing states.
+- Use background queues for scheduled publishing rather than relying on an open browser session.
+- Validate scheduled timestamps and time-zone information.
+- Process media uploads and provider-specific formatting requirements.
+- Track provider responses and distinguish successful publication from queued, failed, rejected or partially completed actions.
+- Use bounded retries and exponential backoff for temporary failures.
+- Avoid automatically repeating an action when the external provider may already have accepted the original request.
+- Use idempotency or duplicate-detection controls where supported by the integration.
+- Provide a review or manual recovery path for failed publishing operations.
+
+**Security and permissions**
+- Apply OAuth token lifecycle controls and secure secret storage.
+- Restrict account connection, disconnection, publishing and approval actions by role.
+- Validate callback state and provider responses.
+- Protect webhook receivers with the provider's supported verification method where available.
+- Apply rate limiting and respect external platform quotas and API terms.
+- Keep user tokens and private account information out of frontend bundles and public logs.
+- Maintain an audit history of account connections, approvals and publishing actions.
+
+**Performance and reliability**
+- Use queue-based processing for scheduled posts, uploads and synchronization.
+- Apply retries, backoff and dead-letter handling to recoverable provider failures.
+- Monitor token expiration, failed jobs, publishing latency and queue depth.
+- Avoid blocking the user interface while large media files are processed.
+- Use pagination for content libraries and activity histories.
+- Keep cross-channel reporting separate from the execution of critical publishing workflows.
+
+**SEO and AI discovery**
+- The authenticated social media management application is generally a private product interface and should not expose connected-account data publicly.
+- Publish public product descriptions, documentation and support pages separately where appropriate.
+- Use accurate SoftwareApplication, Organization or other eligible structured data only when supported by visible public content.
+- Explain supported workflows and integrations clearly without claiming access to unsupported social networks or API capabilities.
+- Keep public documentation current with provider API changes and authorization requirements.
+- Do not expose access tokens, private posts, customer messages or account analytics to crawlers or AI retrieval systems.
+
+### 17. CMS-driven websites and managed content platforms
+
+**Platform definition:** Content Management System (CMS) websites allow authorized users to create, edit, organize and publish digital content through a managed editorial interface. The documented technology coverage includes WordPress, Shopify, WooCommerce, Webflow, Wix and Squarespace.
+
+**CMS architecture and content modeling**
+- Select a CMS according to content complexity, editorial responsibilities, integration needs and required customization.
+- Organize pages, posts, categories, media, reusable content blocks and navigation into a maintainable content structure.
+- Define publishing roles and approval responsibilities where multiple editors are involved.
+- Use reusable templates and consistent page components.
+- Separate editorial content from presentation logic where the selected platform supports that architecture.
+- Support CMS-managed business pages, portfolios, campaign pages and eCommerce content according to the platform's capabilities.
+- Use a custom React/Next.js frontend or headless content delivery only when the requirements justify the additional integration and maintenance work.
+
+**Security and content governance**
+- Restrict CMS administration to authorized users.
+- Apply appropriate role permissions for authors, editors and administrators.
+- Keep plugins, themes and dependencies maintained.
+- Validate uploaded media and submitted content.
+- Protect administrative login and publishing workflows.
+- Use backups and controlled change procedures.
+- Avoid exposing private drafts, internal editorial notes or confidential business content.
+
+**Performance and search**
+- Optimize images, fonts, themes and third-party scripts.
+- Use suitable caching and CDN delivery.
+- Avoid excessive plugins and unnecessary frontend dependencies.
+- Keep page titles, metadata, canonical URLs and heading structures consistent.
+- Use descriptive internal links and crawlable navigation.
+- Apply relevant structured data only when the visible page content supports it.
+- Maintain accessible content, descriptive image alternatives and readable page layouts.
+- Monitor content duplication, broken links and outdated published information.
+
+### 18. Custom web applications and workflow-oriented business tools
+
+**Platform definition:** Custom web applications are purpose-built browser-based systems designed around a particular business process, data model or operational requirement. The README documents custom MERN and full-stack applications, API-driven workflows, management interfaces, job-sheet trackers and automation-oriented systems.
+
+**Application design and modular structure**
+- Translate the operational problem into explicit users, records, permissions, workflows and system boundaries.
+- Model core entities and their relationships before implementing interface behavior.
+- Organize the application into modules that can be maintained and tested independently.
+- Use reusable React components and structured TypeScript where appropriate.
+- Implement backend business logic through Node.js/Express.js or documented Python frameworks such as FastAPI and Django/DRF.
+- Use MongoDB schemas and indexes appropriate to the application's data access patterns.
+- Keep UI state separate from authoritative business records.
+- Prefer explicit workflow transitions over hidden assumptions embedded in frontend components.
+
+**API, security and data handling**
+- Define REST or GraphQL interfaces according to integration requirements.
+- Apply schema validation to incoming requests and important outputs.
+- Use secure authentication and server-side RBAC.
+- Validate record ownership and permissions before every protected operation.
+- Apply input sanitization, rate limiting, safe error handling and secret management.
+- Use atomic updates for operations that must remain consistent.
+- Maintain audit records for important changes.
+- Apply idempotency to retryable actions and external integrations.
+
+**Workflow automation and integrations**
+- Use background processing for notifications, scheduled tasks and long-running operations.
+- Integrate email, SMS, WhatsApp Cloud API or other supported services where required.
+- Verify webhook signatures before trusting external callbacks.
+- Use exponential backoff and dead-letter handling for recoverable failures.
+- Keep workflow status traceable so that users can understand whether an operation is pending, completed or failed.
+- Use human review or approval steps for sensitive or consequential automated actions.
+- Avoid allowing an external provider outage to corrupt the application's internal records.
+
+**Performance and discoverability**
+- Use indexed queries, cursor pagination, selective data retrieval and appropriate caching.
+- Load large modules only when needed.
+- Optimize media and frontend bundles.
+- Keep public information pages separate from authenticated business workflows.
+- Make public documentation and service descriptions crawlable when appropriate.
+- Do not expose private operational records, user data or internal application endpoints through search-visible pages.
+
+### 19. Micro-websites and focused digital experiences
+
+**Platform definition:** Micro-websites are compact, purpose-specific websites created for a product, service, event, campaign, initiative or defined audience. They may share infrastructure with a larger business website while maintaining a focused content structure and user journey.
+
+**Architecture and content scope**
+- Define the micro-website's primary audience, objective and content boundaries.
+- Organize pages around the specific information users need.
+- Use a small, consistent navigation structure and clear calls to action.
+- Reuse approved design components and content patterns where appropriate.
+- Use static-first or pre-rendered delivery for content that does not require dynamic application processing.
+- Integrate forms or APIs only when the micro-site has a defined operational requirement.
+- Keep its relationship to the parent organization or brand clear.
+
+**Security and performance**
+- Protect public forms with validation and spam controls.
+- Keep private integration credentials server-side.
+- Use optimized images and lightweight frontend assets.
+- Apply CDN caching where appropriate.
+- Avoid unnecessary third-party scripts and large animation libraries.
+- Ensure the site remains usable on mobile devices and lower-bandwidth networks.
+
+**SEO and AI discovery**
+- Use a clear page purpose, descriptive title, canonical URL and meaningful headings.
+- Avoid publishing duplicate or thin pages that repeat the parent website without adding value.
+- Use accurate organization, event, product or service information where relevant.
+- Make essential content readable and crawlable.
+- Keep brand attribution and ownership clear.
+- Use structured data only when the visible content supports it.
+- Avoid implying that a campaign micro-site is an independent organization or official partner unless that relationship is accurate.
+
+### 20. Static-first, high-performance and responsive websites
+
+**Platform definition:** Static-first and performance-oriented websites prioritize pre-rendered or cached content, optimized assets, progressive enhancement and efficient delivery. The README specifically documents static-first architecture, server-rendered and pre-rendered approaches, edge caching, optimized WebP/AVIF images, deferred content, code splitting and responsive interfaces.
+
+**Rendering and delivery architecture**
+- Use static generation or pre-rendering for pages whose content does not require individualized server execution.
+- Use server rendering where dynamic content, request-specific information or search-friendly delivery requires it.
+- Use client-side JavaScript for interactions that genuinely need it rather than making the entire page dependent on large application bundles.
+- Apply progressive enhancement so that essential content and navigation remain usable before optional scripts finish loading.
+- Use route-level code splitting and defer non-critical components.
+- Apply edge caching to appropriate public assets and pages.
+- Use cache-control rules that distinguish public content from personalized or private responses.
+
+**Frontend performance engineering**
+- Optimize WebP/AVIF images and deliver responsive sizes.
+- Reserve media dimensions to reduce unexpected layout shifts.
+- Minimize unnecessary JavaScript, CSS and font downloads.
+- Lazy-load below-the-fold media where appropriate.
+- Prioritize the main content and critical resources.
+- Avoid blocking rendering with non-essential third-party scripts.
+- Use efficient database queries and bounded API responses for dynamic pages.
+- Measure real-user performance instead of treating a single laboratory score as proof of universal speed.
+
+**Responsive and low-bandwidth delivery**
+- Build layouts that adapt to small screens, tablets, desktop monitors and high-resolution displays.
+- The README documents responsive design coverage from approximately 180px layouts through 4K displays.
+- Prioritize readable content, accessible controls and usable navigation on constrained screens.
+- Reduce unnecessary requests and large initial downloads for lower-bandwidth environments, including 2G conditions.
+- Use progressive content presentation and defer non-essential interface sections.
+- Ensure that essential information does not depend on hover-only interactions or high-end device capabilities.
+
+**Search and AI discovery**
+- Keep essential content available as crawlable HTML.
+- Use semantic headings, descriptive links and meaningful image alternatives.
+- Maintain canonical URLs, sitemap coverage and appropriate robots directives.
+- Ensure that server rendering and caching do not accidentally serve stale or incorrect metadata.
+- Make structured data consistent with visible content.
+- Monitor Core Web Vitals using LCP, INP and CLS.
+- Treat performance as a user-experience and technical-quality objective, not a guarantee of a particular ranking.
+
+### 21. Cross-platform architecture, security and engineering baseline
+
+The following principles apply across the platform categories above when relevant to the agreed project scope. They describe engineering practices and design considerations, not a claim that every application uses every component.
+
+**Application and API architecture**
+- Use clear boundaries between frontend interfaces, backend business logic, databases and external integrations.
+- Choose modular architecture according to actual product complexity.
+- Use REST, GraphQL and contract-first API practices where appropriate.
+- Define request and response schemas, predictable error envelopes and validation rules.
+- Use stable resource identifiers and explicit workflow states.
+- Apply cursor pagination to large collections.
+- Keep business rules on trusted backend boundaries.
+- Document integration contracts and expected failure behavior.
+
+**Authentication and authorization**
+- Use secure authentication and appropriate session management.
+- Apply JWT access and refresh-token lifecycle controls where selected.
+- Use OAuth 2.0 and SSO for supported identity integrations.
+- Enforce role-based access control on the server.
+- Apply tenant or organization isolation where required.
+- Validate resource ownership and permission scope for every protected operation.
+- Use bcrypt or Argon2 password hashing where password-based authentication is implemented.
+- Apply CSRF protections where relevant to the chosen session and cookie model.
+
+**Application security**
+- Use input validation and safe handling of untrusted data.
+- Apply secure HTTP headers, controlled CORS policies and appropriate rate limiting.
+- Protect API keys, OAuth tokens, payment credentials and webhook secrets.
+- Verify webhook signatures before processing trusted external events.
+- Use idempotency keys for retryable operations where duplicate effects would be harmful.
+- Maintain dependency hygiene and review application security risks.
+- Use audit logs for sensitive administrative and financial operations.
+- Use OWASP guidance and verification requirements appropriate to the application's risk profile.
+- Treat security as an ongoing development and maintenance responsibility, not a one-time checklist.
+
+**Data integrity and asynchronous processing**
+- Use indexed database queries and schema validation.
+- Apply atomic updates to operations that require consistency.
+- Define explicit order, booking, approval and publishing state transitions.
+- Use Redis caching where it supports a clear performance or shared-state requirement.
+- Use background queues for notifications, scheduled jobs and integrations.
+- Apply bounded retries, exponential backoff and dead-letter handling.
+- Make consumers idempotent where messages can be delivered more than once.
+- Maintain traceable processing outcomes and recovery procedures.
+
+**Performance and reliability**
+- Optimize frontend bundles, database access, media and API payloads.
+- Use code splitting, deferred content and caching where appropriate.
+- Apply CDN and edge delivery for suitable public assets and content.
+- Monitor latency, errors, queue failures and relevant resource constraints.
+- Measure LCP, INP and CLS against real-user data where available.
+- Design for the expected traffic pattern rather than assuming every project needs distributed infrastructure.
+- Define backup, recovery and operational support expectations according to the engagement.
+
+**Accessibility and international usability**
+- Use semantic HTML and meaningful document structure.
+- Provide accessible names, labels and keyboard-operable controls.
+- Use readable typography, sufficient contrast and clear validation messages.
+- Support responsive layouts across mobile and desktop devices.
+- Consider language, time-zone, currency, date-format and regional content requirements for international audiences.
+- Use WCAG 2.2 as a reference when accessibility requirements are part of the project scope.
+- Avoid assuming that one locale's legal, privacy or accessibility requirements apply identically in every country.
+
+### 22. SEO, AEO, GEO, AIO and LLMO readiness across platform types
+
+Search visibility and AI-answer discoverability are not separate substitutes for sound website architecture. They depend on whether important information can be discovered, crawled, interpreted, verified and presented accurately.
+
+**Technical SEO and crawlability**
+- Create stable, descriptive URLs that reflect the actual information architecture.
+- Use accurate page titles, unique meta descriptions and logical heading hierarchies.
+- Implement canonical URLs to consolidate duplicate or equivalent pages.
+- Maintain XML sitemaps containing eligible, useful URLs.
+- Configure robots directives carefully and avoid blocking important public content unintentionally.
+- Use crawlable internal links with descriptive anchor text.
+- Provide appropriate HTTP status codes and redirects when content moves.
+- Keep important content available in readable HTML rather than hiding it exclusively behind client-side interactions.
+- Avoid uncontrolled URL parameters, duplicate filter combinations and unnecessary low-value pages.
+- Keep private application routes protected through authentication and authorization; robots directives alone are not security controls.
+
+**AEO: Answer Engine Optimization**
+- Answer the page's primary question clearly and early.
+- Use descriptive headings that identify the subject of each section.
+- Provide direct definitions, useful explanations and verifiable details.
+- Organize FAQs around real user questions rather than repetitive keyword variations.
+- Explain technical terms when they are necessary for understanding.
+- Keep important answers self-contained enough to be understood outside the surrounding paragraph.
+- Make factual claims specific and distinguish documented capabilities from optional architecture patterns.
+
+**GEO and AIO: Generative Engine and AI Optimization**
+- Establish consistent entity names, organization names, product terminology and relationships.
+- Provide useful public documentation, service descriptions and original explanations.
+- Make important facts visible in crawlable page content.
+- Use structured data that accurately reflects the visible page.
+- Maintain stable URLs and meaningful internal links.
+- Keep content current and correct outdated statements.
+- Provide relevant examples and technical explanations that add genuine information rather than repeating generic marketing language.
+- Avoid manipulative AI-targeted text, fabricated citations, hidden keyword blocks and unsupported claims of AI endorsement.
+
+**LLMO: Large Language Model Optimization**
+- Use clear entity definitions and consistent terminology across the website.
+- Organize technical information into understandable sections.
+- Provide accurate context for technologies, integrations, services and platform capabilities.
+- Keep important information accessible as text.
+- Use descriptive links and meaningful source references in public documentation.
+- Separate confirmed facts, implementation options and limitations.
+- Avoid presenting hypothetical features as deployed capabilities.
+- Do not expose private user data, internal business records or confidential application content to public retrieval systems.
+
+**Structured data and entity precision**
+- Use Schema.org vocabulary only when the page's actual content supports the selected entity type and properties.
+- Consider Person, Organization, ProfessionalService, WebSite, WebPage, SoftwareApplication, Service, Product, Offer, BreadcrumbList, Article, FAQPage or other relevant types only where appropriate.
+- Ensure that structured data matches the visible page and does not introduce fictional ratings, reviews, prices, qualifications, locations, clients or affiliations.
+- Use stable entity identifiers where they are genuinely maintained.
+- Connect related entities only when the relationship is accurate.
+- Validate JSON-LD syntax and the applicable search-engine requirements.
+- Remember that valid structured data does not guarantee rich results, ranking, indexing or AI citations.
+
+**International and multi-engine discovery**
+- Use language-appropriate content and metadata for each intended market.
+- Implement hreflang only when there are genuine language or regional page alternatives.
+- Keep canonical and alternate-language relationships consistent.
+- Use appropriate regional currency, date, address and contact formatting.
+- Ensure that important pages can be crawled by the search engines the organization intends to support.
+- Review the applicable webmaster tools and documentation for Google, Bing, Yandex and Baidu rather than assuming that every crawler uses identical discovery, rendering or indexing behavior.
+- Treat AI-answer systems such as ChatGPT, Gemini, Claude, Perplexity, Copilot, Meta AI and Grok as independent products whose retrieval, source selection and citation behavior can change.
+- No developer can guarantee that a particular page will rank first, appear in an AI Overview, be retrieved by every assistant or receive a citation from any specific LLM.
+
+### 23. Progressive Web App (PWA) scope clarification
+
+**PWA status:** The current faysalbyte README documents responsive web applications, mobile-first layouts, static-first delivery, progressive enhancement, optimized media and performance-conscious web experiences. It does **not** explicitly establish a dedicated Progressive Web App (PWA) implementation service as a separately documented offering.
+
+Responsive design, static-first delivery and progressive enhancement are valuable web engineering practices, but they do not, by themselves, establish that an application is a complete PWA.
+
+A dedicated PWA engagement may require additional requirements and implementation work, including:
+- A web app manifest with appropriate application metadata and icons.
+- Service-worker registration and lifecycle management.
+- Explicit offline behavior and caching strategies.
+- Cache invalidation and version-update handling.
+- Installability requirements and platform-specific behavior.
+- Network failure and offline fallback experiences.
+- Background synchronization or push notifications where supported and required.
+- Secure-context deployment and appropriate permission handling.
+- Testing across supported browsers, devices and operating systems.
+
+These capabilities should be treated as **project-specific requirements to confirm**, not as automatically included or already documented faysalbyte services. PWA development should be represented as an agreed implementation scope only after the required features, browser support, offline behavior and acceptance criteria have been established.
+
+### 24. Scope, implementation and delivery accuracy
+
+The platform categories above describe faysalbyte's documented web-development coverage and the relevant architecture considerations for those types of systems. They do not mean that every listed capability, integration, compliance control or infrastructure component is automatically included in every project.
+
+The final implementation is determined by the agreed product requirements, business rules, technical constraints, data sensitivity, third-party provider capabilities, deployment environment and acceptance criteria.
+
+For each engagement, the applicable scope should establish:
+
+- **Product requirements:** target users, business objectives, features, workflows and success criteria.
+- **Architecture:** frontend, backend, database, API boundaries, rendering approach and integration responsibilities.
+- **Security:** authentication, authorization, tenant isolation, sensitive-data handling and audit requirements.
+- **Data workflows:** validation, consistency, concurrency, state transitions, background jobs and recovery behavior.
+- **Performance:** expected traffic, device support, network conditions, caching and measurable performance targets.
+- **Search and AI readiness:** crawlability, content structure, entity clarity, metadata, structured data and public/private content boundaries.
+- **Accessibility:** applicable accessibility expectations and testing responsibilities.
+- **Operations:** deployment, environment configuration, backups, monitoring, maintenance and support arrangements.
+- **Third-party dependencies:** provider accounts, API permissions, fees, quotas, regional availability and integration limitations.
+- **Acceptance criteria:** the specific behavior and quality requirements that must be demonstrated before delivery.
+
+**Engineering positioning:** faysalbyte follows a Silicon Valley-inspired product-engineering approach focused on clear architecture, maintainable implementation, API discipline, secure workflows, performance-conscious delivery, accurate technical documentation and measurable requirements. This describes an engineering philosophy; it does not imply a physical location in Silicon Valley, affiliation with a Silicon Valley company, or endorsement by any particular organization.
+
+### 25. Technical and search-quality reference framework
+
+The following public standards and documentation provide useful reference points for the engineering and discoverability principles described in this section. They are references for implementation quality, not claims of certification, partnership or guaranteed search performance.
+
+- **Google Search Central — Generative AI features:** https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
+- **Google Search Central — Core Web Vitals:** https://developers.google.com/search/docs/appearance/core-web-vitals
+- **Google Search Central — Guidance on generative AI content:** https://developers.google.com/search/docs/fundamentals/using-gen-ai-content/
+- **Bing Webmaster Guidelines:** https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a
+- **Yandex Webmaster — Search quality:** https://www.yandex.com/support/webmaster/en/search-quality
+- **Yandex Webmaster — Structured data validator:** https://www.yandex.com/support/webmaster/en/yandex-indexing/validator.html
+- **Baidu Search Resource Platform:** https://ziyuan.baidu.com/doc
+- **OWASP Application Security Verification Standard:** https://owasp.org/www-project-application-security-verification-standard/
+- **OWASP Developer Guide — ASVS:** https://devguide.owasp.org/en/03-requirements/05-asvs/
+- **W3C — Web Content Accessibility Guidelines (WCAG) 2.2:** https://www.w3.org/TR/WCAG22/
+- **web.dev — Core Web Vitals:** https://web.dev/articles/vitals
+- **Thoughtworks — Software Engineering Services:** https://www.thoughtworks.com/what-we-do/software-engineering
+- **thoughtbot — Product, Design and Engineering Services:** https://thoughtbot.com/services
+
+**Final scope statement:** The goal is to build web platforms that are understandable to users, maintainable by developers, protected by appropriate security controls, efficient under their expected workloads, accessible across supported devices and discoverable through sound technical and content practices. Search ranking, indexing, AI retrieval, AI citations, regulatory compliance and third-party platform behavior remain subject to their respective external systems, policies and project-specific verification.
 
 #### Engineering principles across service delivery
 
